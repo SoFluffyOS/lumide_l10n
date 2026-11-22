@@ -1,0 +1,44 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+
+      - name: Get the tool's packages
+        run: dart pub get
+        working-directory: tool
+
+      - name: Test the tool
+        run: dart test
+        working-directory: tool
+
+      - name: Check every translation
+        run: dart run tool/bin/l10n.dart check
+
+      - name: Count what's translated
+        run: |
+          {
+            echo '### 🌍 Translated'
+            echo
+            dart run tool/bin/l10n.dart coverage --markdown
+          } > coverage.md
+          cat coverage.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Comment coverage on the pull request
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        uses: marocchino/sticky-pull-request-comment@v2
+        with:
+          header: coverage
+          path: coverage.md
