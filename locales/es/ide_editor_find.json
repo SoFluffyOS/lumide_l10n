@@ -1,0 +1,15 @@
+{
+  "ide_editor_find.close": "Cerrar",
+  "ide_editor_find.find_hint": "Buscar",
+  "ide_editor_find.match_case": "Coincidir mayúsculas y minúsculas",
+  "ide_editor_find.match_whole_word": "Solo palabras completas",
+  "ide_editor_find.next_match": "Siguiente coincidencia",
+  "ide_editor_find.no_results": "0 resultados",
+  "ide_editor_find.previous_match": "Coincidencia anterior",
+  "ide_editor_find.replace": "Reemplazar",
+  "ide_editor_find.replace_all": "Reemplazar todo",
+  "ide_editor_find.replace_hint": "Reemplazar",
+  "ide_editor_find.searching": "Buscando…",
+  "ide_editor_find.toggle_replace": "Alternar reemplazo",
+  "ide_editor_find.use_regex": "Usar expresión regular"
+}

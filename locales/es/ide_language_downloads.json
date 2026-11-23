@@ -1,0 +1,10 @@
+{
+  "ide_language_downloads.download_detail": "{englishName} · Descargar, {percent}% traducido",
+  "ide_language_downloads.download_failed": "No se pudo descargar {name}. {reason}",
+  "ide_language_downloads.downloading": "Descargando {name}…",
+  "ide_language_downloads.failed_corrupt": "El archivo descargado no coincidió. Inténtalo de nuevo más tarde.",
+  "ide_language_downloads.failed_network": "No se pudo conectar con GitHub. Comprueba tu conexión e inténtalo de nuevo.",
+  "ide_language_downloads.failed_not_listed": "Este idioma no está disponible para descargar en este momento.",
+  "ide_language_downloads.failed_storage": "Lumide no pudo guardarlo en este dispositivo. Libera algo de espacio e inténtalo de nuevo.",
+  "ide_language_downloads.installed_detail": "{englishName} · {percent}% traducido"
+}

@@ -1,0 +1,13 @@
+{
+  "acp_plan.copy_plan": "Copiar plan",
+  "acp_plan.done_count": "{done} de {total} completados",
+  "acp_plan.high_priority": "Alta",
+  "acp_plan.kept_planning": "Siguió planificando",
+  "acp_plan.open_plan": "Abrir plan",
+  "acp_plan.plan": "Plan",
+  "acp_plan.reply_or_comment": "Responde abajo para cambiar el plan o ábrelo para comentar.",
+  "acp_plan.reply_to_change": "Responde abajo para cambiar el plan.",
+  "acp_plan.show_all": "Mostrar todo",
+  "acp_plan.show_less": "Mostrar menos",
+  "acp_plan.work_plan": "Plan de trabajo"
+}

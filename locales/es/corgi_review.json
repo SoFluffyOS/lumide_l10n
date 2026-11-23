@@ -1,0 +1,16 @@
+{
+  "corgi_review.back_to_graph": "Volver al gráfico",
+  "corgi_review.discard": "Descartar",
+  "corgi_review.discard_file": "Descartar cambios del archivo",
+  "corgi_review.discard_message": "¿Restaurar {path} desde HEAD, incluidos los cambios preparados?",
+  "corgi_review.discard_title": "Descartar cambios",
+  "corgi_review.no_uncommitted": "No hay cambios sin commit",
+  "corgi_review.partly_staged": "Parcialmente preparado",
+  "corgi_review.stage_file": "Preparar archivo",
+  "corgi_review.stage_hunk": "Preparar bloque",
+  "corgi_review.staged": "Preparado",
+  "corgi_review.uncommitted_title": "Cambios sin commit",
+  "corgi_review.unstage_file": "Quitar archivo de preparación",
+  "corgi_review.unstage_hunk": "Quitar bloque de preparación",
+  "corgi_review.unstaged": "Sin preparar"
+}

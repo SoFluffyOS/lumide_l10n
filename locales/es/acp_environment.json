@@ -1,0 +1,14 @@
+{
+  "acp_environment.add_variable": "Añadir variable",
+  "acp_environment.command": "Comando",
+  "acp_environment.dialog_title": "Entorno · {agent}",
+  "acp_environment.invalid_name": "Letras, dígitos y _",
+  "acp_environment.name_hint": "NOMBRE",
+  "acp_environment.named_twice": "Nombre duplicado",
+  "acp_environment.not_saved": "No se guardó el entorno: {error}",
+  "acp_environment.note": "Se añade al entorno del agente al iniciarse. Un «Valor» se guarda en el llavero del sistema; un «Comando» se ejecuta en tu shell cada vez y su salida es el valor, para que un token venga de donde vive, como `gh auth token --user work`.",
+  "acp_environment.remove": "Quitar",
+  "acp_environment.saved": "Guardado. {agent} lo usará la próxima vez que inicie.",
+  "acp_environment.title": "Variables de entorno",
+  "acp_environment.value": "Valor"
+}

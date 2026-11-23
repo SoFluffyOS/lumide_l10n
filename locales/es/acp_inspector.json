@@ -1,0 +1,18 @@
+{
+  "acp_inspector.all": "Todos",
+  "acp_inspector.auto_scroll_off": "Desplazamiento automático: NO",
+  "acp_inspector.auto_scroll_on": "Desplazamiento automático: SÍ",
+  "acp_inspector.clear_logs": "Limpiar registros",
+  "acp_inspector.close": "Cerrar",
+  "acp_inspector.copied": "¡Copiado!",
+  "acp_inspector.copy_json": "Copiar JSON",
+  "acp_inspector.copy_payload": "Copiar carga JSON",
+  "acp_inspector.filter_hint": "Filtrar por método o texto…",
+  "acp_inspector.message_count": "{count, plural, one {# mensaje} other {# mensajes}}",
+  "acp_inspector.no_messages": "No se encontraron mensajes",
+  "acp_inspector.notifications": "Notificaciones",
+  "acp_inspector.requests": "Solicitudes",
+  "acp_inspector.responses": "Respuestas",
+  "acp_inspector.select_message": "Selecciona un mensaje para inspeccionar su carga JSON-RPC",
+  "acp_inspector.title": "Inspector del protocolo ACP"
+}

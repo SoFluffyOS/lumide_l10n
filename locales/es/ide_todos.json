@@ -1,0 +1,12 @@
+{
+  "ide_todos.collapse_all": "Contraer todo",
+  "ide_todos.filter_hint": "Filtrar TODOs...",
+  "ide_todos.go_to_line": "Ir a la línea {line}",
+  "ide_todos.none_in_workspace": "No hay TODOs en este espacio de trabajo",
+  "ide_todos.none_match": "Ningún TODO coincide",
+  "ide_todos.refresh": "Actualizar",
+  "ide_todos.showing_first": "Mostrando los primeros {count} TODOs",
+  "ide_todos.tags": "Etiquetas",
+  "ide_todos.title": "TODOs",
+  "ide_todos.title_count": "TODOs · {count}"
+}

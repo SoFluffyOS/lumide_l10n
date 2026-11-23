@@ -1,0 +1,23 @@
+{
+  "ide_quick_search.commands_hint": "Escribe un comando...",
+  "ide_quick_search.dismiss": "Descartar",
+  "ide_quick_search.document_symbols_hint": "Buscar símbolos del documento...",
+  "ide_quick_search.files_hint": "Buscar archivos por nombre...",
+  "ide_quick_search.hide_gitignored": "Ocultar archivos ignorados por Git",
+  "ide_quick_search.mode_commands": ">comandos",
+  "ide_quick_search.mode_files": "archivos",
+  "ide_quick_search.mode_symbols": "@símbolos",
+  "ide_quick_search.mode_workspace": "#espacio de trabajo",
+  "ide_quick_search.navigate_here": "Ir aquí (mantener búsqueda abierta)",
+  "ide_quick_search.no_file_language_server": "No hay ningún servidor de lenguaje ejecutándose para este tipo de archivo.",
+  "ide_quick_search.no_results": "No se encontraron resultados",
+  "ide_quick_search.no_workspace_language_server": "No hay ningún servidor de lenguaje ejecutándose en este espacio de trabajo.",
+  "ide_quick_search.only_files_in": "Solo archivos en {folder}",
+  "ide_quick_search.open_file_first": "Abre un archivo primero para buscar símbolos del documento.",
+  "ide_quick_search.open_in_editor": "Abrir en el editor (mantener búsqueda abierta)",
+  "ide_quick_search.open_without_closing": "abrir sin cerrar",
+  "ide_quick_search.recent_files": "Archivos recientes",
+  "ide_quick_search.show_gitignored": "Mostrar archivos ignorados por Git",
+  "ide_quick_search.type_prefix": "Escribe: ",
+  "ide_quick_search.workspace_symbols_hint": "Buscar símbolos del espacio de trabajo..."
+}

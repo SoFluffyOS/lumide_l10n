@@ -1,0 +1,13 @@
+{
+  "corgi_dates.days_ago": "{count, plural, one {hace # día} other {hace # días}}",
+  "corgi_dates.hours_ago": "{count, plural, one {hace # hora} other {hace # horas}}",
+  "corgi_dates.just_now": "ahora mismo",
+  "corgi_dates.minutes_ago": "{count, plural, one {hace # minuto} other {hace # minutos}}",
+  "corgi_dates.months_ago": "{count, plural, one {hace # mes} other {hace # meses}}",
+  "corgi_dates.short_days_ago": "hace {count} d",
+  "corgi_dates.short_hours_ago": "hace {count} h",
+  "corgi_dates.short_minutes_ago": "hace {count} min",
+  "corgi_dates.weeks_ago": "{count, plural, one {hace # semana} other {hace # semanas}}",
+  "corgi_dates.years_ago": "{count, plural, one {hace # año} other {hace # años}}",
+  "corgi_dates.yesterday": "ayer"
+}

@@ -1,0 +1,9 @@
+{
+  "corgi_line_history.close": "Cerrar",
+  "corgi_line_history.git_failed": "Git no pudo leer el historial de estas líneas: {reason}",
+  "corgi_line_history.no_commits": "Ningún commit ha modificado estas líneas todavía.",
+  "corgi_line_history.not_committed": "Estas líneas aún no tienen commit, así que Git no tiene historial para ellas.",
+  "corgi_line_history.not_in_repository": "Este archivo no está en un repositorio Git.",
+  "corgi_line_history.open_commit": "Abrir commit",
+  "corgi_line_history.title": "Historial de {lines}"
+}

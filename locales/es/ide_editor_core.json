@@ -1,0 +1,15 @@
+{
+  "ide_editor_core.close": "Cerrar",
+  "ide_editor_core.code_actions": "{count, plural, one {Acciones de código, # elemento} other {Acciones de código, # elementos}}",
+  "ide_editor_core.copy_diagnostics": "Copiar diagnósticos",
+  "ide_editor_core.diff_popup": "Ventana emergente de diff",
+  "ide_editor_core.documentation": "Documentación",
+  "ide_editor_core.function_signature": "Firma de función: {signature}",
+  "ide_editor_core.go_to_definition": "Ir a la definición",
+  "ide_editor_core.invalid_regular_expression": "Expresión regular no válida.",
+  "ide_editor_core.jump_to_line": "Ir a la línea {line} {arrow}",
+  "ide_editor_core.revert": "Revertir",
+  "ide_editor_core.search_failed": "Error en la búsqueda.",
+  "ide_editor_core.search_timed_out": "Se agotó el tiempo de búsqueda.",
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} de {total}"
+}

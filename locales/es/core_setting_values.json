@@ -1,0 +1,19 @@
+{
+  "core_setting_values.ai_completion_eager": "Inmediato",
+  "core_setting_values.ai_completion_subtle": "Sutil",
+  "core_setting_values.git_hosting_custom": "Personalizado",
+  "core_setting_values.inlay_hints_off": "Desactivado",
+  "core_setting_values.inlay_hints_off_unless_pressed": "Desactivado salvo al pulsar",
+  "core_setting_values.inlay_hints_on": "Activado",
+  "core_setting_values.inlay_hints_on_unless_pressed": "Activado salvo al pulsar",
+  "core_setting_values.structure_sort_kind": "Tipo",
+  "core_setting_values.structure_sort_name": "Nombre",
+  "core_setting_values.structure_sort_position": "Posición",
+  "core_setting_values.vim_clipboard_internal": "Registros internos",
+  "core_setting_values.vim_clipboard_primary": "Selección primaria",
+  "core_setting_values.vim_clipboard_system": "Portapapeles del sistema",
+  "core_setting_values.vim_indicator_capsule_chip": "Etiqueta cápsula",
+  "core_setting_values.vim_indicator_disabled": "Desactivado",
+  "core_setting_values.vim_indicator_simple_text": "Texto simple",
+  "core_setting_values.vim_indicator_vim_string": "Cadena de Vim"
+}

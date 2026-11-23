@@ -1,0 +1,8 @@
+{
+  "web_ide.failed_to_initialize": "Error al inicializar: {error}",
+  "web_ide.join_title": "Unirse a {host} — Lumide",
+  "web_ide.join_title_no_host": "Unirse — Lumide",
+  "web_ide.loading_workspace": "Cargando espacio de trabajo",
+  "web_ide.workspace": "Espacio de trabajo",
+  "web_ide.you_left": "Saliste de {host}. {reason}"
+}

@@ -1,0 +1,12 @@
+{
+  "ide_ai_exclusion.add": "Añadir",
+  "ide_ai_exclusion.always_kept": "Siempre ocultos a la IA: {patterns}",
+  "ide_ai_exclusion.done": "Listo",
+  "ide_ai_exclusion.explanation": "En la configuración de {scope}, como patrones de gitignore; !pattern permite el paso de un archivo. Un archivo .aiignore en una carpeta del espacio de trabajo añade sus propias reglas. Los agentes que leen archivos con sus propias herramientas también necesitan sus propias reglas.",
+  "ide_ai_exclusion.kept": "Oculto a la IA",
+  "ide_ai_exclusion.may_read": "La IA puede leerlo",
+  "ide_ai_exclusion.no_patterns": "Aún no tienes patrones propios.",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  o  !.env.example",
+  "ide_ai_exclusion.test_hint": "Probar una ruta: config/prod/.env",
+  "ide_ai_exclusion.title": "Archivos ocultos a la IA"
+}

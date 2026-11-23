@@ -1,0 +1,13 @@
+{
+  "core_ui_fonts.default_font": "Predeterminada",
+  "core_ui_fonts.monospace_only": "Mostrar solo fuentes monoespaciadas",
+  "core_ui_fonts.no_fonts": "No se encontraron fuentes",
+  "core_ui_fonts.sample_text": "El veloz zorro ágil 123",
+  "core_ui_fonts.search_hint": "Buscar fuentes...",
+  "core_ui_fonts.source": "{source, select, system {Sistema} google {Google} other {Predeterminada}}",
+  "core_ui_fonts.source_font": "{source, select, system {Fuente del sistema} google {Fuente de Google} other {Fuente predeterminada}}",
+  "core_ui_fonts.source_monospace": "{source} / monoespaciada",
+  "core_ui_fonts.system_default": "Predeterminada del sistema",
+  "core_ui_fonts.title": "Familia tipográfica",
+  "core_ui_fonts.use_platform_default": "Usar la fuente predeterminada de la plataforma"
+}

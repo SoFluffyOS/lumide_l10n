@@ -1,0 +1,23 @@
+{
+  "ide_bookmarks.add_bookmark": "Añadir marcador",
+  "ide_bookmarks.bookmark": "Marcador",
+  "ide_bookmarks.cancel": "Cancelar",
+  "ide_bookmarks.empty": "Aún no hay marcadores",
+  "ide_bookmarks.filter_hint": "Filtrar marcadores...",
+  "ide_bookmarks.go_to_line": "Ir a la línea {line}",
+  "ide_bookmarks.line": "Línea {line}",
+  "ide_bookmarks.name_bookmark": "Nombrar marcador…",
+  "ide_bookmarks.name_label": "Nombre",
+  "ide_bookmarks.name_title": "Nombrar marcador",
+  "ide_bookmarks.no_match": "Ningún marcador coincide",
+  "ide_bookmarks.remove": "Quitar",
+  "ide_bookmarks.remove_all": "Quitar todos",
+  "ide_bookmarks.remove_all_message": "{count, plural, one {Esto quita el # marcador de este espacio de trabajo.} other {Esto quita los # marcadores de este espacio de trabajo.}}",
+  "ide_bookmarks.remove_all_title": "¿Quitar todos los marcadores?",
+  "ide_bookmarks.remove_bookmark": "Quitar marcador",
+  "ide_bookmarks.rename": "Renombrar…",
+  "ide_bookmarks.rename_bookmark": "Renombrar marcador…",
+  "ide_bookmarks.save": "Guardar",
+  "ide_bookmarks.title": "Marcadores",
+  "ide_bookmarks.title_count": "Marcadores · {count}"
+}

@@ -1,0 +1,10 @@
+{
+  "core_ui_image_preview.copy_file_path": "Copiar ruta del archivo",
+  "core_ui_image_preview.hide_checkerboard": "Ocultar cuadrícula de transparencia",
+  "core_ui_image_preview.load_failed": "No se pudo cargar la imagen",
+  "core_ui_image_preview.open_in_default_viewer": "Abrir en el visor predeterminado",
+  "core_ui_image_preview.reset_zoom": "Restablecer zoom",
+  "core_ui_image_preview.show_checkerboard": "Mostrar cuadrícula de transparencia",
+  "core_ui_image_preview.zoom_in": "Acercar",
+  "core_ui_image_preview.zoom_out": "Alejar"
+}

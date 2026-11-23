@@ -1,0 +1,15 @@
+{
+  "ide_agent_comments.ask_agent": "Preguntar al agente",
+  "ide_agent_comments.command_category": "Agente",
+  "ide_agent_comments.new_chat": "Nuevo chat",
+  "ide_agent_comments.next_command": "Siguiente comentario de agente",
+  "ide_agent_comments.no_changes": "Este chat no tiene cambios para revisar.",
+  "ide_agent_comments.none": "No hay comentarios de agente.",
+  "ide_agent_comments.none_add_one": "No hay comentarios de agente. Añade uno en una línea con Añadir comentario de agente.",
+  "ide_agent_comments.open_chat_to_review": "Abre un chat de agentes para revisar sus cambios.",
+  "ide_agent_comments.pending_tooltip": "{count, plural, one {# comentario de agente aún sin enviar. Haz clic para revisarlo y enviarlo.} other {# comentarios de agente aún sin enviar. Haz clic para revisarlos y enviarlos.}}",
+  "ide_agent_comments.previous_command": "Comentario de agente anterior",
+  "ide_agent_comments.show_all_command": "Mostrar comentarios de agente…",
+  "ide_agent_comments.waiting_count": "{count} · en espera",
+  "ide_agent_comments.waiting_tooltip": "{count, plural, one {# comentario de agente esperando a que un agente se conecte en el chat de agentes. Hasta entonces puedes editarlo o quitarlo. Haz clic para verlo.} other {# comentarios de agente esperando a que un agente se conecte en el chat de agentes. Hasta entonces puedes editarlos o quitarlos. Haz clic para listarlos.}}"
+}

@@ -1,0 +1,8 @@
+{
+  "ide_recent_projects.dismiss": "Descartar",
+  "ide_recent_projects.empty": "No se encontraron proyectos recientes.",
+  "ide_recent_projects.new_window_failed": "Error al abrir una nueva ventana: {error}",
+  "ide_recent_projects.new_window_unsupported": "Nueva ventana no es compatible con esta plataforma.",
+  "ide_recent_projects.remove": "Quitar de recientes",
+  "ide_recent_projects.search_hint": "Buscar proyectos recientes..."
+}

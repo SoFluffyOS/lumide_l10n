@@ -1,0 +1,17 @@
+{
+  "cat_import.choose_files": "Elegir archivos de tema",
+  "cat_import.conversion_notes": "NOTAS DE CONVERSIÓN",
+  "cat_import.empty_clipboard": "El portapapeles no contiene texto de tema.",
+  "cat_import.from_clipboard": "Importar desde el portapapeles",
+  "cat_import.headline": "Trae tus colores favoritos",
+  "cat_import.imported": "Se importó {name}.",
+  "cat_import.imported_from_clipboard": "Se importó {name} desde el portapapeles.",
+  "cat_import.jetbrains_hint": "Selecciona un archivo .theme.json, .icls o un esquema del editor en XML. Selecciona el XML de editorScheme referenciado junto con el tema de interfaz.",
+  "cat_import.lumide_hint": "Selecciona un archivo JSON de tema de Lumide.",
+  "cat_import.main_theme_header": "IMPORTAR TEMA PRINCIPAL",
+  "cat_import.privacy": "Los archivos permanecen en tu dispositivo. Al importar se reemplaza la paleta actual; con Deshacer puedes restaurarla.",
+  "cat_import.select_main_theme": "Selecciona el tema principal abajo. Los demás archivos resuelven sus referencias.",
+  "cat_import.title": "Importar tema",
+  "cat_import.vscode_hint": "Selecciona un archivo JSON o JSONC de tema de VS Code, además de cualquier archivo JSON referenciado por include.",
+  "cat_import.zed_hint": "Selecciona un archivo JSON de tema de Zed (por ejemplo, de los recursos o temas de Zed)."
+}

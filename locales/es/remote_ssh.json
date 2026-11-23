@@ -1,0 +1,13 @@
+{
+  "remote_ssh.cannot_download": "No se puede descargar el servidor para hosts {platform}: {error}",
+  "remote_ssh.cannot_reach": "No se puede conectar con {host}: {error}",
+  "remote_ssh.damaged": "El servidor descargado para hosts {platform} está dañado. Inténtalo de nuevo.",
+  "remote_ssh.download_failed": "Error al descargar {asset}: HTTP {status}.",
+  "remote_ssh.forward_stopped": "Se detuvo el reenvío de puertos {forward} tras reconectar: {reason}",
+  "remote_ssh.install_failed": "Error al instalar el servidor en {host}: {error}",
+  "remote_ssh.no_local_bundle": "Esta compilación de Lumide no incluye servidor para hosts {platform} ({path}). Apunta LUMIDE_SERVER_BUNDLES a una carpeta con paquetes del servidor para usar otros.",
+  "remote_ssh.no_release_server": "Lumide {version} no tiene servidor para hosts {platform}.",
+  "remote_ssh.no_release_server_yet": "Lumide {version} aún no tiene servidor para hosts {platform} ({uri}).",
+  "remote_ssh.unsupported_host": "Los hosts {system} no son compatibles.",
+  "remote_ssh.upload_timeout": "{minutes, plural, one {Subir el servidor a {host} tardó más de # minuto. Comprueba la conexión e inténtalo de nuevo.} other {Subir el servidor a {host} tardó más de # minutos. Comprueba la conexión e inténtalo de nuevo.}}"
+}

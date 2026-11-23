@@ -1,0 +1,20 @@
+{
+  "corgi_commit.amend_commit": "Enmendar commit",
+  "corgi_commit.commit": "Commit",
+  "corgi_commit.commit_changes": "Hacer commit de los cambios",
+  "corgi_commit.commit_staged": "Commit preparados ({count})",
+  "corgi_commit.commit_to_repositories": "{count, plural, one {Commit en # repositorio} other {Commit en # repositorios}}",
+  "corgi_commit.committed": "¡Commit realizado!",
+  "corgi_commit.extra_lines": "{count, plural, one {+# línea} other {+# líneas}}",
+  "corgi_commit.generate": "Generar mensaje de commit",
+  "corgi_commit.hint": "¿Qué cambió?",
+  "corgi_commit.more_options": "Más opciones",
+  "corgi_commit.no_provider_message": "Elige primero un proveedor de completado con IA desde la barra de estado.",
+  "corgi_commit.no_provider_title": "Sin proveedor de IA",
+  "corgi_commit.nothing_staged": "Nada preparado",
+  "corgi_commit.nothing_suggested": "{provider} no sugirió ningún mensaje de commit.",
+  "corgi_commit.nothing_to_commit": "Nada para hacer commit",
+  "corgi_commit.recent_messages": "Mensajes recientes",
+  "corgi_commit.stage_to_generate": "Prepara cambios para generar un mensaje",
+  "corgi_commit.timed_out": "{provider} no sugirió un mensaje de commit a tiempo."
+}

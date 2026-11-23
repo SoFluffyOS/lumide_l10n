@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "Cancelar",
+  "mobile_start.clone_repository": "Clonar un repositorio…",
+  "mobile_start.clone_repository_detail": "Por HTTPS, con un token cuando lo pida",
+  "mobile_start.connect_ssh": "Conectar a host SSH…",
+  "mobile_start.connect_ssh_detail": "Trabaja en cualquier equipo al que puedas conectarte por SSH",
+  "mobile_start.copy_ssh_key": "{device, select, phone {Copiar clave SSH de este teléfono} other {Copiar clave SSH de esta tableta}}",
+  "mobile_start.copy_ssh_key_detail": "Para que un host permita entrar sin contraseña",
+  "mobile_start.create": "Crear",
+  "mobile_start.join_session": "Unirse a una sesión…",
+  "mobile_start.join_session_detail": "Abre un enlace de invitación, con agentes y todo",
+  "mobile_start.name": "Nombre",
+  "mobile_start.new_project": "Nuevo proyecto…",
+  "mobile_start.new_project_title": "Nuevo proyecto",
+  "mobile_start.on_another_computer": "En otro equipo",
+  "mobile_start.on_this_device": "{device, select, phone {En este teléfono} other {En esta tableta}}",
+  "mobile_start.open_folder": "Abrir una carpeta…",
+  "mobile_start.open_folder_detail": "{device, select, phone {En cualquier parte de este teléfono} other {En cualquier parte de esta tableta}}",
+  "mobile_start.run_code": "Ejecutar código",
+  "mobile_start.run_code_in_termux": "Ejecutar código en Termux",
+  "mobile_start.ssh_key_copied": "Clave SSH de este teléfono copiada. Añádela a ~/.ssh/authorized_keys en el host para iniciar sesión sin contraseña."
+}

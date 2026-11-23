@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "Los archivos se abren en el editor. Para abrir una carpeta en su lugar, suéltala en la barra superior o mantén pulsado {modifier}",
+  "ide_os_drop.add_to_workspace_title": "Añadir al espacio de trabajo",
+  "ide_os_drop.copied": "{count, plural, one {Se copió 1 archivo en {folder}.} other {Se copiaron # archivos en {folder}.}}",
+  "ide_os_drop.copy_failed": "Error al copiar archivos en {folder}: {error}",
+  "ide_os_drop.copy_into_detail": "Los archivos se copian aquí; las carpetas se abren como el espacio de trabajo",
+  "ide_os_drop.copy_into_title": "Copiar en {folder}",
+  "ide_os_drop.file_outside": "{name} no está en {workspace, select, shared {el espacio de trabajo compartido} other {el espacio de trabajo remoto}}, así que no puede abrirse aquí.",
+  "ide_os_drop.files_outside": "{count} archivos no están en {workspace, select, shared {el espacio de trabajo compartido} other {el espacio de trabajo remoto}}, así que no pueden abrirse aquí.",
+  "ide_os_drop.guest_folders_refused": "No se pueden añadir carpetas a un espacio de trabajo compartido.",
+  "ide_os_drop.open_detail": "Las carpetas se abren como espacio de trabajo; los archivos se abren en el editor",
+  "ide_os_drop.open_folder_detail": "Las carpetas reemplazan este espacio de trabajo; los archivos se abren en el editor",
+  "ide_os_drop.open_folder_title": "Abrir carpeta",
+  "ide_os_drop.open_in_editor_title": "Abrir en el editor",
+  "ide_os_drop.open_title": "Abrir",
+  "ide_os_drop.open_zone": "Suelta carpetas aquí para abrirlas en su lugar",
+  "ide_os_drop.remote_files_only": "Solo se abren los archivos dentro de las carpetas remotas",
+  "ide_os_drop.remote_folders_refused": "Las carpetas de este equipo no se pueden añadir al espacio de trabajo remoto.",
+  "ide_os_drop.replace": "Reemplazar",
+  "ide_os_drop.replace_message": "{folder} ya contiene {names}. Copiar los reemplazará.",
+  "ide_os_drop.replace_title": "{count, plural, one {¿Reemplazar {name}?} other {¿Reemplazar # archivos?}}",
+  "ide_os_drop.shared_files_only": "Solo se abren los archivos dentro de las carpetas compartidas"
+}

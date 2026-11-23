@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "Fetch completado",
+  "corgi_sync.fetch_failed": "Error al hacer fetch",
+  "corgi_sync.fetching": "Haciendo fetch…",
+  "corgi_sync.force_push_complete": "Force push completado",
+  "corgi_sync.force_push_failed": "Error en force push",
+  "corgi_sync.force_push_message": "Esto sobrescribirá la rama remota con tus commits locales usando --force-with-lease.\n\nSolo es seguro si eres la única persona contribuyendo a esta rama.",
+  "corgi_sync.force_push_title": "Force Push",
+  "corgi_sync.force_pushing": "Haciendo force push…",
+  "corgi_sync.pull_complete": "Pull completado",
+  "corgi_sync.pull_failed": "Error al hacer pull",
+  "corgi_sync.pull_rebase": "Pull con rebase",
+  "corgi_sync.pull_rebase_complete": "Pull con rebase completado",
+  "corgi_sync.pull_rebase_failed": "Error en pull con rebase",
+  "corgi_sync.pull_rebase_message": "Un git pull normal no pudo conciliar tus commits locales con los cambios del upstream.\n\n¿Ejecutar git pull --rebase para reaplicar tus commits locales sobre la rama remota?",
+  "corgi_sync.pull_rebase_title": "¿Hacer pull con rebase?",
+  "corgi_sync.pulling": "Haciendo pull…",
+  "corgi_sync.pulling_rebase": "Haciendo pull con rebase…",
+  "corgi_sync.push_complete": "Push completado",
+  "corgi_sync.push_failed": "Error al hacer push",
+  "corgi_sync.pushing": "Haciendo push…",
+  "corgi_sync.refreshing": "Actualizando…"
+}

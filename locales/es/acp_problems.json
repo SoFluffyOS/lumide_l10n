@@ -1,0 +1,10 @@
+{
+  "acp_problems.dismiss": "Descartar",
+  "acp_problems.fix": "Corregir",
+  "acp_problems.fix_tooltip": "Enviar los problemas al agente para corregirlos",
+  "acp_problems.gave_up": " · Quedaron tras {count} correcciones automáticas",
+  "acp_problems.hide_problems": "Ocultar problemas",
+  "acp_problems.show_problems": "Mostrar problemas",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, one {# advertencia nueva} other {# advertencias nuevas}}} one {{warnings, plural, =0 {{errors} error nuevo} one {{errors} error nuevo, # advertencia} other {{errors} error nuevo, # advertencias}}} other {{warnings, plural, =0 {{errors} errores nuevos} one {{errors} errores nuevos, # advertencia} other {{errors} errores nuevos, # advertencias}}}}",
+  "acp_problems.tooltip": "Problemas que dejó el último turno en los archivos que modificó el agente"
+}

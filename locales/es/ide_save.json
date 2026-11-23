@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "El archivo cambió mientras se guardaba",
+  "ide_save.created_externally": "El archivo se creó externamente. Recárgalo antes de guardar.",
+  "ide_save.deleted_externally": "El archivo se eliminó externamente. Recarga o vuelve a abrir el archivo antes de guardar.",
+  "ide_save.does_not_exist": "El archivo no existe: {path}",
+  "ide_save.editor_changed": "El editor cambió mientras se guardaba.",
+  "ide_save.editor_closed": "El editor se cerró mientras se guardaba",
+  "ide_save.failed": "Error al guardar: {reason}",
+  "ide_save.failed_to_prepare": "Error al preparar el guardado: {reason}",
+  "ide_save.file_changed_close": "El archivo cambió mientras se guardaba. Guarda de nuevo antes de cerrar.",
+  "ide_save.modified_externally": "El archivo se modificó externamente. Recárgalo o ignora el cambio externo antes de guardar.",
+  "ide_save.not_open_on_host": "El archivo no está abierto en su host.",
+  "ide_save.permission_denied": "Permiso denegado: {reason}",
+  "ide_save.read_only": "El archivo es de solo lectura",
+  "ide_save.read_only_path": "El archivo es de solo lectura: {path}",
+  "ide_save.truncated_preview": "No se puede guardar una vista previa truncada",
+  "ide_save.untitled_before_closing": "Guarda el archivo sin título antes de cerrar el espacio de trabajo."
+}

@@ -1,0 +1,17 @@
+{
+  "corgi_common.cancel": "Cancelar",
+  "corgi_common.checkout": "Checkout",
+  "corgi_common.collapse": "Contraer {name}",
+  "corgi_common.copy_name": "Copiar nombre",
+  "corgi_common.copy_names": "Copiar nombres",
+  "corgi_common.create": "Crear",
+  "corgi_common.delete": "Eliminar",
+  "corgi_common.expand": "Expandir {name}",
+  "corgi_common.list_view": "Vista de lista",
+  "corgi_common.no_files": "Sin archivos",
+  "corgi_common.ok": "Aceptar",
+  "corgi_common.refresh": "Actualizar",
+  "corgi_common.remove": "Quitar",
+  "corgi_common.rename": "Renombrar",
+  "corgi_common.tree_view": "Vista de árbol"
+}
