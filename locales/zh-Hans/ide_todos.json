@@ -1,12 +1,12 @@
 {
-  "ide_todos.collapse_all": "",
-  "ide_todos.filter_hint": "",
-  "ide_todos.go_to_line": "",
-  "ide_todos.none_in_workspace": "",
-  "ide_todos.none_match": "",
-  "ide_todos.refresh": "",
-  "ide_todos.showing_first": "",
-  "ide_todos.tags": "",
-  "ide_todos.title": "",
-  "ide_todos.title_count": ""
+  "ide_todos.collapse_all": "全部折叠",
+  "ide_todos.filter_hint": "筛选 TODO…",
+  "ide_todos.go_to_line": "转到第 {line} 行",
+  "ide_todos.none_in_workspace": "此工作区中没有 TODO",
+  "ide_todos.none_match": "没有匹配的 TODO",
+  "ide_todos.refresh": "刷新",
+  "ide_todos.showing_first": "显示前 {count} 个 TODO",
+  "ide_todos.tags": "标记",
+  "ide_todos.title": "待办事项",
+  "ide_todos.title_count": "待办事项 · {count}"
 }

@@ -1,11 +1,11 @@
 {
-  "ide_agent_comments.ask_agent": "",
-  "ide_agent_comments.new_chat": "",
-  "ide_agent_comments.no_changes": "",
-  "ide_agent_comments.none": "",
-  "ide_agent_comments.none_add_one": "",
-  "ide_agent_comments.open_chat_to_review": "",
-  "ide_agent_comments.pending_tooltip": "",
-  "ide_agent_comments.waiting_count": "",
-  "ide_agent_comments.waiting_tooltip": ""
+  "ide_agent_comments.ask_agent": "询问智能体",
+  "ide_agent_comments.new_chat": "新建对话",
+  "ide_agent_comments.no_changes": "此对话没有可审查的更改。",
+  "ide_agent_comments.none": "没有智能体批注。",
+  "ide_agent_comments.none_add_one": "没有智能体批注。可使用“添加智能体批注”在代码行上添加。",
+  "ide_agent_comments.open_chat_to_review": "打开智能体对话以审查其更改。",
+  "ide_agent_comments.pending_tooltip": "{count, plural, other {有 # 条尚未发送的智能体批注。点击查看并发送。}}",
+  "ide_agent_comments.waiting_count": "{count} · 等待中",
+  "ide_agent_comments.waiting_tooltip": "{count, plural, other {有 # 条智能体批注正等待智能体在“智能体对话”中连接。在此之前你仍可编辑或移除它们。点击查看列表。}}"
 }

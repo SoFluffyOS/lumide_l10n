@@ -1,14 +1,14 @@
 {
-  "acp_environment.add_variable": "",
-  "acp_environment.command": "",
-  "acp_environment.dialog_title": "",
-  "acp_environment.invalid_name": "",
-  "acp_environment.name_hint": "",
-  "acp_environment.named_twice": "",
-  "acp_environment.not_saved": "",
-  "acp_environment.note": "",
-  "acp_environment.remove": "",
-  "acp_environment.saved": "",
-  "acp_environment.title": "",
-  "acp_environment.value": ""
+  "acp_environment.add_variable": "Thêm biến",
+  "acp_environment.command": "Lệnh",
+  "acp_environment.dialog_title": "Môi trường · {agent}",
+  "acp_environment.invalid_name": "Chỉ dùng chữ cái, chữ số và _",
+  "acp_environment.name_hint": "TÊN_BIẾN",
+  "acp_environment.named_twice": "Bị trùng tên",
+  "acp_environment.not_saved": "Chưa lưu biến môi trường: {error}",
+  "acp_environment.note": "Được thêm vào môi trường của agent khi khởi chạy. Giá trị được lưu trong chuỗi khóa hệ thống; Lệnh chạy trong shell của bạn mỗi lần khởi động và đầu ra của nó chính là giá trị, giúp lấy token trực tiếp từ nơi lưu trữ như `gh auth token --user work`.",
+  "acp_environment.remove": "Xóa",
+  "acp_environment.saved": "Đã lưu. {agent} sẽ dùng trong lần khởi chạy tiếp theo.",
+  "acp_environment.title": "Biến môi trường",
+  "acp_environment.value": "Giá trị"
 }

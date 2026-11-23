@@ -1,9 +1,9 @@
 {
-  "corgi_line_history.close": "",
-  "corgi_line_history.git_failed": "",
-  "corgi_line_history.no_commits": "",
-  "corgi_line_history.not_committed": "",
-  "corgi_line_history.not_in_repository": "",
-  "corgi_line_history.open_commit": "",
-  "corgi_line_history.title": ""
+  "corgi_line_history.close": "Đóng",
+  "corgi_line_history.git_failed": "Git không thể đọc lịch sử của các dòng này: {reason}",
+  "corgi_line_history.no_commits": "Chưa có commit nào thay đổi các dòng này.",
+  "corgi_line_history.not_committed": "Các dòng này chưa được commit nên Git chưa có lịch sử cho chúng.",
+  "corgi_line_history.not_in_repository": "Tệp này không nằm trong kho lưu trữ Git.",
+  "corgi_line_history.open_commit": "Mở commit",
+  "corgi_line_history.title": "Lịch sử của {lines}"
 }

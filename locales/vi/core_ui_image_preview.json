@@ -1,10 +1,10 @@
 {
-  "core_ui_image_preview.copy_file_path": "",
-  "core_ui_image_preview.hide_checkerboard": "",
-  "core_ui_image_preview.load_failed": "",
-  "core_ui_image_preview.open_in_default_viewer": "",
-  "core_ui_image_preview.reset_zoom": "",
-  "core_ui_image_preview.show_checkerboard": "",
-  "core_ui_image_preview.zoom_in": "",
-  "core_ui_image_preview.zoom_out": ""
+  "core_ui_image_preview.copy_file_path": "Sao chép đường dẫn tệp",
+  "core_ui_image_preview.hide_checkerboard": "Ẩn lưới ca rô",
+  "core_ui_image_preview.load_failed": "Không thể tải hình ảnh",
+  "core_ui_image_preview.open_in_default_viewer": "Mở bằng trình xem mặc định",
+  "core_ui_image_preview.reset_zoom": "Đặt lại thu phóng",
+  "core_ui_image_preview.show_checkerboard": "Hiện lưới ca rô",
+  "core_ui_image_preview.zoom_in": "Phóng to",
+  "core_ui_image_preview.zoom_out": "Thu nhỏ"
 }

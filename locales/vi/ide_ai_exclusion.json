@@ -1,12 +1,12 @@
 {
-  "ide_ai_exclusion.add": "",
-  "ide_ai_exclusion.always_kept": "",
-  "ide_ai_exclusion.done": "",
-  "ide_ai_exclusion.explanation": "",
-  "ide_ai_exclusion.kept": "",
-  "ide_ai_exclusion.may_read": "",
-  "ide_ai_exclusion.no_patterns": "",
-  "ide_ai_exclusion.pattern_hint": "",
-  "ide_ai_exclusion.test_hint": "",
-  "ide_ai_exclusion.title": ""
+  "ide_ai_exclusion.add": "Thêm",
+  "ide_ai_exclusion.always_kept": "Luôn ẩn khỏi AI: {patterns}",
+  "ide_ai_exclusion.done": "Xong",
+  "ide_ai_exclusion.explanation": "Trong cài đặt {scope}, theo mẫu gitignore; !pattern cho phép tệp đi qua. Tệp .aiignore trong thư mục không gian làm việc sẽ bổ sung quy tắc riêng. Các agent tự đọc tệp bằng công cụ riêng cũng cần quy tắc riêng của chúng.",
+  "ide_ai_exclusion.kept": "Ẩn khỏi AI",
+  "ide_ai_exclusion.may_read": "AI có thể đọc",
+  "ide_ai_exclusion.no_patterns": "Chưa có mẫu nào của riêng bạn.",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  hoặc  !.env.example",
+  "ide_ai_exclusion.test_hint": "Thử một đường dẫn: config/prod/.env",
+  "ide_ai_exclusion.title": "Tệp ẩn khỏi AI"
 }

@@ -1,13 +1,13 @@
 {
-  "acp_plan.copy_plan": "",
-  "acp_plan.done_count": "",
-  "acp_plan.high_priority": "",
-  "acp_plan.kept_planning": "",
-  "acp_plan.open_plan": "",
-  "acp_plan.plan": "",
-  "acp_plan.reply_or_comment": "",
-  "acp_plan.reply_to_change": "",
-  "acp_plan.show_all": "",
-  "acp_plan.show_less": "",
-  "acp_plan.work_plan": ""
+  "acp_plan.copy_plan": "复制计划",
+  "acp_plan.done_count": "已完成 {done} / {total}",
+  "acp_plan.high_priority": "高",
+  "acp_plan.kept_planning": "继续规划",
+  "acp_plan.open_plan": "打开计划",
+  "acp_plan.plan": "计划",
+  "acp_plan.reply_or_comment": "在下方回复以修改计划，或打开计划添加批注。",
+  "acp_plan.reply_to_change": "在下方回复以修改计划。",
+  "acp_plan.show_all": "显示全部",
+  "acp_plan.show_less": "收起",
+  "acp_plan.work_plan": "工作计划"
 }

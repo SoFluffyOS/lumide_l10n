@@ -1,8 +1,8 @@
 {
-  "core_ui_app_pane.custom": "",
-  "core_ui_app_pane.desktop": "",
-  "core_ui_app_pane.fit": "",
-  "core_ui_app_pane.phone": "",
-  "core_ui_app_pane.size": "",
-  "core_ui_app_pane.tablet": ""
+  "core_ui_app_pane.custom": "Tùy chỉnh",
+  "core_ui_app_pane.desktop": "Máy tính",
+  "core_ui_app_pane.fit": "Vừa khung",
+  "core_ui_app_pane.phone": "Điện thoại",
+  "core_ui_app_pane.size": "Kích thước: {size}",
+  "core_ui_app_pane.tablet": "Máy tính bảng"
 }

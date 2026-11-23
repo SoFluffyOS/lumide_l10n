@@ -1,8 +1,8 @@
 {
-  "corgi_ref_names.at_sign": "",
-  "corgi_ref_names.characters": "",
-  "corgi_ref_names.dash": "",
-  "corgi_ref_names.ends": "",
-  "corgi_ref_names.enter_name": "",
-  "corgi_ref_names.sequences": ""
+  "corgi_ref_names.at_sign": "Git 会将 @ 识别为 HEAD。请选择其他名称。",
+  "corgi_ref_names.characters": "{kind, select, branch {分支名称不能包含空格或 ~ ^ : ? * [ \\。} tag {标签名称不能包含空格或 ~ ^ : ? * [ \\。} remote {远程仓库名称不能包含空格或 ~ ^ : ? * [ \\。} other {名称不能包含空格或 ~ ^ : ? * [ \\。}}",
+  "corgi_ref_names.dash": "{kind, select, branch {分支名称不能以 - 开头。} tag {标签名称不能以 - 开头。} remote {远程仓库名称不能以 - 开头。} other {名称不能以 - 开头。}}",
+  "corgi_ref_names.ends": "{kind, select, branch {分支名称不能以 . 或 / 开头或结尾，也不能以 .lock 结尾。} tag {标签名称不能以 . 或 / 开头或结尾，也不能以 .lock 结尾。} remote {远程仓库名称不能以 . 或 / 开头或结尾，也不能以 .lock 结尾。} other {名称不能以 . 或 / 开头或结尾，也不能以 .lock 结尾。}}",
+  "corgi_ref_names.enter_name": "{kind, select, branch {请输入分支名称。} tag {请输入标签名称。} remote {请输入远程仓库名称。} other {请输入名称。}}",
+  "corgi_ref_names.sequences": "{kind, select, branch {分支名称不能包含 ..、@'{' 或 //。} tag {标签名称不能包含 ..、@'{' 或 //。} remote {远程仓库名称不能包含 ..、@'{' 或 //。} other {名称不能包含 ..、@'{' 或 //。}}"
 }

@@ -1,10 +1,10 @@
 {
-  "core_ui_image_preview.copy_file_path": "",
-  "core_ui_image_preview.hide_checkerboard": "",
-  "core_ui_image_preview.load_failed": "",
-  "core_ui_image_preview.open_in_default_viewer": "",
-  "core_ui_image_preview.reset_zoom": "",
-  "core_ui_image_preview.show_checkerboard": "",
-  "core_ui_image_preview.zoom_in": "",
-  "core_ui_image_preview.zoom_out": ""
+  "core_ui_image_preview.copy_file_path": "复制文件路径",
+  "core_ui_image_preview.hide_checkerboard": "隐藏棋盘格背景",
+  "core_ui_image_preview.load_failed": "无法加载图像",
+  "core_ui_image_preview.open_in_default_viewer": "在默认查看器中打开",
+  "core_ui_image_preview.reset_zoom": "重置缩放",
+  "core_ui_image_preview.show_checkerboard": "显示棋盘格背景",
+  "core_ui_image_preview.zoom_in": "放大",
+  "core_ui_image_preview.zoom_out": "缩小"
 }

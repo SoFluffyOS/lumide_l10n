@@ -1,9 +1,9 @@
 {
-  "corgi_line_history.close": "",
-  "corgi_line_history.git_failed": "",
-  "corgi_line_history.no_commits": "",
-  "corgi_line_history.not_committed": "",
-  "corgi_line_history.not_in_repository": "",
-  "corgi_line_history.open_commit": "",
-  "corgi_line_history.title": ""
+  "corgi_line_history.close": "关闭",
+  "corgi_line_history.git_failed": "Git 无法读取这些行的历史记录：{reason}",
+  "corgi_line_history.no_commits": "尚无提交更改过这些行。",
+  "corgi_line_history.not_committed": "这些行尚未提交，因此 Git 没有它们的历史记录。",
+  "corgi_line_history.not_in_repository": "此文件不在 Git 仓库中。",
+  "corgi_line_history.open_commit": "打开提交",
+  "corgi_line_history.title": "{lines} 的历史记录"
 }

@@ -1,8 +1,8 @@
 {
-  "ide_recent_projects.dismiss": "",
-  "ide_recent_projects.empty": "",
-  "ide_recent_projects.new_window_failed": "",
-  "ide_recent_projects.new_window_unsupported": "",
-  "ide_recent_projects.remove": "",
-  "ide_recent_projects.search_hint": ""
+  "ide_recent_projects.dismiss": "关闭",
+  "ide_recent_projects.empty": "未找到最近的项目。",
+  "ide_recent_projects.new_window_failed": "打开新窗口失败：{error}",
+  "ide_recent_projects.new_window_unsupported": "当前平台不支持新建窗口。",
+  "ide_recent_projects.remove": "从最近列表中移除",
+  "ide_recent_projects.search_hint": "搜索最近的项目…"
 }

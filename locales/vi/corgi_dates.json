@@ -1,13 +1,13 @@
 {
-  "corgi_dates.days_ago": "",
-  "corgi_dates.hours_ago": "",
-  "corgi_dates.just_now": "",
-  "corgi_dates.minutes_ago": "",
-  "corgi_dates.months_ago": "",
-  "corgi_dates.short_days_ago": "",
-  "corgi_dates.short_hours_ago": "",
-  "corgi_dates.short_minutes_ago": "",
-  "corgi_dates.weeks_ago": "",
-  "corgi_dates.years_ago": "",
-  "corgi_dates.yesterday": ""
+  "corgi_dates.days_ago": "{count, plural, other {# ngày trước}}",
+  "corgi_dates.hours_ago": "{count, plural, other {# giờ trước}}",
+  "corgi_dates.just_now": "vừa xong",
+  "corgi_dates.minutes_ago": "{count, plural, other {# phút trước}}",
+  "corgi_dates.months_ago": "{count, plural, other {# tháng trước}}",
+  "corgi_dates.short_days_ago": "{count} ngày trước",
+  "corgi_dates.short_hours_ago": "{count} giờ trước",
+  "corgi_dates.short_minutes_ago": "{count} phút trước",
+  "corgi_dates.weeks_ago": "{count, plural, other {# tuần trước}}",
+  "corgi_dates.years_ago": "{count, plural, other {# năm trước}}",
+  "corgi_dates.yesterday": "hôm qua"
 }

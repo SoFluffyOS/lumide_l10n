@@ -1,8 +1,8 @@
 {
-  "corgi_ref_names.at_sign": "",
-  "corgi_ref_names.characters": "",
-  "corgi_ref_names.dash": "",
-  "corgi_ref_names.ends": "",
-  "corgi_ref_names.enter_name": "",
-  "corgi_ref_names.sequences": ""
+  "corgi_ref_names.at_sign": "Git hiểu @ là HEAD. Hãy chọn tên khác.",
+  "corgi_ref_names.characters": "{kind, select, branch {Tên nhánh không được chứa khoảng trắng hoặc ~ ^ : ? * [ \\.} tag {Tên tag không được chứa khoảng trắng hoặc ~ ^ : ? * [ \\.} remote {Tên remote không được chứa khoảng trắng hoặc ~ ^ : ? * [ \\.} other {Tên không được chứa khoảng trắng hoặc ~ ^ : ? * [ \\.}}",
+  "corgi_ref_names.dash": "{kind, select, branch {Tên nhánh không được bắt đầu bằng -.} tag {Tên tag không được bắt đầu bằng -.} remote {Tên remote không được bắt đầu bằng -.} other {Tên không được bắt đầu bằng -.}}",
+  "corgi_ref_names.ends": "{kind, select, branch {Tên nhánh không được bắt đầu hoặc kết thúc bằng . hoặc /, hoặc kết thúc bằng .lock.} tag {Tên tag không được bắt đầu hoặc kết thúc bằng . hoặc /, hoặc kết thúc bằng .lock.} remote {Tên remote không được bắt đầu hoặc kết thúc bằng . hoặc /, hoặc kết thúc bằng .lock.} other {Tên không được bắt đầu hoặc kết thúc bằng . hoặc /, hoặc kết thúc bằng .lock.}}",
+  "corgi_ref_names.enter_name": "{kind, select, branch {Nhập tên nhánh.} tag {Nhập tên tag.} remote {Nhập tên remote.} other {Nhập tên.}}",
+  "corgi_ref_names.sequences": "{kind, select, branch {Tên nhánh không được chứa .., @'{' hoặc //.} tag {Tên tag không được chứa .., @'{' hoặc //.} remote {Tên remote không được chứa .., @'{' hoặc //.} other {Tên không được chứa .., @'{' hoặc //.}}"
 }

@@ -1,10 +1,10 @@
 {
-  "acp_problems.dismiss": "",
-  "acp_problems.fix": "",
-  "acp_problems.fix_tooltip": "",
-  "acp_problems.gave_up": "",
-  "acp_problems.hide_problems": "",
-  "acp_problems.show_problems": "",
-  "acp_problems.title": "",
-  "acp_problems.tooltip": ""
+  "acp_problems.dismiss": "Bỏ qua",
+  "acp_problems.fix": "Sửa",
+  "acp_problems.fix_tooltip": "Gửi các vấn đề cho agent để sửa",
+  "acp_problems.gave_up": " · Còn lại sau {count} lần tự sửa",
+  "acp_problems.hide_problems": "Ẩn vấn đề",
+  "acp_problems.show_problems": "Hiện vấn đề",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, other {# cảnh báo mới}}} other {{warnings, plural, =0 {{errors} lỗi mới} other {{errors} lỗi mới, # cảnh báo}}}}",
+  "acp_problems.tooltip": "Các vấn đề còn sót lại sau lượt vừa rồi trong những tệp agent đã sửa"
 }

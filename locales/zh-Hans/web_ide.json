@@ -1,8 +1,8 @@
 {
-  "web_ide.failed_to_initialize": "",
-  "web_ide.join_title": "",
-  "web_ide.join_title_no_host": "",
-  "web_ide.loading_workspace": "",
-  "web_ide.workspace": "",
-  "web_ide.you_left": ""
+  "web_ide.failed_to_initialize": "初始化失败：{error}",
+  "web_ide.join_title": "加入 {host} — Lumide",
+  "web_ide.join_title_no_host": "加入 — Lumide",
+  "web_ide.loading_workspace": "正在加载工作区",
+  "web_ide.workspace": "工作区",
+  "web_ide.you_left": "你已离开 {host}。{reason}"
 }

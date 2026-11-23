@@ -1,12 +1,12 @@
 {
-  "ide_ai_exclusion.add": "",
-  "ide_ai_exclusion.always_kept": "",
-  "ide_ai_exclusion.done": "",
-  "ide_ai_exclusion.explanation": "",
-  "ide_ai_exclusion.kept": "",
-  "ide_ai_exclusion.may_read": "",
-  "ide_ai_exclusion.no_patterns": "",
-  "ide_ai_exclusion.pattern_hint": "",
-  "ide_ai_exclusion.test_hint": "",
-  "ide_ai_exclusion.title": ""
+  "ide_ai_exclusion.add": "添加",
+  "ide_ai_exclusion.always_kept": "始终对 AI 隐藏：{patterns}",
+  "ide_ai_exclusion.done": "完成",
+  "ide_ai_exclusion.explanation": "保存在{scope}设置中，使用 gitignore 规则语法；!pattern 可放行指定文件。工作区文件夹中的 .aiignore 文件会追加各自规则。使用自有工具读取文件的智能体也需遵循各自的规则。",
+  "ide_ai_exclusion.kept": "对 AI 隐藏",
+  "ide_ai_exclusion.may_read": "AI 可读取",
+  "ide_ai_exclusion.no_patterns": "尚未添加自定义规则。",
+  "ide_ai_exclusion.pattern_hint": "config/local.json 或 !.env.example",
+  "ide_ai_exclusion.test_hint": "测试路径：config/prod/.env",
+  "ide_ai_exclusion.title": "对 AI 隐藏的文件"
 }

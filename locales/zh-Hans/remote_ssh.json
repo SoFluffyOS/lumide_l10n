@@ -1,13 +1,13 @@
 {
-  "remote_ssh.cannot_download": "",
-  "remote_ssh.cannot_reach": "",
-  "remote_ssh.damaged": "",
-  "remote_ssh.download_failed": "",
-  "remote_ssh.forward_stopped": "",
-  "remote_ssh.install_failed": "",
-  "remote_ssh.no_local_bundle": "",
-  "remote_ssh.no_release_server": "",
-  "remote_ssh.no_release_server_yet": "",
-  "remote_ssh.unsupported_host": "",
-  "remote_ssh.upload_timeout": ""
+  "remote_ssh.cannot_download": "无法下载适用于 {platform} 主机的服务端：{error}",
+  "remote_ssh.cannot_reach": "无法连接到 {host}：{error}",
+  "remote_ssh.damaged": "下载的 {platform} 主机服务端已损坏，请重试。",
+  "remote_ssh.download_failed": "下载 {asset} 失败：HTTP {status}。",
+  "remote_ssh.forward_stopped": "重连后已停止转发 {forward}：{reason}",
+  "remote_ssh.install_failed": "在 {host} 上安装服务端失败：{error}",
+  "remote_ssh.no_local_bundle": "当前版本的 Lumide 未附带适用于 {platform} 主机的服务端（{path}）。请将 LUMIDE_SERVER_BUNDLES 指向包含服务端包的文件夹以使用其他平台。",
+  "remote_ssh.no_release_server": "Lumide {version} 没有适用于 {platform} 主机的服务端。",
+  "remote_ssh.no_release_server_yet": "Lumide {version} 尚未提供适用于 {platform} 主机的服务端（{uri}）。",
+  "remote_ssh.unsupported_host": "不支持 {system} 主机。",
+  "remote_ssh.upload_timeout": "{minutes, plural, other {将服务端上传至 {host} 耗时超过 # 分钟。请检查网络连接后重试。}}"
 }

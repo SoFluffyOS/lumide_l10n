@@ -1,12 +1,12 @@
 {
-  "core_errors.compress_failed": "",
-  "core_errors.directory_already_exists": "",
-  "core_errors.directory_not_found": "",
-  "core_errors.file_already_exists": "",
-  "core_errors.file_not_found": "",
-  "core_errors.no_app_for_url": "",
-  "core_errors.not_a_directory": "",
-  "core_errors.not_supported": "",
-  "core_errors.open_failed": "",
-  "core_errors.unsupported_file": ""
+  "core_errors.compress_failed": "Nén thất bại",
+  "core_errors.directory_already_exists": "Thư mục đã tồn tại",
+  "core_errors.directory_not_found": "Không tìm thấy thư mục",
+  "core_errors.file_already_exists": "Tệp đã tồn tại",
+  "core_errors.file_not_found": "Không tìm thấy tệp",
+  "core_errors.no_app_for_url": "Không có ứng dụng nào mở được URL này",
+  "core_errors.not_a_directory": "Không phải là thư mục",
+  "core_errors.not_supported": "Không được hỗ trợ",
+  "core_errors.open_failed": "Mở thất bại",
+  "core_errors.unsupported_file": "Tệp không được hỗ trợ"
 }

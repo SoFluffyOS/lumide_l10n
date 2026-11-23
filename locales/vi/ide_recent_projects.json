@@ -1,8 +1,8 @@
 {
-  "ide_recent_projects.dismiss": "",
-  "ide_recent_projects.empty": "",
-  "ide_recent_projects.new_window_failed": "",
-  "ide_recent_projects.new_window_unsupported": "",
-  "ide_recent_projects.remove": "",
-  "ide_recent_projects.search_hint": ""
+  "ide_recent_projects.dismiss": "Đóng",
+  "ide_recent_projects.empty": "Không có dự án gần đây nào.",
+  "ide_recent_projects.new_window_failed": "Không thể mở cửa sổ mới: {error}",
+  "ide_recent_projects.new_window_unsupported": "Cửa sổ mới không được hỗ trợ trên nền tảng này.",
+  "ide_recent_projects.remove": "Xóa khỏi gần đây",
+  "ide_recent_projects.search_hint": "Tìm dự án gần đây..."
 }

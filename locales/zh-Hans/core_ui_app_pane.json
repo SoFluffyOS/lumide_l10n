@@ -1,8 +1,8 @@
 {
-  "core_ui_app_pane.custom": "",
-  "core_ui_app_pane.desktop": "",
-  "core_ui_app_pane.fit": "",
-  "core_ui_app_pane.phone": "",
-  "core_ui_app_pane.size": "",
-  "core_ui_app_pane.tablet": ""
+  "core_ui_app_pane.custom": "自定义",
+  "core_ui_app_pane.desktop": "桌面",
+  "core_ui_app_pane.fit": "自适应",
+  "core_ui_app_pane.phone": "手机",
+  "core_ui_app_pane.size": "尺寸：{size}",
+  "core_ui_app_pane.tablet": "平板"
 }

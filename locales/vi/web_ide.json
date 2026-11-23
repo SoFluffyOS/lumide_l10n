@@ -1,8 +1,8 @@
 {
-  "web_ide.failed_to_initialize": "",
-  "web_ide.join_title": "",
-  "web_ide.join_title_no_host": "",
-  "web_ide.loading_workspace": "",
-  "web_ide.workspace": "",
-  "web_ide.you_left": ""
+  "web_ide.failed_to_initialize": "Khởi tạo thất bại: {error}",
+  "web_ide.join_title": "Tham gia {host} — Lumide",
+  "web_ide.join_title_no_host": "Tham gia — Lumide",
+  "web_ide.loading_workspace": "Đang tải không gian làm việc",
+  "web_ide.workspace": "Không gian làm việc",
+  "web_ide.you_left": "Bạn đã rời phiên của {host}. {reason}"
 }

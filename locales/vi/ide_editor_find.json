@@ -1,15 +1,15 @@
 {
-  "ide_editor_find.close": "",
-  "ide_editor_find.find_hint": "",
-  "ide_editor_find.match_case": "",
-  "ide_editor_find.match_whole_word": "",
-  "ide_editor_find.next_match": "",
-  "ide_editor_find.no_results": "",
-  "ide_editor_find.previous_match": "",
-  "ide_editor_find.replace": "",
-  "ide_editor_find.replace_all": "",
-  "ide_editor_find.replace_hint": "",
-  "ide_editor_find.searching": "",
-  "ide_editor_find.toggle_replace": "",
-  "ide_editor_find.use_regex": ""
+  "ide_editor_find.close": "Đóng",
+  "ide_editor_find.find_hint": "Tìm",
+  "ide_editor_find.match_case": "Phân biệt hoa/thường",
+  "ide_editor_find.match_whole_word": "Khớp toàn bộ từ",
+  "ide_editor_find.next_match": "Kết quả tiếp theo",
+  "ide_editor_find.no_results": "0 kết quả",
+  "ide_editor_find.previous_match": "Kết quả trước",
+  "ide_editor_find.replace": "Thay thế",
+  "ide_editor_find.replace_all": "Thay thế tất cả",
+  "ide_editor_find.replace_hint": "Thay thế",
+  "ide_editor_find.searching": "Đang tìm kiếm…",
+  "ide_editor_find.toggle_replace": "Bật/tắt thay thế",
+  "ide_editor_find.use_regex": "Dùng biểu thức chính quy"
 }

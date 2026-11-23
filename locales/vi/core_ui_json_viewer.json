@@ -1,5 +1,5 @@
 {
-  "core_ui_json_viewer.copy_json": "",
-  "core_ui_json_viewer.open_in_tab": "",
-  "core_ui_json_viewer.title": ""
+  "core_ui_json_viewer.copy_json": "Sao chép JSON",
+  "core_ui_json_viewer.open_in_tab": "Mở trong tab",
+  "core_ui_json_viewer.title": "Trình xem JSON"
 }

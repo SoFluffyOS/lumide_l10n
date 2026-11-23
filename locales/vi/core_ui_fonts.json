@@ -1,13 +1,13 @@
 {
-  "core_ui_fonts.default_font": "",
-  "core_ui_fonts.monospace_only": "",
-  "core_ui_fonts.no_fonts": "",
-  "core_ui_fonts.sample_text": "",
-  "core_ui_fonts.search_hint": "",
-  "core_ui_fonts.source": "",
-  "core_ui_fonts.source_font": "",
-  "core_ui_fonts.source_monospace": "",
-  "core_ui_fonts.system_default": "",
-  "core_ui_fonts.title": "",
-  "core_ui_fonts.use_platform_default": ""
+  "core_ui_fonts.default_font": "Mặc định",
+  "core_ui_fonts.monospace_only": "Chỉ hiện phông chữ đơn cách",
+  "core_ui_fonts.no_fonts": "Không tìm thấy phông chữ",
+  "core_ui_fonts.sample_text": "Tiếng Việt nhanh gọn 123",
+  "core_ui_fonts.search_hint": "Tìm phông chữ...",
+  "core_ui_fonts.source": "{source, select, system {Hệ thống} google {Google} other {Mặc định}}",
+  "core_ui_fonts.source_font": "{source, select, system {Phông hệ thống} google {Phông Google} other {Phông mặc định}}",
+  "core_ui_fonts.source_monospace": "{source} / đơn cách",
+  "core_ui_fonts.system_default": "Mặc định hệ thống",
+  "core_ui_fonts.title": "Họ phông chữ",
+  "core_ui_fonts.use_platform_default": "Dùng phông chữ mặc định của nền tảng"
 }

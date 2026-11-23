@@ -1,13 +1,13 @@
 {
-  "remote_ssh.cannot_download": "",
-  "remote_ssh.cannot_reach": "",
-  "remote_ssh.damaged": "",
-  "remote_ssh.download_failed": "",
-  "remote_ssh.forward_stopped": "",
-  "remote_ssh.install_failed": "",
-  "remote_ssh.no_local_bundle": "",
-  "remote_ssh.no_release_server": "",
-  "remote_ssh.no_release_server_yet": "",
-  "remote_ssh.unsupported_host": "",
-  "remote_ssh.upload_timeout": ""
+  "remote_ssh.cannot_download": "Không thể tải máy chủ cho nền tảng {platform}: {error}",
+  "remote_ssh.cannot_reach": "Không thể kết nối tới {host}: {error}",
+  "remote_ssh.damaged": "Gói máy chủ đã tải cho nền tảng {platform} bị hỏng. Hãy thử lại.",
+  "remote_ssh.download_failed": "Tải {asset} thất bại: HTTP {status}.",
+  "remote_ssh.forward_stopped": "Đã ngừng chuyển tiếp {forward} sau khi kết nối lại: {reason}",
+  "remote_ssh.install_failed": "Cài đặt máy chủ trên {host} thất bại: {error}",
+  "remote_ssh.no_local_bundle": "Bản dựng Lumide này không có gói máy chủ cho {platform} ({path}). Hãy trỏ biến LUMIDE_SERVER_BUNDLES đến thư mục chứa gói máy chủ để dùng nền tảng khác.",
+  "remote_ssh.no_release_server": "Lumide {version} không có gói máy chủ cho {platform}.",
+  "remote_ssh.no_release_server_yet": "Lumide {version} chưa có gói máy chủ cho {platform} ({uri}).",
+  "remote_ssh.unsupported_host": "Máy chủ hệ điều hành/kiến trúc {system} chưa được hỗ trợ.",
+  "remote_ssh.upload_timeout": "{minutes, plural, other {Tải máy chủ lên {host} mất hơn # phút. Hãy kiểm tra kết nối rồi thử lại.}}"
 }

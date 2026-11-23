@@ -1,15 +1,15 @@
 {
-  "ide_editor_find.close": "",
-  "ide_editor_find.find_hint": "",
-  "ide_editor_find.match_case": "",
-  "ide_editor_find.match_whole_word": "",
-  "ide_editor_find.next_match": "",
-  "ide_editor_find.no_results": "",
-  "ide_editor_find.previous_match": "",
-  "ide_editor_find.replace": "",
-  "ide_editor_find.replace_all": "",
-  "ide_editor_find.replace_hint": "",
-  "ide_editor_find.searching": "",
-  "ide_editor_find.toggle_replace": "",
-  "ide_editor_find.use_regex": ""
+  "ide_editor_find.close": "关闭",
+  "ide_editor_find.find_hint": "查找",
+  "ide_editor_find.match_case": "区分大小写",
+  "ide_editor_find.match_whole_word": "全字匹配",
+  "ide_editor_find.next_match": "下一个匹配项",
+  "ide_editor_find.no_results": "0 个结果",
+  "ide_editor_find.previous_match": "上一个匹配项",
+  "ide_editor_find.replace": "替换",
+  "ide_editor_find.replace_all": "全部替换",
+  "ide_editor_find.replace_hint": "替换",
+  "ide_editor_find.searching": "正在搜索…",
+  "ide_editor_find.toggle_replace": "切换替换",
+  "ide_editor_find.use_regex": "使用正则表达式"
 }

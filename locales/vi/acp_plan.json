@@ -1,13 +1,13 @@
 {
-  "acp_plan.copy_plan": "",
-  "acp_plan.done_count": "",
-  "acp_plan.high_priority": "",
-  "acp_plan.kept_planning": "",
-  "acp_plan.open_plan": "",
-  "acp_plan.plan": "",
-  "acp_plan.reply_or_comment": "",
-  "acp_plan.reply_to_change": "",
-  "acp_plan.show_all": "",
-  "acp_plan.show_less": "",
-  "acp_plan.work_plan": ""
+  "acp_plan.copy_plan": "Sao chép kế hoạch",
+  "acp_plan.done_count": "Xong {done} / {total}",
+  "acp_plan.high_priority": "Cao",
+  "acp_plan.kept_planning": "Vẫn tiếp tục lập kế hoạch",
+  "acp_plan.open_plan": "Mở kế hoạch",
+  "acp_plan.plan": "Kế hoạch",
+  "acp_plan.reply_or_comment": "Trả lời bên dưới để sửa kế hoạch, hoặc mở ra để nhận xét.",
+  "acp_plan.reply_to_change": "Trả lời bên dưới để sửa kế hoạch.",
+  "acp_plan.show_all": "Hiện tất cả",
+  "acp_plan.show_less": "Thu gọn",
+  "acp_plan.work_plan": "Kế hoạch làm việc"
 }

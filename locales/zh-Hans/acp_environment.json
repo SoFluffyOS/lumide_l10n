@@ -1,14 +1,14 @@
 {
-  "acp_environment.add_variable": "",
-  "acp_environment.command": "",
-  "acp_environment.dialog_title": "",
-  "acp_environment.invalid_name": "",
-  "acp_environment.name_hint": "",
-  "acp_environment.named_twice": "",
-  "acp_environment.not_saved": "",
-  "acp_environment.note": "",
-  "acp_environment.remove": "",
-  "acp_environment.saved": "",
-  "acp_environment.title": "",
-  "acp_environment.value": ""
+  "acp_environment.add_variable": "添加变量",
+  "acp_environment.command": "命令",
+  "acp_environment.dialog_title": "环境变量 · {agent}",
+  "acp_environment.invalid_name": "仅支持字母、数字和 _",
+  "acp_environment.name_hint": "变量名",
+  "acp_environment.named_twice": "变量名重复",
+  "acp_environment.not_saved": "未保存环境变量：{error}",
+  "acp_environment.note": "智能体启动时自动添加到其环境中。“值”保存在系统钥匙串中；“命令”每次在你的 Shell 中执行并以其输出作为值，便于从原有位置获取令牌，例如 `gh auth token --user work`。",
+  "acp_environment.remove": "移除",
+  "acp_environment.saved": "已保存。{agent} 下次启动时生效。",
+  "acp_environment.title": "环境变量",
+  "acp_environment.value": "值"
 }

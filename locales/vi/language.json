@@ -1,15 +1,15 @@
 {
-  "language.dont_ask_again": "",
-  "language.get_more": "",
-  "language.get_more_detail": "",
-  "language.header": "",
-  "language.install": "",
-  "language.install_failed": "",
-  "language.installed": "",
-  "language.installing": "",
-  "language.offer_message": "",
-  "language.offer_title": "",
-  "language.system": "",
-  "language.system_detail": "",
-  "language.try_again": ""
+  "language.dont_ask_again": "Không hỏi lại",
+  "language.get_more": "Tải thêm ngôn ngữ…",
+  "language.get_more_detail": "Các gói ngôn ngữ từ Kho plugin",
+  "language.header": "Ngôn ngữ",
+  "language.install": "Cài đặt",
+  "language.install_failed": "Không thể cài đặt gói ngôn ngữ {name}. {reason}",
+  "language.installed": "Lumide hiện đang dùng {name}.",
+  "language.installing": "Đang cài đặt gói ngôn ngữ {name}…",
+  "language.offer_message": "Lumide đã có {name}. Cài đặt gói ngôn ngữ này?",
+  "language.offer_title": "Gói ngôn ngữ {name}",
+  "language.system": "Hệ thống",
+  "language.system_detail": "Theo ngôn ngữ của máy tính",
+  "language.try_again": "Thử lại từ khung Plugin."
 }

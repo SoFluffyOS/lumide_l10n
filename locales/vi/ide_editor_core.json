@@ -1,11 +1,11 @@
 {
-  "ide_editor_core.close": "",
-  "ide_editor_core.code_actions": "",
-  "ide_editor_core.copy_diagnostics": "",
-  "ide_editor_core.diff_popup": "",
-  "ide_editor_core.documentation": "",
-  "ide_editor_core.function_signature": "",
-  "ide_editor_core.go_to_definition": "",
-  "ide_editor_core.revert": "",
-  "ide_editor_core.type_hierarchy_entry": ""
+  "ide_editor_core.close": "Đóng",
+  "ide_editor_core.code_actions": "{count, plural, other {Tác vụ mã, # mục}}",
+  "ide_editor_core.copy_diagnostics": "Sao chép chẩn đoán",
+  "ide_editor_core.diff_popup": "Cửa sổ nổi diff",
+  "ide_editor_core.documentation": "Tài liệu",
+  "ide_editor_core.function_signature": "Chữ ký hàm: {signature}",
+  "ide_editor_core.go_to_definition": "Đi tới định nghĩa",
+  "ide_editor_core.revert": "Hoàn nguyên",
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} trong số {total}"
 }

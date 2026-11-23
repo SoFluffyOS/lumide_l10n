@@ -1,13 +1,13 @@
 {
-  "core_ui_fonts.default_font": "",
-  "core_ui_fonts.monospace_only": "",
-  "core_ui_fonts.no_fonts": "",
-  "core_ui_fonts.sample_text": "",
-  "core_ui_fonts.search_hint": "",
-  "core_ui_fonts.source": "",
-  "core_ui_fonts.source_font": "",
-  "core_ui_fonts.source_monospace": "",
-  "core_ui_fonts.system_default": "",
-  "core_ui_fonts.title": "",
-  "core_ui_fonts.use_platform_default": ""
+  "core_ui_fonts.default_font": "默认",
+  "core_ui_fonts.monospace_only": "仅显示等宽字体",
+  "core_ui_fonts.no_fonts": "未找到字体",
+  "core_ui_fonts.sample_text": "敏捷的棕色狐狸 123",
+  "core_ui_fonts.search_hint": "搜索字体…",
+  "core_ui_fonts.source": "{source, select, system {系统} google {Google} other {默认}}",
+  "core_ui_fonts.source_font": "{source, select, system {系统字体} google {Google 字体} other {默认字体}}",
+  "core_ui_fonts.source_monospace": "{source} / 等宽",
+  "core_ui_fonts.system_default": "系统默认",
+  "core_ui_fonts.title": "字体系列",
+  "core_ui_fonts.use_platform_default": "使用平台默认字体"
 }

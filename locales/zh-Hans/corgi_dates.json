@@ -1,13 +1,13 @@
 {
-  "corgi_dates.days_ago": "",
-  "corgi_dates.hours_ago": "",
-  "corgi_dates.just_now": "",
-  "corgi_dates.minutes_ago": "",
-  "corgi_dates.months_ago": "",
-  "corgi_dates.short_days_ago": "",
-  "corgi_dates.short_hours_ago": "",
-  "corgi_dates.short_minutes_ago": "",
-  "corgi_dates.weeks_ago": "",
-  "corgi_dates.years_ago": "",
-  "corgi_dates.yesterday": ""
+  "corgi_dates.days_ago": "{count, plural, other {# 天前}}",
+  "corgi_dates.hours_ago": "{count, plural, other {# 小时前}}",
+  "corgi_dates.just_now": "刚刚",
+  "corgi_dates.minutes_ago": "{count, plural, other {# 分钟前}}",
+  "corgi_dates.months_ago": "{count, plural, other {# 个月前}}",
+  "corgi_dates.short_days_ago": "{count} 天前",
+  "corgi_dates.short_hours_ago": "{count} 小时前",
+  "corgi_dates.short_minutes_ago": "{count} 分钟前",
+  "corgi_dates.weeks_ago": "{count, plural, other {# 周前}}",
+  "corgi_dates.years_ago": "{count, plural, other {# 年前}}",
+  "corgi_dates.yesterday": "昨天"
 }

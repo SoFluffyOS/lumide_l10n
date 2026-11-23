@@ -1,15 +1,15 @@
 {
-  "language.dont_ask_again": "",
-  "language.get_more": "",
-  "language.get_more_detail": "",
-  "language.header": "",
-  "language.install": "",
-  "language.install_failed": "",
-  "language.installed": "",
-  "language.installing": "",
-  "language.offer_message": "",
-  "language.offer_title": "",
-  "language.system": "",
-  "language.system_detail": "",
-  "language.try_again": ""
+  "language.dont_ask_again": "不再询问",
+  "language.get_more": "获取更多语言…",
+  "language.get_more_detail": "从插件市场获取语言包",
+  "language.header": "语言",
+  "language.install": "安装",
+  "language.install_failed": "无法安装{name}语言包。{reason}",
+  "language.installed": "Lumide 现已切换为{name}。",
+  "language.installing": "正在安装{name}语言包…",
+  "language.offer_message": "Lumide 支持{name}。是否安装此语言包？",
+  "language.offer_title": "{name}语言包",
+  "language.system": "跟随系统",
+  "language.system_detail": "跟随计算机的语言设置",
+  "language.try_again": "请从“插件”面板重试。"
 }

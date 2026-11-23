@@ -1,10 +1,10 @@
 {
-  "acp_problems.dismiss": "",
-  "acp_problems.fix": "",
-  "acp_problems.fix_tooltip": "",
-  "acp_problems.gave_up": "",
-  "acp_problems.hide_problems": "",
-  "acp_problems.show_problems": "",
-  "acp_problems.title": "",
-  "acp_problems.tooltip": ""
+  "acp_problems.dismiss": "忽略",
+  "acp_problems.fix": "修复",
+  "acp_problems.fix_tooltip": "将问题发送给智能体修复",
+  "acp_problems.gave_up": " · 自动修复 {count} 次后仍保留",
+  "acp_problems.hide_problems": "隐藏问题",
+  "acp_problems.show_problems": "显示问题",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, other {新增 # 个警告}}} other {{warnings, plural, =0 {新增 {errors} 个错误} other {新增 {errors} 个错误、# 个警告}}}}",
+  "acp_problems.tooltip": "上一轮在智能体修改的文件中遗留的问题"
 }

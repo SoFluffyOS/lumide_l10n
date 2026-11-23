@@ -1,12 +1,12 @@
 {
-  "ide_todos.collapse_all": "",
-  "ide_todos.filter_hint": "",
-  "ide_todos.go_to_line": "",
-  "ide_todos.none_in_workspace": "",
-  "ide_todos.none_match": "",
-  "ide_todos.refresh": "",
-  "ide_todos.showing_first": "",
-  "ide_todos.tags": "",
-  "ide_todos.title": "",
-  "ide_todos.title_count": ""
+  "ide_todos.collapse_all": "Thu gọn tất cả",
+  "ide_todos.filter_hint": "Lọc TODO...",
+  "ide_todos.go_to_line": "Đi đến dòng {line}",
+  "ide_todos.none_in_workspace": "Không có TODO nào trong không gian làm việc này",
+  "ide_todos.none_match": "Không có TODO nào khớp",
+  "ide_todos.refresh": "Làm mới",
+  "ide_todos.showing_first": "Đang hiển thị {count} TODO đầu tiên",
+  "ide_todos.tags": "Thẻ",
+  "ide_todos.title": "TODO",
+  "ide_todos.title_count": "TODO · {count}"
 }
