@@ -1,0 +1,14 @@
+{
+  "acp_environment.add_variable": "Добавить переменную",
+  "acp_environment.command": "Команда",
+  "acp_environment.dialog_title": "Окружение · {agent}",
+  "acp_environment.invalid_name": "Буквы, цифры и _",
+  "acp_environment.name_hint": "ИМЯ",
+  "acp_environment.named_twice": "Указано дважды",
+  "acp_environment.not_saved": "Не удалось сохранить окружение: {error}",
+  "acp_environment.note": "Добавляется в окружение агента при запуске. «Значение» хранится в системной связке ключей; «Команда» каждый раз выполняется в вашей оболочке, а её вывод становится значением — так токен можно получать напрямую, например через `gh auth token --user work`.",
+  "acp_environment.remove": "Удалить",
+  "acp_environment.saved": "Сохранено. {agent} применит настройки при следующем запуске.",
+  "acp_environment.title": "Переменные окружения",
+  "acp_environment.value": "Значение"
+}

@@ -1,0 +1,13 @@
+{
+  "remote_ssh.cannot_download": "Не удалось загрузить сервер для хостов {platform}: {error}",
+  "remote_ssh.cannot_reach": "Нет связи с {host}: {error}",
+  "remote_ssh.damaged": "Загруженный сервер для хостов {platform} повреждён. Повторите попытку.",
+  "remote_ssh.download_failed": "Не удалось загрузить {asset}: HTTP {status}.",
+  "remote_ssh.forward_stopped": "Проброс порта {forward} остановлен после переподключения: {reason}",
+  "remote_ssh.install_failed": "Не удалось установить сервер на {host}: {error}",
+  "remote_ssh.no_local_bundle": "В этой сборке Lumide нет сервера для хостов {platform} ({path}). Укажите путь к папке с пакетами сервера в LUMIDE_SERVER_BUNDLES.",
+  "remote_ssh.no_release_server": "В Lumide {version} нет сервера для хостов {platform}.",
+  "remote_ssh.no_release_server_yet": "В Lumide {version} пока нет сервера для хостов {platform} ({uri}).",
+  "remote_ssh.unsupported_host": "Хосты {system} не поддерживаются.",
+  "remote_ssh.upload_timeout": "{minutes, plural, one {Загрузка сервера на {host} заняла больше # минуты. Проверьте соединение и повторите попытку.} few {Загрузка сервера на {host} заняла больше # минут. Проверьте соединение и повторите попытку.} many {Загрузка сервера на {host} заняла больше # минут. Проверьте соединение и повторите попытку.} other {Загрузка сервера на {host} заняла больше # минуты. Проверьте соединение и повторите попытку.}}"
+}

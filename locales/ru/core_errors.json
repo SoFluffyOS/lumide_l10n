@@ -1,0 +1,12 @@
+{
+  "core_errors.compress_failed": "Ошибка сжатия",
+  "core_errors.directory_already_exists": "Каталог уже существует",
+  "core_errors.directory_not_found": "Каталог не найден",
+  "core_errors.file_already_exists": "Файл уже существует",
+  "core_errors.file_not_found": "Файл не найден",
+  "core_errors.no_app_for_url": "Нет приложения для открытия URL",
+  "core_errors.not_a_directory": "Не является каталогом",
+  "core_errors.not_supported": "Не поддерживается",
+  "core_errors.open_failed": "Не удалось открыть",
+  "core_errors.unsupported_file": "Неподдерживаемый файл"
+}

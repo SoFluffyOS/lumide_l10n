@@ -1,0 +1,22 @@
+{
+  "corgi_stash.apply": "Применить",
+  "corgi_stash.apply_stash": "Применить stash",
+  "corgi_stash.apply_tooltip": "Применить выбранную запись stash",
+  "corgi_stash.changed_files": "{count, plural, one {# изменённый файл} few {# изменённых файла} many {# изменённых файлов} other {# изменённого файла}}",
+  "corgi_stash.collapse": "Свернуть {name}",
+  "corgi_stash.drop": "Удалить",
+  "corgi_stash.drop_message": "Безвозвратно удалить эту запись stash?\n\n{message}",
+  "corgi_stash.drop_title": "Удалить stash",
+  "corgi_stash.expand": "Развернуть {name}",
+  "corgi_stash.filter_hint": "Фильтр stash…",
+  "corgi_stash.load_files_failed": "Не удалось загрузить файлы stash: {error}",
+  "corgi_stash.no_file_changes": "В этой записи stash нет изменений файлов",
+  "corgi_stash.no_match": "Записи stash не найдены",
+  "corgi_stash.none": "Нет изменений в stash",
+  "corgi_stash.pop": "Извлечь",
+  "corgi_stash.pop_message": "Применить эту запись stash и удалить её из списка?",
+  "corgi_stash.pop_title": "Извлечь stash",
+  "corgi_stash.pop_tooltip": "Применить и удалить выбранную запись stash",
+  "corgi_stash.refresh": "Обновить stash",
+  "corgi_stash.select_to_preview": "Выберите запись stash для просмотра файлов"
+}

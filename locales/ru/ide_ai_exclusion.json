@@ -1,0 +1,12 @@
+{
+  "ide_ai_exclusion.add": "Добавить",
+  "ide_ai_exclusion.always_kept": "Всегда скрыто от ИИ: {patterns}",
+  "ide_ai_exclusion.done": "Готово",
+  "ide_ai_exclusion.explanation": "В настройках ({scope}), в формате gitignore; !pattern разрешает файл. Файл .aiignore в папке рабочей области добавляет свои правила. Агентам, читающим файлы своими инструментами, нужны собственные правила.",
+  "ide_ai_exclusion.kept": "Скрыто от ИИ",
+  "ide_ai_exclusion.may_read": "Доступно для ИИ",
+  "ide_ai_exclusion.no_patterns": "Своих шаблонов пока нет.",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  или  !.env.example",
+  "ide_ai_exclusion.test_hint": "Проверить путь: config/prod/.env",
+  "ide_ai_exclusion.title": "Файлы, скрытые от ИИ"
+}

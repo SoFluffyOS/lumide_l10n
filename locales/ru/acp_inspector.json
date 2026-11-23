@@ -1,0 +1,18 @@
+{
+  "acp_inspector.all": "Все",
+  "acp_inspector.auto_scroll_off": "Автопрокрутка: ВЫКЛ",
+  "acp_inspector.auto_scroll_on": "Автопрокрутка: ВКЛ",
+  "acp_inspector.clear_logs": "Очистить журнал",
+  "acp_inspector.close": "Закрыть",
+  "acp_inspector.copied": "Скопировано!",
+  "acp_inspector.copy_json": "Копировать JSON",
+  "acp_inspector.copy_payload": "Копировать JSON-данные",
+  "acp_inspector.filter_hint": "Фильтр по методу или тексту…",
+  "acp_inspector.message_count": "{count, plural, one {# сообщение} few {# сообщения} many {# сообщений} other {# сообщения}}",
+  "acp_inspector.no_messages": "Сообщения не найдены",
+  "acp_inspector.notifications": "Уведомления",
+  "acp_inspector.requests": "Запросы",
+  "acp_inspector.responses": "Ответы",
+  "acp_inspector.select_message": "Выберите сообщение для просмотра данных JSON-RPC",
+  "acp_inspector.title": "Инспектор протокола ACP"
+}

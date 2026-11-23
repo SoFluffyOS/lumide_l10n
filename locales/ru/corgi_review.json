@@ -1,0 +1,16 @@
+{
+  "corgi_review.back_to_graph": "Назад к графу",
+  "corgi_review.discard": "Отменить",
+  "corgi_review.discard_file": "Отменить изменения файла",
+  "corgi_review.discard_message": "Восстановить {path} из HEAD, включая индексированные изменения?",
+  "corgi_review.discard_title": "Отменить изменения",
+  "corgi_review.no_uncommitted": "Нет незакоммиченных изменений",
+  "corgi_review.partly_staged": "Частично в индексе",
+  "corgi_review.stage_file": "Индексировать файл",
+  "corgi_review.stage_hunk": "Индексировать фрагмент",
+  "corgi_review.staged": "В индексе",
+  "corgi_review.uncommitted_title": "Незакоммиченные изменения",
+  "corgi_review.unstage_file": "Убрать файл из индекса",
+  "corgi_review.unstage_hunk": "Убрать фрагмент из индекса",
+  "corgi_review.unstaged": "Не в индексе"
+}

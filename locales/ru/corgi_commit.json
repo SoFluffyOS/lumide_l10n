@@ -1,0 +1,20 @@
+{
+  "corgi_commit.amend_commit": "Дополнить коммит",
+  "corgi_commit.commit": "Коммит",
+  "corgi_commit.commit_changes": "Закоммитить изменения",
+  "corgi_commit.commit_staged": "Закоммитить ({count})",
+  "corgi_commit.commit_to_repositories": "{count, plural, one {Коммит в # репозиторий} few {Коммит в # репозитория} many {Коммит в # репозиториев} other {Коммит в # репозитория}}",
+  "corgi_commit.committed": "Коммит выполнен!",
+  "corgi_commit.extra_lines": "{count, plural, one {+# строка} few {+# строки} many {+# строк} other {+# строки}}",
+  "corgi_commit.generate": "Сгенерировать сообщение коммита",
+  "corgi_commit.hint": "Что изменилось?",
+  "corgi_commit.more_options": "Дополнительные параметры",
+  "corgi_commit.no_provider_message": "Сначала выберите провайдера ИИ-дополнения в строке состояния.",
+  "corgi_commit.no_provider_title": "Нет ИИ-провайдера",
+  "corgi_commit.nothing_staged": "Ничего не индексировано",
+  "corgi_commit.nothing_suggested": "{provider} не предложил сообщение коммита.",
+  "corgi_commit.nothing_to_commit": "Нечего коммитить",
+  "corgi_commit.recent_messages": "Недавние сообщения",
+  "corgi_commit.stage_to_generate": "Индексируйте изменения, чтобы сгенерировать сообщение",
+  "corgi_commit.timed_out": "{provider} не успел предложить сообщение коммита."
+}

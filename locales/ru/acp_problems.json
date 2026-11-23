@@ -1,0 +1,10 @@
+{
+  "acp_problems.dismiss": "Скрыть",
+  "acp_problems.fix": "Исправить",
+  "acp_problems.fix_tooltip": "Отправить проблемы агенту на исправление",
+  "acp_problems.gave_up": " · Остались после {count} автоисправлений",
+  "acp_problems.hide_problems": "Скрыть проблемы",
+  "acp_problems.show_problems": "Показать проблемы",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, one {# новое предупреждение} few {# новых предупреждения} many {# новых предупреждений} other {# нового предупреждения}}} one {{warnings, plural, =0 {{errors} новая ошибка} one {{errors} новая ошибка, # предупреждение} few {{errors} новая ошибка, # предупреждения} many {{errors} новая ошибка, # предупреждений} other {{errors} новая ошибка, # предупреждения}}} few {{warnings, plural, =0 {{errors} новые ошибки} one {{errors} новые ошибки, # предупреждение} few {{errors} новые ошибки, # предупреждения} many {{errors} новые ошибки, # предупреждений} other {{errors} новые ошибки, # предупреждения}}} many {{warnings, plural, =0 {{errors} новых ошибок} one {{errors} новых ошибок, # предупреждение} few {{errors} новых ошибок, # предупреждения} many {{errors} новых ошибок, # предупреждений} other {{errors} новых ошибок, # предупреждения}}} other {{warnings, plural, =0 {{errors} новой ошибки} one {{errors} новой ошибки, # предупреждение} few {{errors} новой ошибки, # предупреждения} many {{errors} новой ошибки, # предупреждений} other {{errors} новой ошибки, # предупреждения}}}}",
+  "acp_problems.tooltip": "Проблемы, оставшиеся после последнего шага в файлах, изменённых агентом"
+}

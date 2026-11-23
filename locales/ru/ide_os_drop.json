@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "Файлы откроются в редакторе. Чтобы открыть папку вместо добавления, перетащите её на верхнюю панель или удерживайте {modifier}",
+  "ide_os_drop.add_to_workspace_title": "Добавить в рабочую область",
+  "ide_os_drop.copied": "{count, plural, =1 {Скопирован 1 файл в {folder}.} one {Скопирован # файл в {folder}.} few {Скопировано # файла в {folder}.} many {Скопировано # файлов в {folder}.} other {Скопировано # файла в {folder}.}}",
+  "ide_os_drop.copy_failed": "Не удалось скопировать файлы в {folder}: {error}",
+  "ide_os_drop.copy_into_detail": "Файлы будут скопированы сюда; папки откроются как рабочая область",
+  "ide_os_drop.copy_into_title": "Копировать в {folder}",
+  "ide_os_drop.file_outside": "Файл {name} находится вне {workspace, select, shared {общей рабочей области} other {удалённой рабочей области}}, поэтому его нельзя открыть здесь.",
+  "ide_os_drop.files_outside": "Файлы ({count}) находятся вне {workspace, select, shared {общей рабочей области} other {удалённой рабочей области}}, поэтому их нельзя открыть здесь.",
+  "ide_os_drop.guest_folders_refused": "В общую рабочую область нельзя добавлять папки.",
+  "ide_os_drop.open_detail": "Папки откроются как рабочая область; файлы откроются в редакторе",
+  "ide_os_drop.open_folder_detail": "Папки заменят текущую рабочую область; файлы откроются в редакторе",
+  "ide_os_drop.open_folder_title": "Открыть папку",
+  "ide_os_drop.open_in_editor_title": "Открыть в редакторе",
+  "ide_os_drop.open_title": "Открыть",
+  "ide_os_drop.open_zone": "Перетащите папки сюда, чтобы открыть их вместо добавления",
+  "ide_os_drop.remote_files_only": "Открываются только файлы внутри удалённых папок",
+  "ide_os_drop.remote_folders_refused": "Папки с этого компьютера нельзя добавить в удалённую рабочую область.",
+  "ide_os_drop.replace": "Заменить",
+  "ide_os_drop.replace_message": "В папке {folder} уже есть {names}. Копирование заменит их.",
+  "ide_os_drop.replace_title": "{count, plural, =1 {Заменить {name}?} one {Заменить # файл?} few {Заменить # файла?} many {Заменить # файлов?} other {Заменить # файла?}}",
+  "ide_os_drop.shared_files_only": "Открываются только файлы внутри общих папок"
+}

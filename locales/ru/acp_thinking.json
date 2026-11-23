@@ -1,0 +1,22 @@
+{
+  "acp_thinking.awaiting": "Лиса ждёт `await` светлого будущего…",
+  "acp_thinking.building": "Строю дерево зависимостей (чтобы залезть повыше)…",
+  "acp_thinking.camouflaging": "Маскирую фоновые процессы в белом снегу…",
+  "acp_thinking.curling_up": "Сворачиваюсь калачиком с уютным скриптом…",
+  "acp_thinking.darting": "Лиса несётся по сугробам на чистом Dart…",
+  "acp_thinking.digging": "Рою свежую нору для этих файлов…",
+  "acp_thinking.hot_reloading": "Делаю hot reload всей лисьей норы…",
+  "acp_thinking.lighter": "Стараюсь быть легче, чем VS Code на диете…",
+  "acp_thinking.listening": "Прислушиваюсь: где в тундре пищит синтаксическая ошибка…",
+  "acp_thinking.optimizing": "Оптимизирую: максимум пушистости, минимум лагов…",
+  "acp_thinking.painting": "Крашу дерево виджетов в арктический белый…",
+  "acp_thinking.pouncing": "Мышкую баги глубоко под снегом…",
+  "acp_thinking.refusing": "Лиса наотрез отказывается грузить неоновые градиенты…",
+  "acp_thinking.rendering": "Рендерю подозрительно пушистый интерфейс…",
+  "acp_thinking.sharpening": "Точу когти о минималистичные углы…",
+  "acp_thinking.shedding": "Линяю от легаси-кода к новому релизу…",
+  "acp_thinking.sniffing": "Вынюхиваю утечки памяти по свежему следу…",
+  "acp_thinking.sweeping": "Заметаю хвостом лишние артефакты UI…",
+  "acp_thinking.thinking": "Хитрю по-лисьи…",
+  "acp_thinking.tracking": "Выслеживаю баги по следам в кодовой базе…"
+}

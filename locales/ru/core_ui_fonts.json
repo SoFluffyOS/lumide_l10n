@@ -1,0 +1,13 @@
+{
+  "core_ui_fonts.default_font": "По умолчанию",
+  "core_ui_fonts.monospace_only": "Только моноширинные шрифты",
+  "core_ui_fonts.no_fonts": "Шрифты не найдены",
+  "core_ui_fonts.sample_text": "Быстрая рыжая лиса 123",
+  "core_ui_fonts.search_hint": "Поиск шрифтов…",
+  "core_ui_fonts.source": "{source, select, system {Системный} google {Google} other {По умолчанию}}",
+  "core_ui_fonts.source_font": "{source, select, system {Системный шрифт} google {Шрифт Google} other {Шрифт по умолчанию}}",
+  "core_ui_fonts.source_monospace": "{source} / моноширинный",
+  "core_ui_fonts.system_default": "Системный по умолчанию",
+  "core_ui_fonts.title": "Семейство шрифтов",
+  "core_ui_fonts.use_platform_default": "Использовать системный шрифт по умолчанию"
+}

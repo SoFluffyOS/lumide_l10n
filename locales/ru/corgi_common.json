@@ -1,0 +1,17 @@
+{
+  "corgi_common.cancel": "Отмена",
+  "corgi_common.checkout": "Переключиться",
+  "corgi_common.collapse": "Свернуть {name}",
+  "corgi_common.copy_name": "Копировать имя",
+  "corgi_common.copy_names": "Копировать имена",
+  "corgi_common.create": "Создать",
+  "corgi_common.delete": "Удалить",
+  "corgi_common.expand": "Развернуть {name}",
+  "corgi_common.list_view": "Список",
+  "corgi_common.no_files": "Нет файлов",
+  "corgi_common.ok": "ОК",
+  "corgi_common.refresh": "Обновить",
+  "corgi_common.remove": "Удалить",
+  "corgi_common.rename": "Переименовать",
+  "corgi_common.tree_view": "Дерево"
+}

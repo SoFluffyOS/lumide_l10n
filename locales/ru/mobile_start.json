@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "Отмена",
+  "mobile_start.clone_repository": "Клонировать репозиторий…",
+  "mobile_start.clone_repository_detail": "По HTTPS, с токеном при необходимости",
+  "mobile_start.connect_ssh": "Подключиться по SSH…",
+  "mobile_start.connect_ssh_detail": "Работайте на любом компьютере с доступом по SSH",
+  "mobile_start.copy_ssh_key": "{device, select, phone {Копировать SSH-ключ телефона} other {Копировать SSH-ключ планшета}}",
+  "mobile_start.copy_ssh_key_detail": "Чтобы хост пускал без пароля",
+  "mobile_start.create": "Создать",
+  "mobile_start.join_session": "Подключиться к сессии…",
+  "mobile_start.join_session_detail": "Откройте ссылку-приглашение вместе с агентами",
+  "mobile_start.name": "Имя",
+  "mobile_start.new_project": "Новый проект…",
+  "mobile_start.new_project_title": "Новый проект",
+  "mobile_start.on_another_computer": "На другом компьютере",
+  "mobile_start.on_this_device": "{device, select, phone {На этом телефоне} other {На этом планшете}}",
+  "mobile_start.open_folder": "Открыть папку…",
+  "mobile_start.open_folder_detail": "{device, select, phone {Любую папку на этом телефоне} other {Любую папку на этом планшете}}",
+  "mobile_start.run_code": "Запуск кода",
+  "mobile_start.run_code_in_termux": "Запуск кода в Termux",
+  "mobile_start.ssh_key_copied": "SSH-ключ этого телефона скопирован. Добавьте его в ~/.ssh/authorized_keys на хосте для входа без пароля."
+}

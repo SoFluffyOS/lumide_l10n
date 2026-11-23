@@ -1,0 +1,8 @@
+{
+  "web_ide.failed_to_initialize": "Ошибка инициализации: {error}",
+  "web_ide.join_title": "Подключение ({host}) — Lumide",
+  "web_ide.join_title_no_host": "Подключение — Lumide",
+  "web_ide.loading_workspace": "Загрузка рабочей области",
+  "web_ide.workspace": "Рабочая область",
+  "web_ide.you_left": "Вы покинули сессию ({host}). {reason}"
+}

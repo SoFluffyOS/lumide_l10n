@@ -1,0 +1,19 @@
+{
+  "core_ui_agent_comments.add_comment": "Добавить комментарий агенту",
+  "core_ui_agent_comments.comment_count": "{count, plural, one {# комментарий} few {# комментария} many {# комментариев} other {# комментария}}",
+  "core_ui_agent_comments.delete_comment": "Удалить комментарий",
+  "core_ui_agent_comments.edit_comment": "Редактировать комментарий",
+  "core_ui_agent_comments.hide_comments": "Скрыть комментарии",
+  "core_ui_agent_comments.hint": "Что агент должен здесь изменить?",
+  "core_ui_agent_comments.line": "Строка {line}",
+  "core_ui_agent_comments.lines": "Строки {start}–{end}",
+  "core_ui_agent_comments.open_in": "Открыть в {location}",
+  "core_ui_agent_comments.remove_comment": "Удалить комментарий",
+  "core_ui_agent_comments.save": "Сохранить",
+  "core_ui_agent_comments.save_for_host": "{count, plural, =1 {Сохранить для хоста} one {Сохранить # для хоста} few {Сохранить # для хоста} many {Сохранить # для хоста} other {Сохранить # для хоста}}",
+  "core_ui_agent_comments.send": "{count, plural, =0 {Отправить} =1 {Отправить} one {Отправить #} few {Отправить #} many {Отправить #} other {Отправить #}}",
+  "core_ui_agent_comments.send_to_agent": "{count, plural, =0 {Отправить агенту} =1 {Отправить агенту} one {Отправить агенту # комментарий} few {Отправить агенту # комментария} many {Отправить агенту # комментариев} other {Отправить агенту # комментария}}",
+  "core_ui_agent_comments.show_comments": "Показать комментарии",
+  "core_ui_agent_comments.waiting_for_agent": "· ожидание агента",
+  "core_ui_agent_comments.with_shortcut": "{action} ({shortcut})"
+}

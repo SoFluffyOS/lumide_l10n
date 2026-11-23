@@ -1,0 +1,10 @@
+{
+  "core_ui_image_preview.copy_file_path": "Копировать путь к файлу",
+  "core_ui_image_preview.hide_checkerboard": "Скрыть шахматную сетку",
+  "core_ui_image_preview.load_failed": "Не удалось загрузить изображение",
+  "core_ui_image_preview.open_in_default_viewer": "Открыть в программе по умолчанию",
+  "core_ui_image_preview.reset_zoom": "Сбросить масштаб",
+  "core_ui_image_preview.show_checkerboard": "Показать шахматную сетку",
+  "core_ui_image_preview.zoom_in": "Увеличить",
+  "core_ui_image_preview.zoom_out": "Уменьшить"
+}

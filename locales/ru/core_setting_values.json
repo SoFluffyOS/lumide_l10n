@@ -1,0 +1,19 @@
+{
+  "core_setting_values.ai_completion_eager": "Сразу",
+  "core_setting_values.ai_completion_subtle": "По клавише",
+  "core_setting_values.git_hosting_custom": "Пользовательский",
+  "core_setting_values.inlay_hints_off": "Выкл.",
+  "core_setting_values.inlay_hints_off_unless_pressed": "Выкл. (пока не нажата клавиша)",
+  "core_setting_values.inlay_hints_on": "Вкл.",
+  "core_setting_values.inlay_hints_on_unless_pressed": "Вкл. (скрывать по клавише)",
+  "core_setting_values.structure_sort_kind": "По типу",
+  "core_setting_values.structure_sort_name": "По имени",
+  "core_setting_values.structure_sort_position": "По порядку в файле",
+  "core_setting_values.vim_clipboard_internal": "Внутренние регистры",
+  "core_setting_values.vim_clipboard_primary": "Основное выделение",
+  "core_setting_values.vim_clipboard_system": "Системный буфер обмена",
+  "core_setting_values.vim_indicator_capsule_chip": "Капсула",
+  "core_setting_values.vim_indicator_disabled": "Отключён",
+  "core_setting_values.vim_indicator_simple_text": "Простой текст",
+  "core_setting_values.vim_indicator_vim_string": "Строка Vim"
+}

@@ -1,0 +1,18 @@
+{
+  "corgi_remotes.add_failed": "Не удалось добавить удалённый репозиторий",
+  "corgi_remotes.add_remote": "Добавить удалённый репозиторий…",
+  "corgi_remotes.copy_url": "Копировать URL",
+  "corgi_remotes.edit": "Изменить…",
+  "corgi_remotes.edit_failed": "Не удалось изменить удалённый репозиторий",
+  "corgi_remotes.fetch_all": "Загрузить все",
+  "corgi_remotes.fetch_failed": "Не удалось загрузить из удалённого репозитория",
+  "corgi_remotes.fetch_remote": "Загрузить ''{name}''",
+  "corgi_remotes.fetch_remote_keys": "Загрузить ''{name}'' ({keys})",
+  "corgi_remotes.fetched": "Загружено: {name}",
+  "corgi_remotes.fetching": "Загрузка {name}…",
+  "corgi_remotes.push_all_tags": "Отправить все теги в ''{name}''",
+  "corgi_remotes.remove": "Удалить…",
+  "corgi_remotes.remove_failed": "Не удалось удалить удалённый репозиторий",
+  "corgi_remotes.remove_message": "Удалить удалённый репозиторий ''{name}'' и его отслеживаемые ветки?",
+  "corgi_remotes.remove_title": "Удалить удалённый репозиторий"
+}

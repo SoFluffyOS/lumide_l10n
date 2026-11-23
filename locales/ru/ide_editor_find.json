@@ -1,0 +1,15 @@
+{
+  "ide_editor_find.close": "Закрыть",
+  "ide_editor_find.find_hint": "Найти",
+  "ide_editor_find.match_case": "Учитывать регистр",
+  "ide_editor_find.match_whole_word": "Слово целиком",
+  "ide_editor_find.next_match": "Следующее совпадение",
+  "ide_editor_find.no_results": "0 результатов",
+  "ide_editor_find.previous_match": "Предыдущее совпадение",
+  "ide_editor_find.replace": "Заменить",
+  "ide_editor_find.replace_all": "Заменить все",
+  "ide_editor_find.replace_hint": "Заменить на",
+  "ide_editor_find.searching": "Поиск…",
+  "ide_editor_find.toggle_replace": "Показать/скрыть замену",
+  "ide_editor_find.use_regex": "Регулярное выражение"
+}

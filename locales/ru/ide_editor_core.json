@@ -1,0 +1,15 @@
+{
+  "ide_editor_core.close": "Закрыть",
+  "ide_editor_core.code_actions": "{count, plural, one {Действия с кодом, # пункт} few {Действия с кодом, # пункта} many {Действия с кодом, # пунктов} other {Действия с кодом, # пункта}}",
+  "ide_editor_core.copy_diagnostics": "Копировать диагностику",
+  "ide_editor_core.diff_popup": "Окно различий",
+  "ide_editor_core.documentation": "Документация",
+  "ide_editor_core.function_signature": "Сигнатура функции: {signature}",
+  "ide_editor_core.go_to_definition": "Перейти к определению",
+  "ide_editor_core.invalid_regular_expression": "Недопустимое регулярное выражение.",
+  "ide_editor_core.jump_to_line": "Перейти к строке {line} {arrow}",
+  "ide_editor_core.revert": "Откатить",
+  "ide_editor_core.search_failed": "Ошибка поиска.",
+  "ide_editor_core.search_timed_out": "Время ожидания поиска истекло.",
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} из {total}"
+}

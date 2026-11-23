@@ -1,0 +1,23 @@
+{
+  "ide_bookmarks.add_bookmark": "Добавить закладку",
+  "ide_bookmarks.bookmark": "Закладка",
+  "ide_bookmarks.cancel": "Отмена",
+  "ide_bookmarks.empty": "Закладок пока нет",
+  "ide_bookmarks.filter_hint": "Фильтр закладок…",
+  "ide_bookmarks.go_to_line": "Перейти к строке {line}",
+  "ide_bookmarks.line": "Строка {line}",
+  "ide_bookmarks.name_bookmark": "Назвать закладку…",
+  "ide_bookmarks.name_label": "Название",
+  "ide_bookmarks.name_title": "Назвать закладку",
+  "ide_bookmarks.no_match": "Закладки не найдены",
+  "ide_bookmarks.remove": "Удалить",
+  "ide_bookmarks.remove_all": "Удалить все",
+  "ide_bookmarks.remove_all_message": "{count, plural, one {Будет удалена # закладка в этой рабочей области.} few {Будут удалены # закладки в этой рабочей области.} many {Будут удалены # закладок в этой рабочей области.} other {Будет удалено # закладки в этой рабочей области.}}",
+  "ide_bookmarks.remove_all_title": "Удалить все закладки?",
+  "ide_bookmarks.remove_bookmark": "Удалить закладку",
+  "ide_bookmarks.rename": "Переименовать…",
+  "ide_bookmarks.rename_bookmark": "Переименовать закладку…",
+  "ide_bookmarks.save": "Сохранить",
+  "ide_bookmarks.title": "Закладки",
+  "ide_bookmarks.title_count": "Закладки · {count}"
+}

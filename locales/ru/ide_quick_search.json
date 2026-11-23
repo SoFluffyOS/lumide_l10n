@@ -1,0 +1,23 @@
+{
+  "ide_quick_search.commands_hint": "Введите команду…",
+  "ide_quick_search.dismiss": "Закрыть",
+  "ide_quick_search.document_symbols_hint": "Поиск символов в файле…",
+  "ide_quick_search.files_hint": "Поиск файлов по имени…",
+  "ide_quick_search.hide_gitignored": "Скрыть файлы из .gitignore",
+  "ide_quick_search.mode_commands": ">команды",
+  "ide_quick_search.mode_files": "файлы",
+  "ide_quick_search.mode_symbols": "@символы",
+  "ide_quick_search.mode_workspace": "#рабочая область",
+  "ide_quick_search.navigate_here": "Перейти сюда (не закрывая поиск)",
+  "ide_quick_search.no_file_language_server": "Для этого типа файлов не запущен языковой сервер.",
+  "ide_quick_search.no_results": "Ничего не найдено",
+  "ide_quick_search.no_workspace_language_server": "В этой рабочей области не запущен языковой сервер.",
+  "ide_quick_search.only_files_in": "Только файлы в {folder}",
+  "ide_quick_search.open_file_first": "Сначала откройте файл для поиска символов документа.",
+  "ide_quick_search.open_in_editor": "Открыть в редакторе (не закрывая поиск)",
+  "ide_quick_search.open_without_closing": "открыть без закрытия",
+  "ide_quick_search.recent_files": "Недавние файлы",
+  "ide_quick_search.show_gitignored": "Показать файлы из .gitignore",
+  "ide_quick_search.type_prefix": "Введите: ",
+  "ide_quick_search.workspace_symbols_hint": "Поиск символов в рабочей области…"
+}

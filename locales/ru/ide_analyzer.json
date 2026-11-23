@@ -1,0 +1,19 @@
+{
+  "ide_analyzer.collapse_all": "Свернуть всё",
+  "ide_analyzer.collapse_file": "Свернуть файл",
+  "ide_analyzer.copy": "{scope, select, problem {Копировать проблему} file {Копировать проблемы файла} other {Копировать все проблемы}}",
+  "ide_analyzer.errors": "Ошибки",
+  "ide_analyzer.errors_only": "Только ошибки",
+  "ide_analyzer.expand_all": "Развернуть всё",
+  "ide_analyzer.expand_file": "Развернуть файл",
+  "ide_analyzer.filter_hint": "Фильтр проблем…",
+  "ide_analyzer.go_to_line": "Перейти к строке {line}",
+  "ide_analyzer.hints": "Подсказки",
+  "ide_analyzer.info": "Сведения",
+  "ide_analyzer.no_matching_problems": "Подходящие проблемы не найдены",
+  "ide_analyzer.no_problems": "Проблем нет",
+  "ide_analyzer.outside_workspace": "Вне рабочей области",
+  "ide_analyzer.refresh": "Обновить",
+  "ide_analyzer.show_problems": "Показать проблемы",
+  "ide_analyzer.warnings": "Предупреждения"
+}

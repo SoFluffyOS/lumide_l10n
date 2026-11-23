@@ -1,0 +1,23 @@
+{
+  "core_ui_common.cancel": "Отмена",
+  "core_ui_common.clear": "Очистить",
+  "core_ui_common.click_to_filter": "Нажмите для фильтрации",
+  "core_ui_common.close": "Закрыть",
+  "core_ui_common.copy": "Копировать",
+  "core_ui_common.cut": "Вырезать",
+  "core_ui_common.delete": "Удалить",
+  "core_ui_common.dismiss": "Скрыть",
+  "core_ui_common.live_text": "Онлайн-текст",
+  "core_ui_common.load_failed_try_again": "Не удалось загрузить. Повторить",
+  "core_ui_common.look_up": "Найти в словаре",
+  "core_ui_common.more": "Ещё",
+  "core_ui_common.notification_error": "Ошибка",
+  "core_ui_common.notification_info": "Информация",
+  "core_ui_common.notification_success": "Готово",
+  "core_ui_common.notification_warning": "Предупреждение",
+  "core_ui_common.paste": "Вставить",
+  "core_ui_common.search_web": "Найти в интернете",
+  "core_ui_common.select_all": "Выделить всё",
+  "core_ui_common.select_an_option": "Выберите вариант",
+  "core_ui_common.share": "Поделиться"
+}

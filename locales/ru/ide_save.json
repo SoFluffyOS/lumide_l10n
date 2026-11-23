@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "Файл изменился во время сохранения",
+  "ide_save.created_externally": "Файл был создан извне. Перезагрузите его перед сохранением.",
+  "ide_save.deleted_externally": "Файл был удалён извне. Перезагрузите или откройте его заново перед сохранением.",
+  "ide_save.does_not_exist": "Файл не существует: {path}",
+  "ide_save.editor_changed": "Редактор изменился во время сохранения.",
+  "ide_save.editor_closed": "Редактор был закрыт во время сохранения",
+  "ide_save.failed": "Не удалось сохранить: {reason}",
+  "ide_save.failed_to_prepare": "Не удалось подготовить сохранение: {reason}",
+  "ide_save.file_changed_close": "Файл изменился во время сохранения. Сохраните снова перед закрытием.",
+  "ide_save.modified_externally": "Файл был изменён извне. Перезагрузите или проигнорируйте внешние изменения перед сохранением.",
+  "ide_save.not_open_on_host": "Файл не открыт на хосте.",
+  "ide_save.permission_denied": "Нет доступа: {reason}",
+  "ide_save.read_only": "Файл открыт только для чтения",
+  "ide_save.read_only_path": "Файл только для чтения: {path}",
+  "ide_save.truncated_preview": "Обрезанный предпросмотр нельзя сохранить",
+  "ide_save.untitled_before_closing": "Сохраните безымянный файл перед закрытием рабочей области."
+}

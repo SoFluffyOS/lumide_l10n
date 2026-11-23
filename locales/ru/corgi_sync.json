@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "Загрузка (fetch) завершена",
+  "corgi_sync.fetch_failed": "Ошибка загрузки (fetch)",
+  "corgi_sync.fetching": "Загрузка (fetch)…",
+  "corgi_sync.force_push_complete": "Принудительная отправка завершена",
+  "corgi_sync.force_push_failed": "Ошибка принудительной отправки",
+  "corgi_sync.force_push_message": "Удалённая ветка будет перезаписана вашими локальными коммитами с параметром --force-with-lease.\n\nЭто безопасно, только если вы единственный работаете с этой веткой.",
+  "corgi_sync.force_push_title": "Принудительная отправка",
+  "corgi_sync.force_pushing": "Принудительная отправка…",
+  "corgi_sync.pull_complete": "Получение (pull) завершено",
+  "corgi_sync.pull_failed": "Ошибка получения (pull)",
+  "corgi_sync.pull_rebase": "Получить с rebase",
+  "corgi_sync.pull_rebase_complete": "Получение с rebase завершено",
+  "corgi_sync.pull_rebase_failed": "Ошибка получения с rebase",
+  "corgi_sync.pull_rebase_message": "Обычный git pull не смог объединить ваши локальные коммиты с изменениями из upstream.\n\nВыполнить git pull --rebase, чтобы перенести локальные коммиты поверх удалённой ветки?",
+  "corgi_sync.pull_rebase_title": "Получить с rebase?",
+  "corgi_sync.pulling": "Получение (pull)…",
+  "corgi_sync.pulling_rebase": "Получение с rebase…",
+  "corgi_sync.push_complete": "Отправка (push) завершена",
+  "corgi_sync.push_failed": "Ошибка отправки (push)",
+  "corgi_sync.pushing": "Отправка (push)…",
+  "corgi_sync.refreshing": "Обновление…"
+}

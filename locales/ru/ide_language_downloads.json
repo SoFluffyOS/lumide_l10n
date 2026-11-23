@@ -1,0 +1,10 @@
+{
+  "ide_language_downloads.download_detail": "{englishName} · Скачать, переведено {percent}%",
+  "ide_language_downloads.download_failed": "Не удалось скачать «{name}». {reason}",
+  "ide_language_downloads.downloading": "Загрузка «{name}»…",
+  "ide_language_downloads.failed_corrupt": "Загруженный файл повреждён. Попробуйте позже.",
+  "ide_language_downloads.failed_network": "Не удалось подключиться к GitHub. Проверьте соединение и повторите попытку.",
+  "ide_language_downloads.failed_not_listed": "Этот язык сейчас недоступен для загрузки.",
+  "ide_language_downloads.failed_storage": "Lumide не удалось сохранить файл на этом устройстве. Освободите место и повторите попытку.",
+  "ide_language_downloads.installed_detail": "{englishName} · переведено {percent}%"
+}

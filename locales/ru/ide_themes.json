@@ -1,0 +1,19 @@
+{
+  "ide_themes.active": "Активна",
+  "ide_themes.apply": "Применить",
+  "ide_themes.built_in": "Встроенная",
+  "ide_themes.cancel": "Отмена",
+  "ide_themes.change_color_theme_command": "Сменить цветовую тему",
+  "ide_themes.change_icon_theme_command": "Сменить тему иконок",
+  "ide_themes.change_theme_tooltip": "Предпросмотр и выбор темы",
+  "ide_themes.dark_themes": "Тёмные темы",
+  "ide_themes.default_icons": "По умолчанию (Lucide Icons)",
+  "ide_themes.default_theme": "По умолчанию",
+  "ide_themes.light_themes": "Светлые темы",
+  "ide_themes.picker_subtitle": "Оцените подсветку синтаксиса и выберите тему.",
+  "ide_themes.select_color_theme": "Выбрать цветовую тему",
+  "ide_themes.select_icon_theme": "Выбрать тему иконок",
+  "ide_themes.type_dark": "Тёмная",
+  "ide_themes.type_high_contrast": "Высококонтрастная",
+  "ide_themes.type_light": "Светлая"
+}

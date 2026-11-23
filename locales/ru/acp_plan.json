@@ -1,0 +1,13 @@
+{
+  "acp_plan.copy_plan": "Копировать план",
+  "acp_plan.done_count": "Выполнено: {done} из {total}",
+  "acp_plan.high_priority": "Высокий",
+  "acp_plan.kept_planning": "Продолжил планирование",
+  "acp_plan.open_plan": "Открыть план",
+  "acp_plan.plan": "План",
+  "acp_plan.reply_or_comment": "Ответьте ниже, чтобы изменить план, или откройте его, чтобы оставить комментарии.",
+  "acp_plan.reply_to_change": "Ответьте ниже, чтобы изменить план.",
+  "acp_plan.show_all": "Показать все",
+  "acp_plan.show_less": "Свернуть",
+  "acp_plan.work_plan": "План работы"
+}
