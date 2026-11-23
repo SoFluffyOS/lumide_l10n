@@ -1,15 +1,15 @@
 {
   "ide_agent_comments.ask_agent": "Hỏi agent",
-  "ide_agent_comments.command_category": "",
+  "ide_agent_comments.command_category": "Agent",
   "ide_agent_comments.new_chat": "Cuộc trò chuyện mới",
-  "ide_agent_comments.next_command": "",
+  "ide_agent_comments.next_command": "Nhận xét agent tiếp theo",
   "ide_agent_comments.no_changes": "Cuộc trò chuyện này không có thay đổi nào để xem xét.",
   "ide_agent_comments.none": "Không có nhận xét agent nào.",
   "ide_agent_comments.none_add_one": "Không có nhận xét agent nào. Hãy thêm trên một dòng bằng lệnh Thêm nhận xét cho agent.",
   "ide_agent_comments.open_chat_to_review": "Mở một Trò chuyện agent để xem xét các thay đổi của nó.",
   "ide_agent_comments.pending_tooltip": "{count, plural, other {# nhận xét agent chưa gửi. Nhấp để xem lại và gửi.}}",
-  "ide_agent_comments.previous_command": "",
-  "ide_agent_comments.show_all_command": "",
+  "ide_agent_comments.previous_command": "Nhận xét agent trước đó",
+  "ide_agent_comments.show_all_command": "Hiện nhận xét agent…",
   "ide_agent_comments.waiting_count": "{count} · đang chờ",
   "ide_agent_comments.waiting_tooltip": "{count, plural, other {# nhận xét agent đang chờ agent kết nối trong Trò chuyện agent. Trong lúc chờ, bạn vẫn có thể sửa hoặc xóa chúng. Nhấp để xem danh sách.}}"
 }

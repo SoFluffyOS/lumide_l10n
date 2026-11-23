@@ -6,10 +6,10 @@
   "ide_editor_core.documentation": "Tài liệu",
   "ide_editor_core.function_signature": "Chữ ký hàm: {signature}",
   "ide_editor_core.go_to_definition": "Đi tới định nghĩa",
-  "ide_editor_core.invalid_regular_expression": "",
-  "ide_editor_core.jump_to_line": "",
+  "ide_editor_core.invalid_regular_expression": "Biểu thức chính quy không hợp lệ.",
+  "ide_editor_core.jump_to_line": "Nhảy đến dòng {line} {arrow}",
   "ide_editor_core.revert": "Hoàn nguyên",
-  "ide_editor_core.search_failed": "",
-  "ide_editor_core.search_timed_out": "",
+  "ide_editor_core.search_failed": "Tìm kiếm thất bại.",
+  "ide_editor_core.search_timed_out": "Tìm kiếm quá thời gian.",
   "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} trong số {total}"
 }

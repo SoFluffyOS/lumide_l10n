@@ -1,9 +1,9 @@
 {
-  "ide_language_downloads.download_detail": "",
-  "ide_language_downloads.download_failed": "",
-  "ide_language_downloads.downloading": "",
-  "ide_language_downloads.failed_corrupt": "",
-  "ide_language_downloads.failed_network": "",
-  "ide_language_downloads.failed_not_listed": "",
-  "ide_language_downloads.installed_detail": ""
+  "ide_language_downloads.download_detail": "{englishName} · 下载，已翻译 {percent}%",
+  "ide_language_downloads.download_failed": "无法下载 {name}。{reason}",
+  "ide_language_downloads.downloading": "正在下载 {name}…",
+  "ide_language_downloads.failed_corrupt": "下载的文件校验不匹配，请稍后重试。",
+  "ide_language_downloads.failed_network": "无法连接到 GitHub。请检查网络连接后重试。",
+  "ide_language_downloads.failed_not_listed": "此语言目前暂不可下载。",
+  "ide_language_downloads.installed_detail": "{englishName} · 已翻译 {percent}%"
 }

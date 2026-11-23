@@ -1,9 +1,9 @@
 {
-  "ide_language_downloads.download_detail": "",
-  "ide_language_downloads.download_failed": "",
-  "ide_language_downloads.downloading": "",
-  "ide_language_downloads.failed_corrupt": "",
-  "ide_language_downloads.failed_network": "",
-  "ide_language_downloads.failed_not_listed": "",
-  "ide_language_downloads.installed_detail": ""
+  "ide_language_downloads.download_detail": "{englishName} · Tải xuống, đã dịch {percent}%",
+  "ide_language_downloads.download_failed": "Không thể tải {name}. {reason}",
+  "ide_language_downloads.downloading": "Đang tải {name}…",
+  "ide_language_downloads.failed_corrupt": "Tệp tải về không khớp. Hãy thử lại sau.",
+  "ide_language_downloads.failed_network": "Không thể kết nối tới GitHub. Hãy kiểm tra mạng và thử lại.",
+  "ide_language_downloads.failed_not_listed": "Ngôn ngữ này hiện chưa có sẵn để tải xuống.",
+  "ide_language_downloads.installed_detail": "{englishName} · Đã dịch {percent}%"
 }

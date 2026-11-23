@@ -8,7 +8,7 @@
   "mobile_connect.cannot_connect": "无法连接到 {host}",
   "mobile_connect.connected_to": "已连接到 {host}",
   "mobile_connect.connecting": "正在连接到 {host}…",
-  "mobile_connect.forget_host_key": "",
+  "mobile_connect.forget_host_key": "移除 SSH 主机密钥…",
   "mobile_connect.forget_host_placeholder": "选择要移除密钥的主机",
   "mobile_connect.forgot_host": "已移除 {host} 的密钥。下次连接时会重新询问是否信任。",
   "mobile_connect.git_token": "个人访问令牌",
