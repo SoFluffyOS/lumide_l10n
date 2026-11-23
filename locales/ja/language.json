@@ -1,0 +1,12 @@
+{
+  "language.dont_ask_again": "次回から表示しない",
+  "language.header": "言語",
+  "language.install": "インストール",
+  "language.install_failed": "{name} 言語パックをインストールできませんでした。{reason}",
+  "language.installed": "Lumide の表示言語が {name} になりました。",
+  "language.installing": "{name} 言語パックをインストール中…",
+  "language.offer_message": "Lumide は {name} に対応しています。言語パックをインストールしますか？",
+  "language.offer_title": "{name} 言語パック",
+  "language.system": "システム",
+  "language.system_detail": "コンピューターの言語設定に従います"
+}

@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "ファイルはエディターで開きます。フォルダーを開くには上部のバーにドロップするか、{modifier} キーを押したままにします",
+  "ide_os_drop.add_to_workspace_title": "ワークスペースに追加",
+  "ide_os_drop.copied": "{count, plural, other {# 件のファイルを {folder} にコピーしました。}}",
+  "ide_os_drop.copy_failed": "{folder} へのファイルのコピーに失敗しました: {error}",
+  "ide_os_drop.copy_into_detail": "ファイルはここにコピーされ、フォルダーはワークスペースとして開きます",
+  "ide_os_drop.copy_into_title": "{folder} にコピー",
+  "ide_os_drop.file_outside": "{name} は{workspace, select, shared {共有ワークスペース} other {リモートワークスペース}}の外にあるため、ここでは開けません。",
+  "ide_os_drop.files_outside": "{count} 件のファイルは{workspace, select, shared {共有ワークスペース} other {リモートワークスペース}}の外にあるため、ここでは開けません。",
+  "ide_os_drop.guest_folders_refused": "共有ワークスペースにフォルダーは追加できません。",
+  "ide_os_drop.open_detail": "フォルダーはワークスペースとして、ファイルはエディターで開きます",
+  "ide_os_drop.open_folder_detail": "フォルダーはこのワークスペースを置き換え、ファイルはエディターで開きます",
+  "ide_os_drop.open_folder_title": "フォルダーを開く",
+  "ide_os_drop.open_in_editor_title": "エディターで開く",
+  "ide_os_drop.open_title": "開く",
+  "ide_os_drop.open_zone": "フォルダーを開くにはここにドロップ",
+  "ide_os_drop.remote_files_only": "リモートフォルダー内のファイルのみ開けます",
+  "ide_os_drop.remote_folders_refused": "このコンピューターのフォルダーはリモートワークスペースに追加できません。",
+  "ide_os_drop.replace": "置き換える",
+  "ide_os_drop.replace_message": "{folder} にはすでに {names} が存在します。コピーすると上書きされます。",
+  "ide_os_drop.replace_title": "{count, plural, =1 {{name} を置き換えますか？} other {# 件のファイルを置き換えますか？}}",
+  "ide_os_drop.shared_files_only": "共有フォルダー内のファイルのみ開けます"
+}

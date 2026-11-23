@@ -1,0 +1,8 @@
+{
+  "web_ide.failed_to_initialize": "初期化に失敗しました: {error}",
+  "web_ide.join_title": "{host} に参加 — Lumide",
+  "web_ide.join_title_no_host": "参加 — Lumide",
+  "web_ide.loading_workspace": "ワークスペースを読み込み中",
+  "web_ide.workspace": "ワークスペース",
+  "web_ide.you_left": "{host} から退出しました。{reason}"
+}

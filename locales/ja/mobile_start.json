@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "キャンセル",
+  "mobile_start.clone_repository": "リポジトリをクローン…",
+  "mobile_start.clone_repository_detail": "HTTPS 経由（必要に応じてトークンを入力）",
+  "mobile_start.connect_ssh": "SSH ホストに接続…",
+  "mobile_start.connect_ssh_detail": "SSH 接続できる任意のコンピューターで作業",
+  "mobile_start.copy_ssh_key": "{device, select, phone {このスマートフォンの SSH 鍵をコピー} other {このタブレットの SSH 鍵をコピー}}",
+  "mobile_start.copy_ssh_key_detail": "ホストへパスワードなしで接続するための鍵",
+  "mobile_start.create": "作成",
+  "mobile_start.join_session": "セッションに参加…",
+  "mobile_start.join_session_detail": "招待リンクからエージェントごと開く",
+  "mobile_start.name": "名前",
+  "mobile_start.new_project": "新規プロジェクト…",
+  "mobile_start.new_project_title": "新規プロジェクト",
+  "mobile_start.on_another_computer": "別のコンピューター",
+  "mobile_start.on_this_device": "{device, select, phone {このスマートフォン} other {このタブレット}}",
+  "mobile_start.open_folder": "フォルダーを開く…",
+  "mobile_start.open_folder_detail": "{device, select, phone {このスマートフォン内の任意の場所} other {このタブレット内の任意の場所}}",
+  "mobile_start.run_code": "コードを実行",
+  "mobile_start.run_code_in_termux": "Termux でコードを実行",
+  "mobile_start.ssh_key_copied": "この端末の SSH 鍵をコピーしました。パスワードなしでサインインするにはホストの ~/.ssh/authorized_keys に追加してください。"
+}

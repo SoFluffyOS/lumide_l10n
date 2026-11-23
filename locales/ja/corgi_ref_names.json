@@ -1,0 +1,8 @@
+{
+  "corgi_ref_names.at_sign": "Git は @ を HEAD として解釈します。別の名前を指定してください。",
+  "corgi_ref_names.characters": "{kind, select, branch {ブランチ名にはスペースや ~ ^ : ? * [ \\ を含められません。} tag {タグ名にはスペースや ~ ^ : ? * [ \\ を含められません。} remote {リモート名にはスペースや ~ ^ : ? * [ \\ を含められません。} other {名前にはスペースや ~ ^ : ? * [ \\ を含められません。}}",
+  "corgi_ref_names.dash": "{kind, select, branch {ブランチ名は - で始められません。} tag {タグ名は - で始められません。} remote {リモート名は - で始められません。} other {名前は - で始められません。}}",
+  "corgi_ref_names.ends": "{kind, select, branch {ブランチ名は . や / で始めたり終えたり、.lock で終えたりできません。} tag {タグ名は . や / で始めたり終えたり、.lock で終えたりできません。} remote {リモート名は . や / で始めたり終えたり、.lock で終えたりできません。} other {名前は . や / で始めたり終えたり、.lock で終えたりできません。}}",
+  "corgi_ref_names.enter_name": "{kind, select, branch {ブランチ名を入力してください。} tag {タグ名を入力してください。} remote {リモート名を入力してください。} other {名前を入力してください。}}",
+  "corgi_ref_names.sequences": "{kind, select, branch {ブランチ名には ..、@'{'、// を含められません。} tag {タグ名には ..、@'{'、// を含められません。} remote {リモート名には ..、@'{'、// を含められません。} other {名前には ..、@'{'、// を含められません。}}"
+}

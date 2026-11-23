@@ -1,0 +1,18 @@
+{
+  "corgi_remotes.add_failed": "リモートの追加に失敗しました",
+  "corgi_remotes.add_remote": "リモートを追加…",
+  "corgi_remotes.copy_url": "URL をコピー",
+  "corgi_remotes.edit": "編集…",
+  "corgi_remotes.edit_failed": "リモートの編集に失敗しました",
+  "corgi_remotes.fetch_all": "すべてフェッチ",
+  "corgi_remotes.fetch_failed": "リモートのフェッチに失敗しました",
+  "corgi_remotes.fetch_remote": "''{name}'' をフェッチ",
+  "corgi_remotes.fetch_remote_keys": "''{name}'' をフェッチ ({keys})",
+  "corgi_remotes.fetched": "{name} をフェッチしました",
+  "corgi_remotes.fetching": "{name} をフェッチ中…",
+  "corgi_remotes.push_all_tags": "すべてのタグを ''{name}'' にプッシュ",
+  "corgi_remotes.remove": "削除…",
+  "corgi_remotes.remove_failed": "リモートの削除に失敗しました",
+  "corgi_remotes.remove_message": "リモート ''{name}'' とそのリモート追跡ブランチを削除しますか？",
+  "corgi_remotes.remove_title": "リモートを削除"
+}

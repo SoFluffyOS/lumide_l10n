@@ -1,0 +1,20 @@
+{
+  "corgi_commit.amend_commit": "コミットを修正",
+  "corgi_commit.commit": "コミット",
+  "corgi_commit.commit_changes": "変更をコミット",
+  "corgi_commit.commit_staged": "ステージ済みをコミット ({count})",
+  "corgi_commit.commit_to_repositories": "{count, plural, other {# 件のリポジトリにコミット}}",
+  "corgi_commit.committed": "コミットしました！",
+  "corgi_commit.extra_lines": "{count, plural, other {+# 行}}",
+  "corgi_commit.generate": "コミットメッセージを生成",
+  "corgi_commit.hint": "何を変更しましたか？",
+  "corgi_commit.more_options": "その他のオプション",
+  "corgi_commit.no_provider_message": "先にステータスバーから AI 補完プロバイダーを選択してください。",
+  "corgi_commit.no_provider_title": "AI プロバイダーがありません",
+  "corgi_commit.nothing_staged": "ステージ済みなし",
+  "corgi_commit.nothing_suggested": "{provider} からコミットメッセージの提案がありませんでした。",
+  "corgi_commit.nothing_to_commit": "コミット対象なし",
+  "corgi_commit.recent_messages": "最近のメッセージ",
+  "corgi_commit.stage_to_generate": "メッセージを生成するには変更をステージしてください",
+  "corgi_commit.timed_out": "{provider} からのコミットメッセージ生成がタイムアウトしました。"
+}

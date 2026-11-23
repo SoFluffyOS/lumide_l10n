@@ -1,0 +1,23 @@
+{
+  "ide_quick_search.commands_hint": "コマンドを入力…",
+  "ide_quick_search.dismiss": "閉じる",
+  "ide_quick_search.document_symbols_hint": "ドキュメントシンボルを検索…",
+  "ide_quick_search.files_hint": "ファイル名で検索…",
+  "ide_quick_search.hide_gitignored": ".gitignore 対象ファイルを非表示",
+  "ide_quick_search.mode_commands": ">コマンド",
+  "ide_quick_search.mode_files": "ファイル",
+  "ide_quick_search.mode_symbols": "@シンボル",
+  "ide_quick_search.mode_workspace": "#ワークスペース",
+  "ide_quick_search.navigate_here": "ここに移動（検索を開いたまま）",
+  "ide_quick_search.no_file_language_server": "このファイル種別に対応する言語サーバーは実行されていません。",
+  "ide_quick_search.no_results": "結果が見つかりません",
+  "ide_quick_search.no_workspace_language_server": "このワークスペースで実行中の言語サーバーはありません。",
+  "ide_quick_search.only_files_in": "{folder} 内のファイルのみ",
+  "ide_quick_search.open_file_first": "ドキュメントシンボルを検索するには、まずファイルを開いてください。",
+  "ide_quick_search.open_in_editor": "エディターで開く（検索を開いたまま）",
+  "ide_quick_search.open_without_closing": "閉じずに開く",
+  "ide_quick_search.recent_files": "最近のファイル",
+  "ide_quick_search.show_gitignored": ".gitignore 対象ファイルを表示",
+  "ide_quick_search.type_prefix": "入力: ",
+  "ide_quick_search.workspace_symbols_hint": "ワークスペースシンボルを検索…"
+}

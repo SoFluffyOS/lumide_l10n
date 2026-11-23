@@ -1,0 +1,12 @@
+{
+  "ide_ai_exclusion.add": "追加",
+  "ide_ai_exclusion.always_kept": "常に AI から除外: {patterns}",
+  "ide_ai_exclusion.done": "完了",
+  "ide_ai_exclusion.explanation": "{scope}設定に gitignore 形式で記述します（!pattern で除外を解除）。ワークスペースフォルダーの .aiignore ファイルのルールも追加されます。独自ツールでファイルを読むエージェントには、それぞれの設定も必要です。",
+  "ide_ai_exclusion.kept": "AI から除外",
+  "ide_ai_exclusion.may_read": "AI が読み取り可能",
+  "ide_ai_exclusion.no_patterns": "カスタムパターンはまだありません。",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  または  !.env.example",
+  "ide_ai_exclusion.test_hint": "パスをテスト: config/prod/.env",
+  "ide_ai_exclusion.title": "AI から除外するファイル"
+}

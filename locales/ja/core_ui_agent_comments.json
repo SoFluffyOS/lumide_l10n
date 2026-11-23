@@ -1,0 +1,19 @@
+{
+  "core_ui_agent_comments.add_comment": "エージェントコメントを追加",
+  "core_ui_agent_comments.comment_count": "{count, plural, other {コメント # 件}}",
+  "core_ui_agent_comments.delete_comment": "コメントを削除",
+  "core_ui_agent_comments.edit_comment": "コメントを編集",
+  "core_ui_agent_comments.hide_comments": "コメントを非表示",
+  "core_ui_agent_comments.hint": "ここをどのように変更してほしいですか？",
+  "core_ui_agent_comments.line": "{line} 行目",
+  "core_ui_agent_comments.lines": "{start}–{end} 行目",
+  "core_ui_agent_comments.open_in": "{location} で開く",
+  "core_ui_agent_comments.remove_comment": "コメントを削除",
+  "core_ui_agent_comments.save": "保存",
+  "core_ui_agent_comments.save_for_host": "{count, plural, =1 {ホスト用に保存} other {# 件をホスト用に保存}}",
+  "core_ui_agent_comments.send": "{count, plural, =0 {送信} =1 {送信} other {# 件を送信}}",
+  "core_ui_agent_comments.send_to_agent": "{count, plural, =0 {エージェントに送信} =1 {エージェントに送信} other {# 件のコメントをエージェントに送信}}",
+  "core_ui_agent_comments.show_comments": "コメントを表示",
+  "core_ui_agent_comments.waiting_for_agent": "· エージェント待機中",
+  "core_ui_agent_comments.with_shortcut": "{action} ({shortcut})"
+}

@@ -1,0 +1,13 @@
+{
+  "acp_plan.copy_plan": "プランをコピー",
+  "acp_plan.done_count": "{done} / {total} 完了",
+  "acp_plan.high_priority": "高",
+  "acp_plan.kept_planning": "プランニングを続行",
+  "acp_plan.open_plan": "プランを開く",
+  "acp_plan.plan": "プラン",
+  "acp_plan.reply_or_comment": "下に返信してプランを変更するか、開いてコメントしてください。",
+  "acp_plan.reply_to_change": "下に返信してプランを変更してください。",
+  "acp_plan.show_all": "すべて表示",
+  "acp_plan.show_less": "折りたたむ",
+  "acp_plan.work_plan": "作業プラン"
+}

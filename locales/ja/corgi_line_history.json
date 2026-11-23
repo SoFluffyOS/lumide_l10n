@@ -1,0 +1,9 @@
+{
+  "corgi_line_history.close": "閉じる",
+  "corgi_line_history.git_failed": "Git でこれらの行の履歴を読み込めませんでした: {reason}",
+  "corgi_line_history.no_commits": "これらの行を変更したコミットはまだありません。",
+  "corgi_line_history.not_committed": "これらの行はまだコミットされていないため、Git の履歴がありません。",
+  "corgi_line_history.not_in_repository": "このファイルは Git リポジトリ内にありません。",
+  "corgi_line_history.open_commit": "コミットを開く",
+  "corgi_line_history.title": "{lines} の履歴"
+}

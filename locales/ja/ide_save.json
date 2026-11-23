@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "保存中にファイルが変更されました",
+  "ide_save.created_externally": "ファイルが外部で作成されました。保存する前に再読み込みしてください。",
+  "ide_save.deleted_externally": "ファイルが外部で削除されました。保存する前に再読み込みするか開き直してください。",
+  "ide_save.does_not_exist": "ファイルが存在しません: {path}",
+  "ide_save.editor_changed": "保存中にエディターが変更されました。",
+  "ide_save.editor_closed": "保存中にエディターが閉じられました",
+  "ide_save.failed": "保存に失敗しました: {reason}",
+  "ide_save.failed_to_prepare": "保存の準備に失敗しました: {reason}",
+  "ide_save.file_changed_close": "保存中にファイルが変更されました。閉じる前にもう一度保存してください。",
+  "ide_save.modified_externally": "ファイルが外部で変更されました。保存する前に再読み込みするか、外部の変更を無視してください。",
+  "ide_save.not_open_on_host": "このファイルはホスト側で開かれていません。",
+  "ide_save.permission_denied": "権限がありません: {reason}",
+  "ide_save.read_only": "ファイルは読み取り専用です",
+  "ide_save.read_only_path": "ファイルは読み取り専用です: {path}",
+  "ide_save.truncated_preview": "省略されたプレビューは保存できません",
+  "ide_save.untitled_before_closing": "ワークスペースを閉じる前に無題ファイルを保存してください。"
+}

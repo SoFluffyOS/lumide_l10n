@@ -1,0 +1,15 @@
+{
+  "ide_editor_core.close": "閉じる",
+  "ide_editor_core.code_actions": "{count, plural, other {コードアクション、# 件}}",
+  "ide_editor_core.copy_diagnostics": "診断情報をコピー",
+  "ide_editor_core.diff_popup": "差分ポップアップ",
+  "ide_editor_core.documentation": "ドキュメント",
+  "ide_editor_core.function_signature": "関数シグネチャ: {signature}",
+  "ide_editor_core.go_to_definition": "定義へ移動",
+  "ide_editor_core.invalid_regular_expression": "無効な正規表現です。",
+  "ide_editor_core.jump_to_line": "{line} 行目へ移動 {arrow}",
+  "ide_editor_core.revert": "元に戻す",
+  "ide_editor_core.search_failed": "検索に失敗しました。",
+  "ide_editor_core.search_timed_out": "検索がタイムアウトしました。",
+  "ide_editor_core.type_hierarchy_entry": "{name}、{fileName}、{total} 件中 {position} 件目"
+}

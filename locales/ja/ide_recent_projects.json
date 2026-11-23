@@ -1,0 +1,8 @@
+{
+  "ide_recent_projects.dismiss": "閉じる",
+  "ide_recent_projects.empty": "最近のプロジェクトはありません。",
+  "ide_recent_projects.new_window_failed": "新しいウィンドウを開けませんでした: {error}",
+  "ide_recent_projects.new_window_unsupported": "このプラットフォームでは「新規ウィンドウ」はサポートされていません。",
+  "ide_recent_projects.remove": "最近の項目から削除",
+  "ide_recent_projects.search_hint": "最近のプロジェクトを検索…"
+}

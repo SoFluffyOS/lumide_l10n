@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "フェッチが完了しました",
+  "corgi_sync.fetch_failed": "フェッチに失敗しました",
+  "corgi_sync.fetching": "フェッチ中…",
+  "corgi_sync.force_push_complete": "強制プッシュが完了しました",
+  "corgi_sync.force_push_failed": "強制プッシュに失敗しました",
+  "corgi_sync.force_push_message": "--force-with-lease を使ってリモートブランチをローカルのコミットで上書きします。\n\nこのブランチで作業しているのが自分だけの場合にのみ安全です。",
+  "corgi_sync.force_push_title": "強制プッシュ",
+  "corgi_sync.force_pushing": "強制プッシュ中…",
+  "corgi_sync.pull_complete": "プルが完了しました",
+  "corgi_sync.pull_failed": "プルに失敗しました",
+  "corgi_sync.pull_rebase": "リベースしてプル",
+  "corgi_sync.pull_rebase_complete": "リベースしてプルが完了しました",
+  "corgi_sync.pull_rebase_failed": "リベースしてプルに失敗しました",
+  "corgi_sync.pull_rebase_message": "通常の git pull ではローカルのコミットとアップストリームの変更を統合できませんでした。\n\ngit pull --rebase を実行して、リモートブランチの上にローカルのコミットを再適用しますか？",
+  "corgi_sync.pull_rebase_title": "リベースしてプルしますか？",
+  "corgi_sync.pulling": "プル中…",
+  "corgi_sync.pulling_rebase": "リベースしてプル中…",
+  "corgi_sync.push_complete": "プッシュが完了しました",
+  "corgi_sync.push_failed": "プッシュに失敗しました",
+  "corgi_sync.pushing": "プッシュ中…",
+  "corgi_sync.refreshing": "更新中…"
+}

@@ -1,0 +1,19 @@
+{
+  "ide_analyzer.collapse_all": "すべて折りたたむ",
+  "ide_analyzer.collapse_file": "ファイルを折りたたむ",
+  "ide_analyzer.copy": "{scope, select, problem {問題をコピー} file {ファイルの問題をコピー} other {すべての問題をコピー}}",
+  "ide_analyzer.errors": "エラー",
+  "ide_analyzer.errors_only": "エラーのみ",
+  "ide_analyzer.expand_all": "すべて展開",
+  "ide_analyzer.expand_file": "ファイルを展開",
+  "ide_analyzer.filter_hint": "問題をフィルター…",
+  "ide_analyzer.go_to_line": "{line} 行目に移動",
+  "ide_analyzer.hints": "ヒント",
+  "ide_analyzer.info": "情報",
+  "ide_analyzer.no_matching_problems": "一致する問題はありません",
+  "ide_analyzer.no_problems": "問題はありません",
+  "ide_analyzer.outside_workspace": "ワークスペース外",
+  "ide_analyzer.refresh": "更新",
+  "ide_analyzer.show_problems": "問題を表示",
+  "ide_analyzer.warnings": "警告"
+}

@@ -1,0 +1,22 @@
+{
+  "acp_thinking.awaiting": "尻尾を振りながら Future を await 中…",
+  "acp_thinking.building": "木構造をビルド中（できた木に登っていいですか？）…",
+  "acp_thinking.camouflaging": "バックグラウンドプロセスを雪原にカモフラージュ中…",
+  "acp_thinking.curling_up": "お気に入りのスクリプトを抱えて丸くなっています…",
+  "acp_thinking.darting": "Dart っと雪原を駆け抜け中…",
+  "acp_thinking.digging": "ファイルたちの新しい巣穴を mkdir 中…",
+  "acp_thinking.hot_reloading": "巣穴をホットリロードして暖め直し中…",
+  "acp_thinking.lighter": "VS Code より軽快に雪上をステップ中…",
+  "acp_thinking.listening": "ピクピク動く耳で構文エラーを聞き分け中…",
+  "acp_thinking.optimizing": "もふもふ度最大化・メモリ消費最小化を最適化中…",
+  "acp_thinking.painting": "ウィジェットツリーに新雪を降らせ中…",
+  "acp_thinking.pouncing": "雪の下に潜むバグに飛びかかり中…",
+  "acp_thinking.refusing": "目がチカチカするネオンカラーを全力拒否中…",
+  "acp_thinking.rendering": "最高にもふもふな UI をレンダリング中…",
+  "acp_thinking.sharpening": "ミニマルなエッジを爪とぎ中…",
+  "acp_thinking.shedding": "換毛期につきレガシーコードを抜け毛処理中…",
+  "acp_thinking.sniffing": "クンクン…メモリリークの匂いを追跡中…",
+  "acp_thinking.sweeping": "ふさふさの尻尾で UI のゴミを掃き掃除中…",
+  "acp_thinking.thinking": "コンコン…と深く思考中…",
+  "acp_thinking.tracking": "コードベースに残る足跡を git blame で追跡中…"
+}

@@ -1,0 +1,23 @@
+{
+  "core_ui_common.cancel": "キャンセル",
+  "core_ui_common.clear": "クリア",
+  "core_ui_common.click_to_filter": "クリックしてフィルター",
+  "core_ui_common.close": "閉じる",
+  "core_ui_common.copy": "コピー",
+  "core_ui_common.cut": "切り取り",
+  "core_ui_common.delete": "削除",
+  "core_ui_common.dismiss": "閉じる",
+  "core_ui_common.live_text": "テキスト認識表示",
+  "core_ui_common.load_failed_try_again": "読み込めませんでした。再試行",
+  "core_ui_common.look_up": "調べる",
+  "core_ui_common.more": "その他",
+  "core_ui_common.notification_error": "エラー",
+  "core_ui_common.notification_info": "情報",
+  "core_ui_common.notification_success": "成功",
+  "core_ui_common.notification_warning": "警告",
+  "core_ui_common.paste": "貼り付け",
+  "core_ui_common.search_web": "Web を検索",
+  "core_ui_common.select_all": "すべて選択",
+  "core_ui_common.select_an_option": "オプションを選択",
+  "core_ui_common.share": "共有"
+}

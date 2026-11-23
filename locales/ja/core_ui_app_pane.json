@@ -1,0 +1,8 @@
+{
+  "core_ui_app_pane.custom": "カスタム",
+  "core_ui_app_pane.desktop": "デスクトップ",
+  "core_ui_app_pane.fit": "自動調整",
+  "core_ui_app_pane.phone": "スマートフォン",
+  "core_ui_app_pane.size": "サイズ: {size}",
+  "core_ui_app_pane.tablet": "タブレット"
+}

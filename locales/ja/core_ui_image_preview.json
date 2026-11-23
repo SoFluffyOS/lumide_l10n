@@ -1,0 +1,10 @@
+{
+  "core_ui_image_preview.copy_file_path": "ファイルパスをコピー",
+  "core_ui_image_preview.hide_checkerboard": "市松模様を非表示",
+  "core_ui_image_preview.load_failed": "画像を読み込めませんでした",
+  "core_ui_image_preview.open_in_default_viewer": "デフォルトのビューアーで開く",
+  "core_ui_image_preview.reset_zoom": "拡大率をリセット",
+  "core_ui_image_preview.show_checkerboard": "市松模様を表示",
+  "core_ui_image_preview.zoom_in": "拡大",
+  "core_ui_image_preview.zoom_out": "縮小"
+}

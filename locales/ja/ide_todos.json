@@ -1,0 +1,12 @@
+{
+  "ide_todos.collapse_all": "すべて折りたたむ",
+  "ide_todos.filter_hint": "TODO をフィルター…",
+  "ide_todos.go_to_line": "{line} 行目へ移動",
+  "ide_todos.none_in_workspace": "このワークスペースに TODO はありません",
+  "ide_todos.none_match": "一致する TODO はありません",
+  "ide_todos.refresh": "更新",
+  "ide_todos.showing_first": "最初の {count} 件の TODO を表示",
+  "ide_todos.tags": "タグ",
+  "ide_todos.title": "TODO",
+  "ide_todos.title_count": "TODO · {count}"
+}

@@ -1,0 +1,10 @@
+{
+  "ide_language_downloads.download_detail": "{englishName} · ダウンロード（翻訳率 {percent}%）",
+  "ide_language_downloads.download_failed": "{name} をダウンロードできませんでした。{reason}",
+  "ide_language_downloads.downloading": "{name} をダウンロード中…",
+  "ide_language_downloads.failed_corrupt": "ダウンロードしたファイルが一致しませんでした。後で再試行してください。",
+  "ide_language_downloads.failed_network": "GitHub に接続できませんでした。ネットワーク接続を確認して再試行してください。",
+  "ide_language_downloads.failed_not_listed": "この言語は現在ダウンロードできません。",
+  "ide_language_downloads.failed_storage": "Lumide がこのデバイスに保存できませんでした。空き容量を増やして再試行してください。",
+  "ide_language_downloads.installed_detail": "{englishName} · 翻訳率 {percent}%"
+}

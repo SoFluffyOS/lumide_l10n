@@ -1,0 +1,19 @@
+{
+  "ide_themes.active": "適用中",
+  "ide_themes.apply": "適用",
+  "ide_themes.built_in": "組み込み",
+  "ide_themes.cancel": "キャンセル",
+  "ide_themes.change_color_theme_command": "配色テーマを変更",
+  "ide_themes.change_icon_theme_command": "アイコンテーマを変更",
+  "ide_themes.change_theme_tooltip": "テーマをプレビューして変更",
+  "ide_themes.dark_themes": "ダークテーマ",
+  "ide_themes.default_icons": "デフォルト（Lucide アイコン）",
+  "ide_themes.default_theme": "デフォルト",
+  "ide_themes.light_themes": "ライトテーマ",
+  "ide_themes.picker_subtitle": "シンタックスハイライトをプレビューしてテーマを選択してください。",
+  "ide_themes.select_color_theme": "配色テーマを選択",
+  "ide_themes.select_icon_theme": "アイコンテーマを選択",
+  "ide_themes.type_dark": "ダーク",
+  "ide_themes.type_high_contrast": "ハイコントラスト",
+  "ide_themes.type_light": "ライト"
+}

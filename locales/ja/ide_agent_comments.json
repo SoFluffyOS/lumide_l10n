@@ -1,0 +1,15 @@
+{
+  "ide_agent_comments.ask_agent": "エージェントに質問",
+  "ide_agent_comments.command_category": "エージェント",
+  "ide_agent_comments.new_chat": "新規チャット",
+  "ide_agent_comments.next_command": "次のエージェントコメント",
+  "ide_agent_comments.no_changes": "このチャットにはレビューする変更がありません。",
+  "ide_agent_comments.none": "エージェントコメントはありません。",
+  "ide_agent_comments.none_add_one": "エージェントコメントはありません。「エージェントコメントを追加」で行に追加してください。",
+  "ide_agent_comments.open_chat_to_review": "変更をレビューするにはエージェントチャットを開いてください。",
+  "ide_agent_comments.pending_tooltip": "{count, plural, other {未送信のエージェントコメントが # 件あります。クリックして確認・送信してください。}}",
+  "ide_agent_comments.previous_command": "前のエージェントコメント",
+  "ide_agent_comments.show_all_command": "エージェントコメントを表示…",
+  "ide_agent_comments.waiting_count": "{count} · 待機中",
+  "ide_agent_comments.waiting_tooltip": "{count, plural, other {エージェントチャットでの接続待ちコメントが # 件あります。接続されるまで編集や削除ができます。クリックして一覧を表示します。}}"
+}

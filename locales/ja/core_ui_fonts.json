@@ -1,0 +1,13 @@
+{
+  "core_ui_fonts.default_font": "デフォルト",
+  "core_ui_fonts.monospace_only": "等幅フォントのみ表示",
+  "core_ui_fonts.no_fonts": "フォントが見つかりません",
+  "core_ui_fonts.sample_text": "素早い茶色のキツネ AaBb 123",
+  "core_ui_fonts.search_hint": "フォントを検索…",
+  "core_ui_fonts.source": "{source, select, system {システム} google {Google} other {デフォルト}}",
+  "core_ui_fonts.source_font": "{source, select, system {システムフォント} google {Google フォント} other {デフォルトフォント}}",
+  "core_ui_fonts.source_monospace": "{source} / 等幅",
+  "core_ui_fonts.system_default": "システムデフォルト",
+  "core_ui_fonts.title": "フォントファミリー",
+  "core_ui_fonts.use_platform_default": "プラットフォームのデフォルトフォントを使用"
+}

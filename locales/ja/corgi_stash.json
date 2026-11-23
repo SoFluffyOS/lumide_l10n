@@ -1,0 +1,22 @@
+{
+  "corgi_stash.apply": "適用",
+  "corgi_stash.apply_stash": "スタッシュを適用",
+  "corgi_stash.apply_tooltip": "選択したスタッシュを適用",
+  "corgi_stash.changed_files": "{count, plural, other {変更されたファイル # 件}}",
+  "corgi_stash.collapse": "{name} を折りたたむ",
+  "corgi_stash.drop": "削除",
+  "corgi_stash.drop_message": "このスタッシュを完全に削除しますか？\n\n{message}",
+  "corgi_stash.drop_title": "スタッシュを削除",
+  "corgi_stash.expand": "{name} を展開",
+  "corgi_stash.filter_hint": "スタッシュをフィルター…",
+  "corgi_stash.load_files_failed": "スタッシュファイルの読み込みに失敗しました: {error}",
+  "corgi_stash.no_file_changes": "このスタッシュにはファイルの変更がありません",
+  "corgi_stash.no_match": "一致するスタッシュはありません",
+  "corgi_stash.none": "スタッシュされた変更はありません",
+  "corgi_stash.pop": "ポップ",
+  "corgi_stash.pop_message": "このスタッシュを適用してスタッシュ一覧から完全に削除しますか？",
+  "corgi_stash.pop_title": "スタッシュをポップ",
+  "corgi_stash.pop_tooltip": "選択したスタッシュを適用して削除",
+  "corgi_stash.refresh": "スタッシュを更新",
+  "corgi_stash.select_to_preview": "スタッシュを選択してファイルをプレビュー"
+}

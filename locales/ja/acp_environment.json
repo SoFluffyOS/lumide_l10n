@@ -1,0 +1,14 @@
+{
+  "acp_environment.add_variable": "変数を追加",
+  "acp_environment.command": "コマンド",
+  "acp_environment.dialog_title": "環境変数 · {agent}",
+  "acp_environment.invalid_name": "英字、数字、_ のみ使用できます",
+  "acp_environment.name_hint": "変数名",
+  "acp_environment.named_twice": "名前が重複しています",
+  "acp_environment.not_saved": "環境変数を保存できませんでした: {error}",
+  "acp_environment.note": "エージェントの起動時に環境変数へ追加されます。「値」はシステムのキーチェーンに保存され、「コマンド」は毎回シェルで実行されてその出力が値になるため、`gh auth token --user work` のようにトークンを安全に取得できます。",
+  "acp_environment.remove": "削除",
+  "acp_environment.saved": "保存しました。次回の {agent} 起動時に適用されます。",
+  "acp_environment.title": "環境変数",
+  "acp_environment.value": "値"
+}

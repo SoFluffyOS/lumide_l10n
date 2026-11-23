@@ -1,0 +1,13 @@
+{
+  "remote_ssh.cannot_download": "{platform} ホスト用のサーバーをダウンロードできません: {error}",
+  "remote_ssh.cannot_reach": "{host} に到達できません: {error}",
+  "remote_ssh.damaged": "ダウンロードした {platform} ホスト用のサーバーが破損しています。再試行してください。",
+  "remote_ssh.download_failed": "{asset} のダウンロードに失敗しました: HTTP {status}。",
+  "remote_ssh.forward_stopped": "再接続後に {forward} の転送を停止しました: {reason}",
+  "remote_ssh.install_failed": "{host} へのサーバーのインストールに失敗しました: {error}",
+  "remote_ssh.no_local_bundle": "この Lumide ビルドには {platform} ホスト用のサーバーが含まれていません（{path}）。別のバンドルを使うには LUMIDE_SERVER_BUNDLES にサーバーバンドルのフォルダーを指定してください。",
+  "remote_ssh.no_release_server": "Lumide {version} には {platform} ホスト用のサーバーがありません。",
+  "remote_ssh.no_release_server_yet": "Lumide {version} の {platform} ホスト用サーバーはまだ利用できません（{uri}）。",
+  "remote_ssh.unsupported_host": "{system} ホストはサポートされていません。",
+  "remote_ssh.upload_timeout": "{host} へのサーバーのアップロードが{minutes, plural, other {# 分}}を超えました。接続を確認して再試行してください。"
+}

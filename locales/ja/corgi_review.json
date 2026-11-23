@@ -1,0 +1,16 @@
+{
+  "corgi_review.back_to_graph": "グラフに戻る",
+  "corgi_review.discard": "破棄",
+  "corgi_review.discard_file": "ファイルの変更を破棄",
+  "corgi_review.discard_message": "ステージ済みの変更を含め、{path} を HEAD の状態に戻しますか？",
+  "corgi_review.discard_title": "変更を破棄",
+  "corgi_review.no_uncommitted": "未コミットの変更はありません",
+  "corgi_review.partly_staged": "一部ステージ済み",
+  "corgi_review.stage_file": "ファイルをステージ",
+  "corgi_review.stage_hunk": "ハンクをステージ",
+  "corgi_review.staged": "ステージ済み",
+  "corgi_review.uncommitted_title": "未コミットの変更",
+  "corgi_review.unstage_file": "ファイルをステージ解除",
+  "corgi_review.unstage_hunk": "ハンクをステージ解除",
+  "corgi_review.unstaged": "未ステージ"
+}

@@ -1,0 +1,12 @@
+{
+  "core_errors.compress_failed": "圧縮に失敗しました",
+  "core_errors.directory_already_exists": "ディレクトリはすでに存在します",
+  "core_errors.directory_not_found": "ディレクトリが見つかりません",
+  "core_errors.file_already_exists": "ファイルはすでに存在します",
+  "core_errors.file_not_found": "ファイルが見つかりません",
+  "core_errors.no_app_for_url": "この URL を開けるアプリケーションがありません",
+  "core_errors.not_a_directory": "ディレクトリではありません",
+  "core_errors.not_supported": "サポートされていません",
+  "core_errors.open_failed": "開けませんでした",
+  "core_errors.unsupported_file": "サポートされていないファイルです"
+}

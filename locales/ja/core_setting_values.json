@@ -1,0 +1,19 @@
+{
+  "core_setting_values.ai_completion_eager": "即時表示",
+  "core_setting_values.ai_completion_subtle": "控えめ",
+  "core_setting_values.git_hosting_custom": "カスタム",
+  "core_setting_values.inlay_hints_off": "オフ",
+  "core_setting_values.inlay_hints_off_unless_pressed": "キー押下時のみオン",
+  "core_setting_values.inlay_hints_on": "オン",
+  "core_setting_values.inlay_hints_on_unless_pressed": "キー押下時のみオフ",
+  "core_setting_values.structure_sort_kind": "種類順",
+  "core_setting_values.structure_sort_name": "名前順",
+  "core_setting_values.structure_sort_position": "出現順",
+  "core_setting_values.vim_clipboard_internal": "内部レジスタ",
+  "core_setting_values.vim_clipboard_primary": "プライマリ選択",
+  "core_setting_values.vim_clipboard_system": "システムクリップボード",
+  "core_setting_values.vim_indicator_capsule_chip": "カプセルチップ",
+  "core_setting_values.vim_indicator_disabled": "無効",
+  "core_setting_values.vim_indicator_simple_text": "シンプルテキスト",
+  "core_setting_values.vim_indicator_vim_string": "Vim 文字列"
+}

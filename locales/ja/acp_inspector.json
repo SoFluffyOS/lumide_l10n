@@ -1,0 +1,18 @@
+{
+  "acp_inspector.all": "すべて",
+  "acp_inspector.auto_scroll_off": "自動スクロール: オフ",
+  "acp_inspector.auto_scroll_on": "自動スクロール: オン",
+  "acp_inspector.clear_logs": "ログをクリア",
+  "acp_inspector.close": "閉じる",
+  "acp_inspector.copied": "コピーしました",
+  "acp_inspector.copy_json": "JSON をコピー",
+  "acp_inspector.copy_payload": "JSON ペイロードをコピー",
+  "acp_inspector.filter_hint": "メソッドまたはテキストでフィルター…",
+  "acp_inspector.message_count": "{count, plural, other {# 件のメッセージ}}",
+  "acp_inspector.no_messages": "メッセージが見つかりません",
+  "acp_inspector.notifications": "通知",
+  "acp_inspector.requests": "リクエスト",
+  "acp_inspector.responses": "レスポンス",
+  "acp_inspector.select_message": "メッセージを選択すると JSON-RPC ペイロードを表示します",
+  "acp_inspector.title": "ACP プロトコルインスペクター"
+}

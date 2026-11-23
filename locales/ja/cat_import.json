@@ -1,0 +1,17 @@
+{
+  "cat_import.choose_files": "テーマファイルを選択",
+  "cat_import.conversion_notes": "変換メモ",
+  "cat_import.empty_clipboard": "クリップボードにテーマのテキストが含まれていません。",
+  "cat_import.from_clipboard": "クリップボードからインポート",
+  "cat_import.headline": "お気に入りの配色を取り込む",
+  "cat_import.imported": "{name} をインポートしました。",
+  "cat_import.imported_from_clipboard": "クリップボードから {name} をインポートしました。",
+  "cat_import.jetbrains_hint": ".theme.json、.icls、またはエディタースキーム XML を選択してください。UI テーマの場合は参照先の editorScheme XML も一緒に選択してください。",
+  "cat_import.lumide_hint": "Lumide テーマの JSON ファイルを選択してください。",
+  "cat_import.main_theme_header": "メインテーマをインポート",
+  "cat_import.privacy": "ファイルはデバイス内でのみ処理されます。インポートすると現在のパレットが置き換わりますが、元に戻すで復元できます。",
+  "cat_import.select_main_theme": "下からメインテーマを選択してください。その他のファイルは参照の解決に使用されます。",
+  "cat_import.title": "テーマをインポート",
+  "cat_import.vscode_hint": "VS Code テーマの JSON または JSONC ファイルと、include で参照されている JSON ファイルを選択してください。",
+  "cat_import.zed_hint": "Zed テーマの JSON ファイル（Zed の assets や themes など）を選択してください。"
+}
