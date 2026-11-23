@@ -1,0 +1,154 @@
+{
+  "ide_git.auth_required": "authentication required: run the command in this repository alone to sign in",
+  "ide_git.branch_created": "{scope, select, several {Branch created in {repository}} other {Branch created}}",
+  "ide_git.branch_name": "Branch Name",
+  "ide_git.browse": "Browse…",
+  "ide_git.bulk_done_many": "{action, select, fetch {Fetched {count} repositories} pull {Pulled {count} repositories} push {Pushed {count} repositories} checkout {Checked out {count} repositories} other {Created the branch {count} repositories}}",
+  "ide_git.bulk_done_one": "{action, select, fetch {Fetched {repository}} pull {Pulled {repository}} push {Pushed {repository}} checkout {Checked out {repository}} other {Created the branch {repository}}}",
+  "ide_git.bulk_failed": "{action, select, fetch {Fetch failed: {error}} pull {Pull failed: {error}} push {Push failed: {error}} checkout {Checkout failed: {error}} other {Create branch failed: {error}}}",
+  "ide_git.bulk_failed_in": "{action, select, fetch {Fetch failed in {repository}: {error}} pull {Pull failed in {repository}: {error}} push {Push failed in {repository}: {error}} checkout {Checkout failed in {repository}: {error}} other {Create branch failed in {repository}: {error}}}",
+  "ide_git.bulk_none": "{action, select, fetch {No repositories to fetch} pull {No repositories to pull} push {No repositories to push} checkout {No repositories to checkout} other {No repositories to create branch}}",
+  "ide_git.bulk_running": "{count, plural, =1 {{action, select, fetch {Fetching…} pull {Pulling…} push {Pushing…} checkout {Checking out…} other {Creating the branch…}}} other {{action, select, fetch {Fetching {count} repositories…} pull {Pulling {count} repositories…} push {Pushing {count} repositories…} checkout {Checking out {count} repositories…} other {Creating the branch {count} repositories…}}}}",
+  "ide_git.bulk_save_canceled": "{action, select, fetch {Fetch} pull {Pull} push {Push} checkout {Checkout} other {Create branch}} canceled because {count, plural, one {# file} other {# files}} could not be saved.",
+  "@ide_git.bulk_save_canceled": {
+    "description": "A Git operation in several repositories didn't run because files couldn't be saved first"
+  },
+  "ide_git.bulk_skipped": "Skipped {repository}: {reason}",
+  "ide_git.cancel": "Cancel",
+  "ide_git.cancel_clone": "Cancel Clone",
+  "ide_git.clone": "Clone",
+  "@ide_git.clone": {
+    "description": "Verb: button that starts the clone"
+  },
+  "ide_git.clone_address_hint": "https://github.com/owner/repo, or owner/repo",
+  "ide_git.clone_cancelled": "Cancelled.",
+  "ide_git.clone_cannot_run": "Cannot run git: {error}",
+  "ide_git.clone_enter_address": "Enter a repository to see where it goes.",
+  "ide_git.clone_exists": "{path} already exists.",
+  "ide_git.clone_exit_code": "git clone failed with exit code {code}.",
+  "ide_git.clone_failed": "The clone failed.",
+  "ide_git.clone_folder_hint": "Folder to clone into",
+  "ide_git.clone_into": "Clone Into",
+  "@ide_git.clone_into": {
+    "description": "Title of the folder picker for where the clone goes"
+  },
+  "ide_git.clone_intro": "Paste the address of a Git repository, or owner/repo for GitHub.",
+  "ide_git.clone_progress": "{phase}… {percent}%",
+  "@ide_git.clone_progress": {
+    "description": "{phase} is Git's progress phase as Git says it, such as Receiving objects"
+  },
+  "ide_git.clone_title": "Clone Repository",
+  "ide_git.cloned_into": "Cloned into {path}",
+  "ide_git.clones_into": "Clones into {path}",
+  "ide_git.connecting": "Connecting…",
+  "ide_git.create": "Create",
+  "@ide_git.create": {
+    "description": "Button: creates the branch"
+  },
+  "ide_git.create_branch_failed": "{scope, select, several {Failed to create branch in {repository}: {error}} other {Failed to create branch: {error}}}",
+  "ide_git.create_branch_title": "{scope, select, all {Create Branch in All Repositories} several {Create Branch in {repository}} other {Create Branch}}",
+  "@ide_git.create_branch_title": {
+    "description": "Dialog title. {scope} is all when the branch is created in every repository"
+  },
+  "ide_git.creating_branch": "{scope, select, several {Creating branch in {repository}…} other {Creating branch…}}",
+  "ide_git.detached_at": "detached at {commit}",
+  "@ide_git.detached_at": {
+    "description": "Repository picker: the repository's HEAD is detached. {commit} is a short commit id"
+  },
+  "ide_git.detached_head": "detached HEAD",
+  "ide_git.fetch_complete": "{scope, select, several {Fetch complete in {repository}} other {Fetch complete}}",
+  "ide_git.fetch_failed": "{scope, select, several {Fetch failed in {repository}: {error}} other {Fetch failed: {error}}}",
+  "@ide_git.fetch_failed": {
+    "description": "{error} is Git's error, shown as it comes"
+  },
+  "ide_git.fetching": "{scope, select, several {Fetching in {repository}…} other {Fetching…}}",
+  "@ide_git.fetching": {
+    "description": "Notification. {scope} is several when the workspace has several repositories, and {repository} names the one"
+  },
+  "ide_git.inspector_title": "Commit Inspector",
+  "ide_git.load_stats_failed": "Failed to load commit stats:\n{error}",
+  "ide_git.loading": "loading…",
+  "ide_git.loading_commit": "Loading commit",
+  "ide_git.no_commit_to_branch": "It has no commit to branch from.",
+  "ide_git.no_commit_to_switch": "It has no commit to switch from.",
+  "ide_git.no_longer_repository": "{path} is no longer a repository of this workspace",
+  "ide_git.no_repository": "No Git repository in this workspace",
+  "ide_git.no_stashes": "{scope, select, several {No stashes found in {repository}} other {No stashes found}}",
+  "ide_git.no_workspace": "No workspace open",
+  "ide_git.not_initialized": "Git is not initialized",
+  "ide_git.not_rolled_back": "could not switch back to {branch}: {error}",
+  "ide_git.nothing_pushed": "{head, select, detached {Nothing was pushed: a detached HEAD is checked out now, not {branch}.} other {Nothing was pushed: {current} is checked out now, not {branch}.}}",
+  "ide_git.nothing_to_stash": "{scope, select, several {No local changes to stash in {repository}} other {No local changes to stash}}",
+  "ide_git.open": "Open",
+  "@ide_git.open": {
+    "description": "Verb: button that opens the cloned folder"
+  },
+  "ide_git.open_in_new_window": "Open in New Window",
+  "ide_git.open_in_tab": "Open in Tab",
+  "ide_git.open_window_failed": "Failed to open a window: {error}",
+  "ide_git.plugin_description": "Change markers, inline blame and status colors, plus C.O.R.G.I., the Git client.",
+  "@ide_git.plugin_description": {
+    "description": "The built-in Git plugin's description in the Plugins pane"
+  },
+  "ide_git.pull_complete": "{scope, select, several {Pull complete in {repository}} other {Pull complete}}",
+  "ide_git.pull_failed": "{scope, select, several {Pull failed in {repository}: {error}} other {Pull failed: {error}}}",
+  "ide_git.pulling": "{scope, select, several {Pulling in {repository}…} other {Pulling…}}",
+  "ide_git.push": "Push",
+  "@ide_git.push": {
+    "description": "Verb: button that pushes the repositories picked"
+  },
+  "ide_git.push_ahead": "{count, plural, one {{branch} → {target}: # commit} other {{branch} → {target}: # commits}}",
+  "ide_git.push_all_hint": "Pick the repositories to push.",
+  "ide_git.push_all_title": "Push All",
+  "ide_git.push_complete": "{scope, select, several {Push complete in {repository}} other {Push complete}}",
+  "ide_git.push_count": "Push ({count})",
+  "ide_git.push_detached": "Detached HEAD: no branch to push",
+  "ide_git.push_failed": "{scope, select, several {Push failed in {repository}: {error}} other {Push failed: {error}}}",
+  "ide_git.push_new": "{branch} → {target} (new)",
+  "ide_git.push_new_tracking": "{branch} → {target} (new; it tracks {tracked} now)",
+  "ide_git.push_no_remote": "{branch}: no remote to push to",
+  "ide_git.push_save_canceled": "{count, plural, one {Push canceled because # file could not be saved.} other {Push canceled because # files could not be saved.}}",
+  "ide_git.push_up_to_date": "{branch} → {target}: up to date",
+  "ide_git.pushing": "{scope, select, several {Pushing in {repository}…} other {Pushing…}}",
+  "ide_git.retry": "Retry",
+  "ide_git.rolled_back": "{error} (switched back to {branch})",
+  "ide_git.select_file_diff": "Select a file to inspect diff",
+  "ide_git.select_repository": "Select a repository",
+  "ide_git.skip_already_on": "on {branch} already",
+  "ide_git.skip_detached_head": "detached HEAD",
+  "ide_git.skip_detached_now": "HEAD is detached now, not on {branch}",
+  "ide_git.skip_has_branch": "has {branch} already",
+  "ide_git.skip_no_branch": "no branch {branch}",
+  "ide_git.skip_no_remote": "no remote",
+  "@ide_git.skip_no_remote": {
+    "description": "Why a repository was skipped, after Skipped <repository>:"
+  },
+  "ide_git.skip_no_upstream": "no upstream branch",
+  "ide_git.skip_not_created": "not created",
+  "ide_git.skip_not_switched": "not switched",
+  "ide_git.skip_nothing_to_push": "nothing to push",
+  "ide_git.skip_on_other_branch": "on {current} now, not {branch}",
+  "ide_git.skip_switched_back": "switched back to {branch}",
+  "ide_git.stash": "Stash",
+  "@ide_git.stash": {
+    "description": "Verb: button that stashes the changes"
+  },
+  "ide_git.stash_failed": "{scope, select, several {Stash failed in {repository}: {error}} other {Stash failed: {error}}}",
+  "ide_git.stash_message": "{scope, select, several {Stash all uncommitted changes in {repository}?} other {Stash all uncommitted changes?}}",
+  "ide_git.stash_popped": "{scope, select, several {Latest stash popped in {repository}} other {Latest stash popped}}",
+  "ide_git.stash_title": "Stash Changes",
+  "ide_git.stashed": "{scope, select, several {Changes stashed in {repository}} other {Changes stashed}}",
+  "ide_git.stashing": "{scope, select, several {Stashing changes in {repository}…} other {Stashing changes…}}",
+  "ide_git.sync_refused": "Commit or stash the changes in {repositories} first: branches switch in every repository at once.",
+  "@ide_git.sync_refused": {
+    "description": "{repositories} is a comma-separated list of repository names"
+  },
+  "ide_git.try_again": "Try Again",
+  "ide_git.uncommitted_now": "It has uncommitted changes now.",
+  "ide_git.unknown_author": "Unknown",
+  "@ide_git.unknown_author": {
+    "description": "Commit Inspector: the author of a commit when it isn't known"
+  },
+  "ide_git.unstash_failed": "{scope, select, several {Unstash failed in {repository}: {error}} other {Unstash failed: {error}}}",
+  "ide_git.unstashing": "{scope, select, several {Unstashing changes in {repository}…} other {Unstashing changes…}}"
+}

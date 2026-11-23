@@ -1,0 +1,32 @@
+{
+  "cat_import.choose_files": "Choose theme files",
+  "cat_import.conversion_notes": "CONVERSION NOTES",
+  "@cat_import.conversion_notes": {
+    "description": "Section heading above what couldn't be converted from the imported theme"
+  },
+  "cat_import.empty_clipboard": "The clipboard does not contain theme text.",
+  "cat_import.from_clipboard": "Import from Clipboard",
+  "cat_import.headline": "Bring your favorite colors",
+  "cat_import.imported": "Imported {name}.",
+  "@cat_import.imported": {
+    "description": "{name} is the imported theme's name"
+  },
+  "cat_import.imported_from_clipboard": "Imported {name} from clipboard.",
+  "cat_import.jetbrains_hint": "Select a .theme.json, .icls, or editor scheme XML. Select the referenced editorScheme XML alongside a UI theme.",
+  "@cat_import.jetbrains_hint": {
+    "description": "editorScheme is a field name in JetBrains theme files and stays as it is"
+  },
+  "cat_import.lumide_hint": "Select a Lumide theme JSON file.",
+  "cat_import.main_theme_header": "IMPORT MAIN THEME",
+  "@cat_import.main_theme_header": {
+    "description": "Section heading above the picked files, one of which is the theme to import"
+  },
+  "cat_import.privacy": "Files stay on your device. Import replaces the current palette; Undo brings it back.",
+  "cat_import.select_main_theme": "Select the main theme below. The other files resolve its references.",
+  "cat_import.title": "Import Theme",
+  "cat_import.vscode_hint": "Select a VS Code theme JSON or JSONC file, plus any JSON files referenced by include.",
+  "@cat_import.vscode_hint": {
+    "description": "include is a field name in VS Code theme files and stays as it is"
+  },
+  "cat_import.zed_hint": "Select a Zed theme JSON file (e.g. from Zed assets or themes)."
+}

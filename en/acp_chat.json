@@ -1,0 +1,242 @@
+{
+  "acp_chat.agent": "Agent",
+  "@acp_chat.agent": {
+    "description": "Name shown for an agent whose name is unknown"
+  },
+  "acp_chat.agent_chat": "Agent Chat",
+  "acp_chat.agent_disconnected": "{name} · Disconnected",
+  "acp_chat.agents": "Agents",
+  "acp_chat.authentication_required": "Authentication required",
+  "acp_chat.author_role": "{role, select, comments {· agent comments} other {· host}}",
+  "@acp_chat.author_role": {
+    "description": "After a message author: what they are in the chat"
+  },
+  "acp_chat.browse_agents": "Browse Agents",
+  "acp_chat.cancel": "Cancel",
+  "acp_chat.changes_rejected": "Agent changes rejected",
+  "acp_chat.chat_could_not_start": "The chat could not start",
+  "acp_chat.chat_history": "Chat History",
+  "acp_chat.chat_reverted": "Chat reverted",
+  "acp_chat.choose_agent": "Choose an Agent",
+  "acp_chat.clear": "Clear",
+  "@acp_chat.clear": {
+    "description": "Tooltip of a button that empties a search field"
+  },
+  "acp_chat.clear_all": "Clear all",
+  "acp_chat.close": "Close",
+  "acp_chat.close_esc": "Close (Esc)",
+  "acp_chat.connecting": "Connecting…",
+  "acp_chat.connection_error": "Connection error",
+  "acp_chat.connection_lost_note": "Connection lost before the agent answered; it may have this message",
+  "acp_chat.context_window": "Context window: {usage}",
+  "@acp_chat.context_window": {
+    "description": "Tooltip of the context window meter. {usage} is such as 45k / 200k (22%)"
+  },
+  "acp_chat.continue_in_terminal": "Continue in Terminal",
+  "@acp_chat.continue_in_terminal": {
+    "description": "Opens the chat in the agent own command-line app"
+  },
+  "acp_chat.copied": "Copied!",
+  "acp_chat.copy": "Copy",
+  "@acp_chat.copy": {
+    "description": "Button (verb)"
+  },
+  "acp_chat.copy_as_html": "Copy as HTML",
+  "acp_chat.copy_as_json": "Copy as JSON",
+  "acp_chat.copy_as_markdown": "Copy as Markdown",
+  "acp_chat.copy_as_plain_text": "Copy as Plain Text",
+  "acp_chat.copy_message": "Copy Message",
+  "acp_chat.copy_resume_command": "Copy Resume Command",
+  "acp_chat.copy_text": "Copy Text",
+  "acp_chat.copy_thought": "Copy Thought",
+  "acp_chat.copy_to_clipboard": "Copy to clipboard",
+  "acp_chat.days_ago": "{days} d ago",
+  "acp_chat.days_ago_short": "{days}d ago",
+  "acp_chat.disconnected": "Disconnected",
+  "acp_chat.disconnected_from": "Disconnected from {name}",
+  "acp_chat.disconnected_name": "{name} (Disconnected)",
+  "acp_chat.edit": "Edit",
+  "@acp_chat.edit": {
+    "description": "Button (verb)"
+  },
+  "acp_chat.edit_message": "Edit Message",
+  "acp_chat.edit_queued_message": "Edit message (moves to input bar)",
+  "acp_chat.export_as_markdown": "Export as Markdown",
+  "acp_chat.find_hint": "Find in conversation...",
+  "acp_chat.fold_message": "Fold Message",
+  "acp_chat.follow": "Follow the Agent (Cmd/Ctrl+Enter sends and follows)",
+  "acp_chat.from_agent": "From {name}",
+  "@acp_chat.from_agent": {
+    "description": "Above a message another agent sent into this chat. {name} is that agent"
+  },
+  "acp_chat.hint_end": "{hint}…",
+  "@acp_chat.hint_end": {
+    "description": "Message box hint, such as Message Claude…"
+  },
+  "acp_chat.hint_message": "Message {agent}",
+  "acp_chat.hint_queue_for": "Queue a message for {agent}",
+  "acp_chat.hint_tell_while_working": "Tell {agent} while it works",
+  "acp_chat.hint_with_starter": "{hint} · {starter} hears of it too…",
+  "@acp_chat.hint_with_starter": {
+    "description": "Message box hint in a chat another agent started. {starter} is that agent"
+  },
+  "acp_chat.host_settings_only": "Only the host changes these settings",
+  "acp_chat.hours_ago": "{hours} h ago",
+  "acp_chat.hours_ago_short": "{hours}h ago",
+  "acp_chat.in_where": "in {where}",
+  "@acp_chat.in_where": {
+    "description": "Under the agent name: the workspace and branch the chat works in"
+  },
+  "acp_chat.just_now": "just now",
+  "acp_chat.just_now_title": "Just now",
+  "acp_chat.match_position": "{index} of {total}",
+  "@acp_chat.match_position": {
+    "description": "Find in conversation: which match is selected, such as 2 of 5"
+  },
+  "acp_chat.message_hint": "Message the agent…",
+  "acp_chat.minutes_ago": "{minutes} min ago",
+  "acp_chat.minutes_ago_short": "{minutes}m ago",
+  "acp_chat.mode": "Mode",
+  "@acp_chat.mode": {
+    "description": "An agent session setting: how it works, such as Plan or Code"
+  },
+  "acp_chat.model": "Model",
+  "@acp_chat.model": {
+    "description": "An agent session setting: the AI model"
+  },
+  "acp_chat.more_actions": "More Actions",
+  "acp_chat.new_chat": "New Chat",
+  "acp_chat.next_match": "Next match (Enter)",
+  "acp_chat.no_results": "No results",
+  "acp_chat.not_installed": "not installed",
+  "@acp_chat.not_installed": {
+    "description": "A recent chat whose agent is no longer installed"
+  },
+  "acp_chat.not_sent": "Not sent",
+  "acp_chat.not_sent_error": "Not sent: {error}",
+  "@acp_chat.not_sent_error": {
+    "description": "{error} comes from the agent"
+  },
+  "acp_chat.pin_to_top": "Pin to Top",
+  "acp_chat.plan_mode": "Plan",
+  "@acp_chat.plan_mode": {
+    "description": "The agent mode that plans before it changes anything"
+  },
+  "acp_chat.previous_match": "Previous match (Shift+Enter)",
+  "acp_chat.protocol_inspector": "Protocol Inspector",
+  "@acp_chat.protocol_inspector": {
+    "description": "Opens a view of the messages between Lumide and the agent"
+  },
+  "acp_chat.put_back_in_box": "Put back into the message box",
+  "acp_chat.queued_messages": "Queued Messages ({count})",
+  "acp_chat.recent_chats": "Recent Chats",
+  "acp_chat.remove_message": "Remove Message",
+  "acp_chat.remove_queued_message": "Remove message from queue",
+  "acp_chat.rename_chat": "Rename Chat",
+  "acp_chat.resume_chat": "Resume Chat",
+  "acp_chat.resume_chat_with": "Resume Chat with {name}",
+  "acp_chat.resumed_chat": "Resumed Chat",
+  "acp_chat.resumed_chat_note": "This agent doesn't send a chat's earlier messages, so they don't show here. It still continues from where you left off.",
+  "acp_chat.revert": "Revert",
+  "@acp_chat.revert": {
+    "description": "Button (verb)"
+  },
+  "acp_chat.revert_here": "Revert here",
+  "@acp_chat.revert_here": {
+    "description": "Button under a message: puts the chat and files back to it"
+  },
+  "acp_chat.revert_here_menu": "Revert Here",
+  "@acp_chat.revert_here_menu": {
+    "description": "Menu item: puts the chat and files back to this message"
+  },
+  "acp_chat.revert_left_files": "Left as they are, changed since the revert: {files}",
+  "@acp_chat.revert_left_files": {
+    "description": "{files} is a list of file names"
+  },
+  "acp_chat.revert_left_files_title": "Some files were not put back",
+  "acp_chat.revert_message": "{turns, plural, one {This removes this turn from the chat.} other {This removes the # turns from here on from the chat.}} {files, plural, =0 {No files are changed.} one {The file the agent changed in them goes back as it was, losing any edits since. Local History keeps it as it is now.} other {The # files the agent changed in them go back as they were, losing any edits since. Local History keeps them as they are now.}} You can undo it for 10 seconds, or until you send your next message.",
+  "acp_chat.revert_title": "Revert to Here?",
+  "acp_chat.revert_to_this_point": "Revert to this point",
+  "acp_chat.save": "Save",
+  "@acp_chat.save": {
+    "description": "Button (verb)"
+  },
+  "acp_chat.scroll_to_last_message": "Scroll to your last message",
+  "acp_chat.select_all": "Select All",
+  "acp_chat.send_again": "Send Again",
+  "acp_chat.send_enter": "Send (Enter)",
+  "acp_chat.send_message_again": "Send this message again",
+  "acp_chat.send_now": "Send now",
+  "acp_chat.send_now_tooltip": "Send now (interrupts current turn)",
+  "acp_chat.sent_when_agent_picked": "Sent once you pick an agent",
+  "acp_chat.sent_when_worktree_ready": "Sent once the worktree is ready",
+  "acp_chat.setting_value": "{label}: {value}",
+  "@acp_chat.setting_value": {
+    "description": "Tooltip of a session setting, such as Model: Sonnet"
+  },
+  "acp_chat.share_chat": "Share Agent Chat",
+  "acp_chat.share_with_guests": "Share with Guests",
+  "acp_chat.show_message": "Show Message",
+  "@acp_chat.show_message": {
+    "description": "Tooltip of a folded message an agent sent into this chat"
+  },
+  "acp_chat.sign_in_required": "{name} (Sign in required)",
+  "acp_chat.sign_in_to_chat": "Sign in to chat",
+  "acp_chat.sign_out": "Sign Out",
+  "acp_chat.start_tips": "@ to mention files and problems · / for commands · drop files or images",
+  "acp_chat.start_with": "Start With",
+  "@acp_chat.start_with": {
+    "description": "Section of ready prompts to start a chat with"
+  },
+  "acp_chat.starter_explain": "Explain {name}",
+  "@acp_chat.starter_explain": {
+    "description": "A ready prompt to start a chat with. {name} is the open file"
+  },
+  "acp_chat.starter_fix_problems": "{count, plural, one {Fix # problem} other {Fix # problems}}",
+  "@acp_chat.starter_fix_problems": {
+    "description": "A ready prompt to start a chat with"
+  },
+  "acp_chat.starter_review_changes": "{count, plural, one {Review # changed file} other {Review # changed files}}",
+  "@acp_chat.starter_review_changes": {
+    "description": "A ready prompt to start a chat with"
+  },
+  "acp_chat.starting_session": "Starting agent session...",
+  "acp_chat.steer": "Steer",
+  "@acp_chat.steer": {
+    "description": "A queued message mode: sent at the agent next turn boundary"
+  },
+  "acp_chat.steer_mode": "Steer mode: Interrupts agent at next turn boundary",
+  "acp_chat.stop": "Stop",
+  "@acp_chat.stop": {
+    "description": "Button: stops the agent turn (verb)"
+  },
+  "acp_chat.stop_following": "Stop Following the Agent",
+  "acp_chat.stop_sharing": "Stop Sharing with Guests",
+  "acp_chat.stop_sharing_chat": "Stop Sharing Agent Chat",
+  "acp_chat.switch_agent": "Switch Agent…",
+  "acp_chat.the_agent": "the agent",
+  "@acp_chat.the_agent": {
+    "description": "Stands for an agent with no name: Message the agent"
+  },
+  "acp_chat.thinking": "Thinking…",
+  "acp_chat.thought_for": "Thought for {seconds}s",
+  "@acp_chat.thought_for": {
+    "description": "How long the agent thought"
+  },
+  "acp_chat.threads_archive": "Threads Archive",
+  "acp_chat.try_again": "Try Again",
+  "acp_chat.undo_countdown": "Undo ({seconds}s)",
+  "@acp_chat.undo_countdown": {
+    "description": "Button: undoes, with the seconds left to do it"
+  },
+  "acp_chat.unpin": "Unpin",
+  "acp_chat.untitled_chat": "Untitled Chat",
+  "acp_chat.untitled_session": "Untitled Session",
+  "acp_chat.view_all": "View All",
+  "acp_chat.wait": "Wait",
+  "@acp_chat.wait": {
+    "description": "A queued message mode: sent once the agent finishes"
+  },
+  "acp_chat.wait_mode": "Wait mode: Waits for agent to finish generating",
+  "acp_chat.works_with": "Agent Chat works with Claude Code, Codex, Antigravity and more."
+}

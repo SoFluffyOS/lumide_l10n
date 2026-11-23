@@ -1,0 +1,73 @@
+{
+  "mobile_termux.advanced": "Advanced",
+  "@mobile_termux.advanced": {
+    "description": "Expands the raw setup commands"
+  },
+  "mobile_termux.allow": "Allow",
+  "@mobile_termux.allow": {
+    "description": "Button: asks for the permission to run commands in Termux"
+  },
+  "mobile_termux.allow_lumide": "Allow Lumide",
+  "@mobile_termux.allow_lumide": {
+    "description": "Setup step 3: let Lumide run commands in Termux"
+  },
+  "mobile_termux.allow_storage": "Allow storage when Termux asks, so it reaches your projects.",
+  "mobile_termux.connecting": "Connecting to Termux…",
+  "mobile_termux.copied": "Copied. Paste it in Termux.",
+  "mobile_termux.copy": "Copy",
+  "@mobile_termux.copy": {
+    "description": "Tooltip: copies the command"
+  },
+  "mobile_termux.copy_and_open": "Copy & Open Termux",
+  "@mobile_termux.copy_and_open": {
+    "description": "Button: copies the setup command and opens Termux"
+  },
+  "mobile_termux.done": "Done",
+  "mobile_termux.get_termux": "Get Termux",
+  "@mobile_termux.get_termux": {
+    "description": "Setup step 1: install the Termux app"
+  },
+  "mobile_termux.install": "Install",
+  "@mobile_termux.install": {
+    "description": "Button: installs a tool in Termux"
+  },
+  "mobile_termux.install_failed": "Didn't install.",
+  "mobile_termux.install_failed_with": "Didn't install: {line}",
+  "@mobile_termux.install_failed_with": {
+    "description": "{line} is the install's last line of output"
+  },
+  "mobile_termux.not_google_play": "Not Google Play's: it can't take Lumide's commands.",
+  "@mobile_termux.not_google_play": {
+    "description": "Under Get Termux: the Google Play build of Termux doesn't work"
+  },
+  "mobile_termux.open_settings": "Open Settings",
+  "@mobile_termux.open_settings": {
+    "description": "Button: opens Android's settings for the app"
+  },
+  "mobile_termux.paste_and_enter": "Paste it in Termux and press Enter.",
+  "mobile_termux.relay_stopped": "The relay in Termux stopped. It starts again when needed.",
+  "mobile_termux.retry": "Retry",
+  "mobile_termux.starting": "Starting…",
+  "@mobile_termux.starting": {
+    "description": "A tool's install has just begun"
+  },
+  "mobile_termux.status_failed": "Termux didn't answer.",
+  "mobile_termux.status_needs_permission": "Allow Lumide to run commands in Termux.",
+  "mobile_termux.status_not_connected": "Connects when a language server or an agent needs it.",
+  "mobile_termux.status_not_installed": "Install Termux to run Dart, Git and agents.",
+  "mobile_termux.status_ready": "Connected: Dart, Git and agents run in Termux.",
+  "mobile_termux.status_unsupported": "This device doesn't run Termux.",
+  "mobile_termux.subtitle": "Dart, Git, language servers and agents run in Termux.",
+  "mobile_termux.take_commands": "Let Termux take commands",
+  "@mobile_termux.take_commands": {
+    "description": "Setup step 2"
+  },
+  "mobile_termux.title": "Run Code in Termux",
+  "@mobile_termux.title": {
+    "description": "Termux setup dialog title"
+  },
+  "mobile_termux.tools": "TOOLS",
+  "@mobile_termux.tools": {
+    "description": "Section header, in capitals, above the tools Termux can install"
+  }
+}

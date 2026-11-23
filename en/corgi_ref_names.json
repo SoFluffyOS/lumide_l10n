@@ -1,0 +1,23 @@
+{
+  "corgi_ref_names.at_sign": "Git reads @ as HEAD. Pick another name.",
+  "corgi_ref_names.characters": "{kind, select, branch {A branch name can''t contain spaces or ~ ^ : ? * [ \\.} tag {A tag name can''t contain spaces or ~ ^ : ? * [ \\.} remote {A remote name can''t contain spaces or ~ ^ : ? * [ \\.} other {A name can''t contain spaces or ~ ^ : ? * [ \\.}}",
+  "@corgi_ref_names.characters": {
+    "description": "{kind} is branch, tag or remote"
+  },
+  "corgi_ref_names.dash": "{kind, select, branch {A branch name can''t start with -.} tag {A tag name can''t start with -.} remote {A remote name can''t start with -.} other {A name can''t start with -.}}",
+  "@corgi_ref_names.dash": {
+    "description": "{kind} is branch, tag or remote"
+  },
+  "corgi_ref_names.ends": "{kind, select, branch {A branch name can''t start or end with . or /, or end with .lock.} tag {A tag name can''t start or end with . or /, or end with .lock.} remote {A remote name can''t start or end with . or /, or end with .lock.} other {A name can''t start or end with . or /, or end with .lock.}}",
+  "@corgi_ref_names.ends": {
+    "description": "{kind} is branch, tag or remote"
+  },
+  "corgi_ref_names.enter_name": "{kind, select, branch {Enter a branch name.} tag {Enter a tag name.} remote {Enter a remote name.} other {Enter a name.}}",
+  "@corgi_ref_names.enter_name": {
+    "description": "{kind} is branch, tag or remote"
+  },
+  "corgi_ref_names.sequences": "{kind, select, branch {A branch name can''t contain .., @'{' or //.} tag {A tag name can''t contain .., @'{' or //.} remote {A remote name can''t contain .., @'{' or //.} other {A name can''t contain .., @'{' or //.}}",
+  "@corgi_ref_names.sequences": {
+    "description": "{kind} is branch, tag or remote"
+  }
+}

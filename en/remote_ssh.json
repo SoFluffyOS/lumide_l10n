@@ -1,0 +1,22 @@
+{
+  "remote_ssh.cannot_download": "Cannot download the server for {platform} hosts: {error}",
+  "remote_ssh.cannot_reach": "Cannot reach {host}: {error}",
+  "remote_ssh.damaged": "The downloaded server for {platform} hosts is damaged. Try again.",
+  "remote_ssh.download_failed": "Downloading {asset} failed: HTTP {status}.",
+  "remote_ssh.forward_stopped": "Stopped forwarding {forward} after reconnecting: {reason}",
+  "@remote_ssh.forward_stopped": {
+    "description": "{forward} is a port forward, such as 8080 → 8080"
+  },
+  "remote_ssh.install_failed": "Installing the server on {host} failed: {error}",
+  "remote_ssh.no_local_bundle": "This build of Lumide has no server for {platform} hosts ({path}). Point LUMIDE_SERVER_BUNDLES at a folder of server bundles to use others.",
+  "@remote_ssh.no_local_bundle": {
+    "description": "{platform} is such as linux-x64; LUMIDE_SERVER_BUNDLES is an environment variable"
+  },
+  "remote_ssh.no_release_server": "Lumide {version} has no server for {platform} hosts.",
+  "remote_ssh.no_release_server_yet": "Lumide {version} has no server for {platform} hosts yet ({uri}).",
+  "remote_ssh.unsupported_host": "{system} hosts are not supported.",
+  "@remote_ssh.unsupported_host": {
+    "description": "{system} is an operating system or processor, such as FreeBSD or riscv64"
+  },
+  "remote_ssh.upload_timeout": "{minutes, plural, one {Uploading the server to {host} took longer than # minute. Check the connection and try again.} other {Uploading the server to {host} took longer than # minutes. Check the connection and try again.}}"
+}

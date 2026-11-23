@@ -1,0 +1,104 @@
+{
+  "ide_services.cancel_task": "Cancel {task}",
+  "@ide_services.cancel_task": {
+    "description": "Tooltip on a background task in the status bar. {task} is its title"
+  },
+  "ide_services.cli_dart_missing": "Dart SDK not found. Please configure the Dart SDK in Settings before installing the CLI.",
+  "ide_services.cli_install_error": "Error installing Lumide CLI: {error}",
+  "ide_services.cli_install_error_title": "Installation Error",
+  "ide_services.cli_install_failed": "Failed to install Lumide CLI: {error}",
+  "@ide_services.cli_install_failed": {
+    "description": "{error} is the output of the failed command"
+  },
+  "ide_services.cli_install_failed_title": "Installation Failed",
+  "ide_services.cli_installed": "Lumide CLI successfully installed! Make sure your pub cache bin directory is in your PATH.",
+  "ide_services.cli_installed_title": "Installation Success",
+  "ide_services.cli_installing": "Installing Lumide CLI into system PATH...",
+  "ide_services.cli_requirement_missing": "Requirement Missing",
+  "@ide_services.cli_requirement_missing": {
+    "description": "Notification title when the Lumide CLI cannot be installed"
+  },
+  "ide_services.dart_downloading": "Downloading Dart…",
+  "ide_services.dart_extracting": "Extracting Dart…",
+  "ide_services.dart_finalizing": "Finalizing installation…",
+  "ide_services.dart_preparing": "Preparing installation…",
+  "ide_services.dart_validating": "Validating Dart…",
+  "ide_services.download_close": "Close Download Manager",
+  "ide_services.download_completed": "Completed",
+  "ide_services.download_failed": "Failed",
+  "@ide_services.download_failed": {
+    "description": "A download status"
+  },
+  "ide_services.download_manager": "Download Manager",
+  "@ide_services.download_manager": {
+    "description": "Dialog title"
+  },
+  "ide_services.download_paused": "Paused",
+  "ide_services.download_pending": "Preparing…",
+  "ide_services.download_running": "Downloading…",
+  "ide_services.download_stop": "Stop download",
+  "ide_services.download_stop_all": "Stop all",
+  "@ide_services.download_stop_all": {
+    "description": "Button: stops every running download"
+  },
+  "ide_services.download_stop_failed": "Could not stop {download}: {error}",
+  "ide_services.download_stopped": "Stopped",
+  "@ide_services.download_stopped": {
+    "description": "A download status: the user stopped it"
+  },
+  "ide_services.download_transferred": "{percent}% · {received} of {total}",
+  "@ide_services.download_transferred": {
+    "description": "Download progress. {received} and {total} are sizes such as 12 MB"
+  },
+  "ide_services.downloads_active": "Active ({count})",
+  "@ide_services.downloads_active": {
+    "description": "Download Manager section: running downloads. {count} is how many"
+  },
+  "ide_services.downloads_clear": "Clear",
+  "@ide_services.downloads_clear": {
+    "description": "Button: removes finished downloads from the list (verb)"
+  },
+  "ide_services.downloads_empty": "No downloads yet.",
+  "ide_services.downloads_progress": "{count, plural, one {# download — {percent}%} other {# downloads — {percent}%}}",
+  "@ide_services.downloads_progress": {
+    "description": "Status bar tooltip: running downloads and their overall progress"
+  },
+  "ide_services.downloads_recent": "Recent ({count})",
+  "@ide_services.downloads_recent": {
+    "description": "Download Manager section: finished downloads. {count} is how many"
+  },
+  "ide_services.downloads_recent_tooltip": "{count, plural, one {Open Download Manager — # recent download} other {Open Download Manager — # recent downloads}}",
+  "@ide_services.downloads_recent_tooltip": {
+    "description": "Status bar tooltip when no download is running"
+  },
+  "ide_services.downloads_sizing": "{count, plural, one {# download — calculating size} other {# downloads — calculating size}}",
+  "@ide_services.downloads_sizing": {
+    "description": "Status bar tooltip while downloads start"
+  },
+  "ide_services.launch_pick_folder": "Select a workspace folder",
+  "ide_services.launch_pick_import": "Select a VS Code launch configuration to import",
+  "ide_services.open_file": "Open File",
+  "@ide_services.open_file": {
+    "description": "Notification button (verb)"
+  },
+  "ide_services.snippet_file_ignored": "Snippet file ignored",
+  "@ide_services.snippet_file_ignored": {
+    "description": "Notification title"
+  },
+  "ide_services.snippet_file_problem": "{file}: {problem}",
+  "@ide_services.snippet_file_problem": {
+    "description": "{file} is a file name, {problem} what is wrong with it"
+  },
+  "ide_services.snippets_pick_folder": "Configure snippets of folder",
+  "@ide_services.snippets_pick_folder": {
+    "description": "Quick pick placeholder: choose the workspace folder whose snippets to configure"
+  },
+  "ide_services.watch_limit_message": "Linux refused more file watches, so changes made outside Lumide may not appear. Raise fs.inotify.max_user_watches, e.g. `{command}` (persist it in /etc/sysctl.d/), then reopen the folder.",
+  "@ide_services.watch_limit_message": {
+    "description": "{command} is a shell command, kept as it is"
+  },
+  "ide_services.watch_limit_title": "File watch limit reached",
+  "@ide_services.watch_limit_title": {
+    "description": "Notification title on Linux"
+  }
+}

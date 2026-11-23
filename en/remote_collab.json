@@ -1,0 +1,88 @@
+{
+  "remote_collab.avatar_follow": "{name} ({role}) · Click to follow",
+  "@remote_collab.avatar_follow": {
+    "description": "Avatar tooltip. {role} is Host, Trusted, Editor or Viewer"
+  },
+  "remote_collab.avatar_stop_following": "{name} · Click to stop following",
+  "remote_collab.cannot_reach": "Cannot reach {host} any more.",
+  "remote_collab.cannot_reach_said": "Cannot reach {host} any more: {said}",
+  "remote_collab.chat_shared_title": "{owner} shared an Agent Chat",
+  "remote_collab.connection_ended": "The connection to {host} ended.",
+  "remote_collab.disconnected": "Disconnected",
+  "remote_collab.disconnected_from": "Disconnected from {host}",
+  "remote_collab.folders_started": "{host} shared {folders}.",
+  "remote_collab.folders_stopped": "{host} stopped sharing {folders}. Its open files closed; unsaved changes stay with {host}.",
+  "@remote_collab.folders_stopped": {
+    "description": "{folders} is a list of folder names, such as app, docs and tools"
+  },
+  "remote_collab.follow_needs_share": "Share a workspace or join one to follow someone.",
+  "remote_collab.follow_whom": "Follow whom?",
+  "remote_collab.following": "Following {name}",
+  "@remote_collab.following": {
+    "description": "Status bar item while following someone's editor"
+  },
+  "remote_collab.host_followed": "Following {name}, the host · Click to stop",
+  "remote_collab.host_sharing": "{name} is sharing this workspace · Click to follow",
+  "remote_collab.join_again": "Join Again",
+  "remote_collab.join_again_saves": "{notice} Join Again saves copies of them first.",
+  "remote_collab.leave": "Leave",
+  "@remote_collab.leave": {
+    "description": "Menu item: leaves a shared workspace"
+  },
+  "remote_collab.leave_tooltip": "Leave this shared workspace and close the window",
+  "remote_collab.list_and": "{first} and {last}",
+  "@remote_collab.list_and": {
+    "description": "The end of a list of names: {first} is the names before, joined by commas"
+  },
+  "remote_collab.lost_nothing_unsaved": "{reason} Edits made just before may not have reached {host}.",
+  "remote_collab.lost_saved": "{reason} Copies of your changes are saved. Join again once {host} shares.",
+  "@remote_collab.lost_saved": {
+    "description": "{reason} is a sentence saying why the connection ended"
+  },
+  "remote_collab.lost_unsaved": "{count, plural, one {{reason} A file has changes {host} may not have.} other {{reason} # files have changes {host} may not have.}}",
+  "remote_collab.no_one_here": "No one else is here yet",
+  "remote_collab.not_let_back_in": "{host} did not let you back in: {reason}",
+  "remote_collab.not_shared_folder": "In a folder not shared with you",
+  "remote_collab.open": "Open",
+  "@remote_collab.open": {
+    "description": "Notification button: opens what was shared"
+  },
+  "remote_collab.participant_elsewhere": "{name} is in a folder not shared with you.",
+  "remote_collab.role_editor": "Editor",
+  "@remote_collab.role_editor": {
+    "description": "Guest role: may edit files"
+  },
+  "remote_collab.role_host": "Host",
+  "@remote_collab.role_host": {
+    "description": "Role of the person sharing the workspace"
+  },
+  "remote_collab.role_trusted": "Trusted",
+  "@remote_collab.role_trusted": {
+    "description": "Guest role: may run terminals and agents on the host"
+  },
+  "remote_collab.role_viewer": "Viewer",
+  "@remote_collab.role_viewer": {
+    "description": "Guest role: may only read"
+  },
+  "remote_collab.save_copies_failed": "Could not save copies of your changes, so you did not join again: {error}",
+  "remote_collab.save_my_changes": "Save My Changes",
+  "remote_collab.session_ended": "The session with {name} ended",
+  "remote_collab.share_tooltip": "Share this workspace and edit together",
+  "remote_collab.share_workspace_menu": "Share This Workspace…",
+  "remote_collab.sharing_actions": "Copy the invite link, manage guests or stop sharing",
+  "remote_collab.sharing_folders": "Sharing {shared} of {total} folders. Copy the invite link, manage guests or stop sharing",
+  "remote_collab.sharing_menu": "Sharing…",
+  "@remote_collab.sharing_menu": {
+    "description": "Menu item: opens the sharing menu (invite link, guests, stop sharing)"
+  },
+  "remote_collab.status_shared": "Shared: {host}",
+  "@remote_collab.status_shared": {
+    "description": "Status bar: the workspace shared by {host}"
+  },
+  "remote_collab.stop_following": "Stop following",
+  "remote_collab.terminal_shared_title": "{owner} shared a terminal",
+  "remote_collab.the_host": "the host",
+  "@remote_collab.the_host": {
+    "description": "Stands for the host's name before it is known"
+  }
+}

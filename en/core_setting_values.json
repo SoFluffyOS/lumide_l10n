@@ -1,0 +1,40 @@
+{
+  "core_setting_values.ai_completion_eager": "Eager",
+  "@core_setting_values.ai_completion_eager": {
+    "description": "AI edit predictions: shown as soon as they're ready"
+  },
+  "core_setting_values.ai_completion_subtle": "Subtle",
+  "@core_setting_values.ai_completion_subtle": {
+    "description": "AI edit predictions: shown only while a key is held"
+  },
+  "core_setting_values.git_hosting_custom": "Custom",
+  "@core_setting_values.git_hosting_custom": {
+    "description": "Git hosting provider kind: one with its own URL templates"
+  },
+  "core_setting_values.inlay_hints_off": "Off",
+  "core_setting_values.inlay_hints_off_unless_pressed": "Off Unless Pressed",
+  "core_setting_values.inlay_hints_on": "On",
+  "core_setting_values.inlay_hints_on_unless_pressed": "On Unless Pressed",
+  "core_setting_values.structure_sort_kind": "Kind",
+  "@core_setting_values.structure_sort_kind": {
+    "description": "Structure pane order: types first, then members"
+  },
+  "core_setting_values.structure_sort_name": "Name",
+  "@core_setting_values.structure_sort_name": {
+    "description": "Structure pane order: by name, A to Z"
+  },
+  "core_setting_values.structure_sort_position": "Position",
+  "@core_setting_values.structure_sort_position": {
+    "description": "Structure pane order: as the symbols come in the file"
+  },
+  "core_setting_values.vim_clipboard_internal": "Internal Registers",
+  "core_setting_values.vim_clipboard_primary": "Primary Selection",
+  "core_setting_values.vim_clipboard_system": "System Clipboard",
+  "core_setting_values.vim_indicator_capsule_chip": "Capsule chip",
+  "core_setting_values.vim_indicator_disabled": "Disabled",
+  "core_setting_values.vim_indicator_simple_text": "Simple text",
+  "core_setting_values.vim_indicator_vim_string": "Vim string",
+  "@core_setting_values.vim_indicator_vim_string": {
+    "description": "Vim mode indicator style: Vim's own -- INSERT -- text"
+  }
+}

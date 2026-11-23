@@ -1,0 +1,77 @@
+{
+  "core_ui_diff.binary": "Binary",
+  "@core_ui_diff.binary": {
+    "description": "Label of a reviewed file that isn't text"
+  },
+  "core_ui_diff.collapse_all": "Collapse All",
+  "core_ui_diff.combined": "Combined Diff",
+  "@core_ui_diff.combined": {
+    "description": "A diff view: old and new lines in one column"
+  },
+  "core_ui_diff.disable_soft_wrap": "Disable Soft Wrap",
+  "core_ui_diff.discard": "Discard",
+  "@core_ui_diff.discard": {
+    "description": "Button (verb)"
+  },
+  "core_ui_diff.discard_hunk": "Discard Hunk",
+  "@core_ui_diff.discard_hunk": {
+    "description": "Tooltip and dialog title: undoes one change of a file"
+  },
+  "core_ui_diff.discard_hunk_message": "Put back the original lines of this change in {path}? You can undo this in the editor.",
+  "core_ui_diff.enable_soft_wrap": "Enable Soft Wrap",
+  "core_ui_diff.expand_all": "Expand All",
+  "core_ui_diff.file_count": "{count, plural, one {# file} other {# files}}",
+  "@core_ui_diff.file_count": {
+    "description": "Review: how many files changed"
+  },
+  "core_ui_diff.hidden_lines": "{count, plural, one {# hidden line} other {# hidden lines}}",
+  "@core_ui_diff.hidden_lines": {
+    "description": "On the line above a change in a diff: how many unchanged lines are hidden there"
+  },
+  "core_ui_diff.hide_files": "Hide Files",
+  "@core_ui_diff.hide_files": {
+    "description": "Review: hides the list of changed files"
+  },
+  "core_ui_diff.lines": "Lines {start}–{end}",
+  "@core_ui_diff.lines": {
+    "description": "Above a change in a review: the line numbers it covers"
+  },
+  "core_ui_diff.mark_as_viewed": "Mark as viewed",
+  "core_ui_diff.new_title": "New",
+  "@core_ui_diff.new_title": {
+    "description": "Title of a side-by-side diff's right side, the version after the change"
+  },
+  "core_ui_diff.next_change": "Next Change",
+  "core_ui_diff.old_title": "Old",
+  "@core_ui_diff.old_title": {
+    "description": "Title of a side-by-side diff's left side, the version before the change"
+  },
+  "core_ui_diff.open_file": "Open File",
+  "core_ui_diff.previous_change": "Previous Change",
+  "core_ui_diff.refresh": "Refresh",
+  "core_ui_diff.removed_after_line": "Removed after line {line}",
+  "@core_ui_diff.removed_after_line": {
+    "description": "Above a change in a review that only removes lines"
+  },
+  "core_ui_diff.show_files": "Show Files",
+  "core_ui_diff.show_hidden_lines": "{count, plural, one {Show # Hidden Line} other {Show All # Hidden Lines}}",
+  "@core_ui_diff.show_hidden_lines": {
+    "description": "Tooltip that shows every unchanged line a diff hides here"
+  },
+  "core_ui_diff.show_more_lines": "Show {count} More Lines",
+  "@core_ui_diff.show_more_lines": {
+    "description": "Tooltip that shows more of the unchanged lines a diff hides. {count} is at least 2"
+  },
+  "core_ui_diff.side_by_side": "Side-by-Side",
+  "@core_ui_diff.side_by_side": {
+    "description": "A diff view: old and new beside each other"
+  },
+  "core_ui_diff.unsaved_changes": "Unsaved changes",
+  "@core_ui_diff.unsaved_changes": {
+    "description": "Tooltip of the dot on a reviewed file edited and not saved"
+  },
+  "core_ui_diff.viewed": "Viewed",
+  "@core_ui_diff.viewed": {
+    "description": "Label of a reviewed file marked as seen"
+  }
+}

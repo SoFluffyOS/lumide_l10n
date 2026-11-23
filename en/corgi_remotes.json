@@ -1,0 +1,42 @@
+{
+  "corgi_remotes.add_failed": "Add Remote Failed",
+  "corgi_remotes.add_remote": "Add Remote…",
+  "@corgi_remotes.add_remote": {
+    "description": "Menu item or button"
+  },
+  "corgi_remotes.copy_url": "Copy URL",
+  "corgi_remotes.edit": "Edit…",
+  "@corgi_remotes.edit": {
+    "description": "Menu item: edit the remote"
+  },
+  "corgi_remotes.edit_failed": "Edit Remote Failed",
+  "corgi_remotes.fetch_all": "Fetch All",
+  "@corgi_remotes.fetch_all": {
+    "description": "Menu item: fetch every remote"
+  },
+  "corgi_remotes.fetch_failed": "Fetch Remote Failed",
+  "corgi_remotes.fetch_remote": "Fetch ''{name}''",
+  "@corgi_remotes.fetch_remote": {
+    "description": "Menu item or tooltip. {name} is a remote"
+  },
+  "corgi_remotes.fetch_remote_keys": "Fetch ''{name}'' ({keys})",
+  "@corgi_remotes.fetch_remote_keys": {
+    "description": "Tooltip. {keys} is a keyboard shortcut"
+  },
+  "corgi_remotes.fetched": "Fetched {name}",
+  "@corgi_remotes.fetched": {
+    "description": "Notification. {name} is a remote"
+  },
+  "corgi_remotes.fetching": "Fetching {name}…",
+  "@corgi_remotes.fetching": {
+    "description": "Notification. {name} is a remote"
+  },
+  "corgi_remotes.push_all_tags": "Push All Tags to ''{name}''",
+  "corgi_remotes.remove": "Remove…",
+  "@corgi_remotes.remove": {
+    "description": "Menu item: remove the remote"
+  },
+  "corgi_remotes.remove_failed": "Remove Remote Failed",
+  "corgi_remotes.remove_message": "Remove remote ''{name}'' and its remote-tracking branches?",
+  "corgi_remotes.remove_title": "Remove Remote"
+}

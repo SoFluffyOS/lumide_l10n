@@ -1,0 +1,46 @@
+{
+  "corgi_stash.apply": "Apply",
+  "@corgi_stash.apply": {
+    "description": "Button: apply the stash"
+  },
+  "corgi_stash.apply_stash": "Apply Stash",
+  "@corgi_stash.apply_stash": {
+    "description": "Menu item"
+  },
+  "corgi_stash.apply_tooltip": "Apply selected stash",
+  "corgi_stash.changed_files": "{count, plural, one {# changed file} other {# changed files}}",
+  "corgi_stash.collapse": "Collapse {name}",
+  "@corgi_stash.collapse": {
+    "description": "Tooltip on a repository of stashes"
+  },
+  "corgi_stash.drop": "Drop",
+  "@corgi_stash.drop": {
+    "description": "Button: delete the stash"
+  },
+  "corgi_stash.drop_message": "Permanently delete this stash?\n\n{message}",
+  "@corgi_stash.drop_message": {
+    "description": "{message} is the stash message"
+  },
+  "corgi_stash.drop_title": "Drop Stash",
+  "@corgi_stash.drop_title": {
+    "description": "Menu item and dialog title"
+  },
+  "corgi_stash.expand": "Expand {name}",
+  "@corgi_stash.expand": {
+    "description": "Tooltip on a repository of stashes"
+  },
+  "corgi_stash.filter_hint": "Filter stashes…",
+  "corgi_stash.load_files_failed": "Failed to load stash files: {error}",
+  "corgi_stash.no_file_changes": "No file changes in this stash",
+  "corgi_stash.no_match": "No stashes match",
+  "corgi_stash.none": "No stashed changes",
+  "corgi_stash.pop": "Pop",
+  "@corgi_stash.pop": {
+    "description": "Button: apply and remove the stash"
+  },
+  "corgi_stash.pop_message": "Apply this stash and permanently remove it from the stash list?",
+  "corgi_stash.pop_title": "Pop Stash",
+  "corgi_stash.pop_tooltip": "Apply and remove selected stash",
+  "corgi_stash.refresh": "Refresh Stashes",
+  "corgi_stash.select_to_preview": "Select a stash to preview its files"
+}

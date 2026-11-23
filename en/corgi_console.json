@@ -1,0 +1,172 @@
+{
+  "corgi_console.all_shortcuts": "All Shortcuts",
+  "@corgi_console.all_shortcuts": {
+    "description": "Key hint: opens the list of shortcuts"
+  },
+  "corgi_console.back_esc": "Back (Esc)",
+  "@corgi_console.back_esc": {
+    "description": "Tooltip. Keep the key name"
+  },
+  "corgi_console.back_to_root": "Back to Root Workspace",
+  "corgi_console.base_title": "Base",
+  "@corgi_console.base_title": {
+    "description": "Diff pane title: the text before the changes"
+  },
+  "corgi_console.checkout_failed": "Checkout failed: {error}",
+  "@corgi_console.checkout_failed": {
+    "description": "Notification. {error} is what Git said"
+  },
+  "corgi_console.cherry_pick_failed": "Cherry-pick failed: {error}",
+  "corgi_console.commit_changed_no_files": "This commit changed no files",
+  "corgi_console.commit_not_in_graph": "Commit {sha} is not in this graph",
+  "@corgi_console.commit_not_in_graph": {
+    "description": "Notification"
+  },
+  "corgi_console.could_not_read": "Could not read {repository}: {error}",
+  "corgi_console.create_branch_failed": "Create branch failed: {error}",
+  "corgi_console.delete_active_branch": "Cannot delete the active branch \"{branch}\" because no other local branch exists to switch to.",
+  "corgi_console.detached_head": "Detached HEAD",
+  "@corgi_console.detached_head": {
+    "description": "Shown as the branch when none is checked out"
+  },
+  "corgi_console.diff_too_large": "This diff is too large to preview safely. Open it with an external Git tool instead.",
+  "corgi_console.disable_soft_wrap": "Disable Soft Wrap",
+  "corgi_console.discard": "Discard",
+  "@corgi_console.discard": {
+    "description": "Button"
+  },
+  "corgi_console.discard_hunk": "Discard Hunk",
+  "@corgi_console.discard_hunk": {
+    "description": "Dialog title and tooltip"
+  },
+  "corgi_console.discard_hunk_message": "Are you sure you want to discard this hunk? This action cannot be undone.",
+  "corgi_console.enable_soft_wrap": "Enable Soft Wrap",
+  "corgi_console.error": "Error: {error}",
+  "corgi_console.error_loading_diff": "Error loading diff: {error}",
+  "corgi_console.fetch": "Fetch",
+  "@corgi_console.fetch": {
+    "description": "Button"
+  },
+  "corgi_console.force_push": "Force Push (--force-with-lease)",
+  "@corgi_console.force_push": {
+    "description": "Menu item"
+  },
+  "corgi_console.initialize": "Initialize Repository",
+  "@corgi_console.initialize": {
+    "description": "Button"
+  },
+  "corgi_console.initialized": "Initialized!",
+  "corgi_console.initializing": "Initializing...",
+  "corgi_console.last_commit": "Last Commit",
+  "@corgi_console.last_commit": {
+    "description": "Diff pane title"
+  },
+  "corgi_console.left_out": "{count, plural, one {Left out # file that still has conflict markers} other {Left out # files that still have conflict markers}}",
+  "@corgi_console.left_out": {
+    "description": "Notification after staging everything"
+  },
+  "corgi_console.load_remotes_failed": "Failed to load remotes: {error}",
+  "corgi_console.load_some_stashes_failed": "Failed to load some stashes:\n{errors}",
+  "@corgi_console.load_some_stashes_failed": {
+    "description": "{errors} is a list of failures, one a line"
+  },
+  "corgi_console.load_stashes_failed": "Failed to load stashes: {error}",
+  "corgi_console.markers_left": "{path} still has conflict markers. Resolve them, then try again.",
+  "corgi_console.markers_left_unfinished": "{path} still has conflict markers, such as unfinished ones. Fix them in the conflict editor.",
+  "corgi_console.needs_trusted_role": "Git Needs the Trusted Role",
+  "corgi_console.needs_trusted_role_message": "Git needs the Trusted role. Ask the host for it.",
+  "@corgi_console.needs_trusted_role_message": {
+    "description": "Shown to a guest of a shared workspace"
+  },
+  "corgi_console.no_commits": "No commits found",
+  "corgi_console.no_diff": "No diff available for this file",
+  "corgi_console.no_repository": "No Git Repository",
+  "corgi_console.no_repository_message": "This directory is not currently a Git repository. Initialize a new repository to start tracking changes.",
+  "corgi_console.not_text": "{path} isn't text; open it to use one side's version instead.",
+  "corgi_console.nothing_to_undo": "There is nothing to undo.",
+  "corgi_console.nothing_to_undo_title": "Nothing to Undo",
+  "corgi_console.pull": "Pull",
+  "@corgi_console.pull": {
+    "description": "Button and menu item"
+  },
+  "corgi_console.pull_rebase": "Pull with Rebase (--rebase)",
+  "@corgi_console.pull_rebase": {
+    "description": "Menu item"
+  },
+  "corgi_console.push": "Push",
+  "@corgi_console.push": {
+    "description": "Button and menu item"
+  },
+  "corgi_console.reset_failed": "Reset failed: {error}",
+  "corgi_console.revert_failed": "Revert failed: {error}",
+  "corgi_console.section_branches": "Branches",
+  "@corgi_console.section_branches": {
+    "description": "Sidebar tab"
+  },
+  "corgi_console.section_changes": "Changes",
+  "@corgi_console.section_changes": {
+    "description": "Sidebar tab"
+  },
+  "corgi_console.section_stashes": "Stashes",
+  "@corgi_console.section_stashes": {
+    "description": "Sidebar tab"
+  },
+  "corgi_console.select_file": "Select a file to view diff",
+  "corgi_console.stage_addition": "Stage Addition",
+  "corgi_console.stage_all": "Stage All",
+  "@corgi_console.stage_all": {
+    "description": "Button"
+  },
+  "corgi_console.stage_anyway": "Stage Anyway",
+  "@corgi_console.stage_anyway": {
+    "description": "Button"
+  },
+  "corgi_console.stage_deletion": "Stage Deletion",
+  "corgi_console.stage_hunk": "Stage Hunk",
+  "corgi_console.stage_unresolved_message": "{path} still has conflict markers. Staging it marks the conflict as resolved with the markers left in the file.",
+  "corgi_console.stage_unresolved_title": "Stage Unresolved Conflict?",
+  "corgi_console.staged": "Staged",
+  "@corgi_console.staged": {
+    "description": "Diff pane title"
+  },
+  "corgi_console.staged_changes": "Staged Changes",
+  "@corgi_console.staged_changes": {
+    "description": "Diff title"
+  },
+  "corgi_console.stash_action_failed": "{action, select, apply {Apply Stash failed: {error}} pop {Pop Stash failed: {error}} drop {Drop Stash failed: {error}} other {Stash failed: {error}}}",
+  "@corgi_console.stash_action_failed": {
+    "description": "{action} is apply, pop or drop"
+  },
+  "corgi_console.stash_gone": "The selected stash no longer exists. Refresh and retry.",
+  "corgi_console.switch_branch": "Switch Branch",
+  "corgi_console.switch_repository": "Switch Repository",
+  "corgi_console.undo": "Undo",
+  "@corgi_console.undo": {
+    "description": "Dialog title and button"
+  },
+  "corgi_console.undo_failed": "Undo Failed",
+  "corgi_console.undo_message": "Last operation:\n  {operation}\n\n{summary}\n\nUndo again to redo.",
+  "@corgi_console.undo_message": {
+    "description": "{operation} is Git's reflog line, such as commit: Fix login"
+  },
+  "corgi_console.undone": "Undone: {operation}",
+  "@corgi_console.undone": {
+    "description": "Notification"
+  },
+  "corgi_console.unstage_addition": "Unstage Addition",
+  "corgi_console.unstage_all": "Unstage All",
+  "@corgi_console.unstage_all": {
+    "description": "Button"
+  },
+  "corgi_console.unstage_deletion": "Unstage Deletion",
+  "corgi_console.unstage_hunk": "Unstage Hunk",
+  "corgi_console.unstaged_changes": "Unstaged Changes",
+  "@corgi_console.unstaged_changes": {
+    "description": "Diff title"
+  },
+  "corgi_console.wait_for_git": "Wait for the running Git operation to finish.",
+  "corgi_console.working_tree": "Working Tree",
+  "@corgi_console.working_tree": {
+    "description": "Diff pane title"
+  }
+}

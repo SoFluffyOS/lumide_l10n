@@ -1,0 +1,177 @@
+{
+  "ide_ui.acp_agent": "ACP Agent",
+  "@ide_ui.acp_agent": {
+    "description": "Runtime popup: the kind of a running agent process"
+  },
+  "ide_ui.available": "Available",
+  "@ide_ui.available": {
+    "description": "Runtime popup: a section, and a status, of plugins or servers that can be started"
+  },
+  "ide_ui.cancel": "Cancel",
+  "@ide_ui.cancel": {
+    "description": "Button (verb)"
+  },
+  "ide_ui.disable_in_workspace": "Disable in this workspace",
+  "ide_ui.disabled": "Disabled",
+  "@ide_ui.disabled": {
+    "description": "A language server status"
+  },
+  "ide_ui.disabled_in_workspace": "Disabled in this workspace",
+  "ide_ui.enable_in_workspace": "Enable in this workspace",
+  "ide_ui.host_badge": "Host",
+  "@ide_ui.host_badge": {
+    "description": "Badge on something running on the host of a shared workspace"
+  },
+  "ide_ui.host_badge_tooltip": "Runs on the host's machine",
+  "ide_ui.host_lsp_ask_restart": "Ask host to restart",
+  "ide_ui.host_lsp_connected": "Connected",
+  "@ide_ui.host_lsp_connected": {
+    "description": "A guest's connection to a host's language server"
+  },
+  "ide_ui.host_lsp_connecting": "Connecting",
+  "@ide_ui.host_lsp_connecting": {
+    "description": "A guest's connection to a host's language server"
+  },
+  "ide_ui.host_lsp_declined": "The host declined restarting {server}.",
+  "ide_ui.host_lsp_detail": "They run on the host's machine, with the host's settings.",
+  "ide_ui.host_lsp_disconnect": "Disconnect (your connection only; the host's server keeps running)",
+  "ide_ui.host_lsp_disconnected": "You disconnected",
+  "ide_ui.host_lsp_header": "Language servers on the host",
+  "@ide_ui.host_lsp_header": {
+    "description": "Section header in a guest's runtime popup"
+  },
+  "ide_ui.host_lsp_none": "None running right now.",
+  "ide_ui.host_lsp_not_allowed": "Only trusted guests can ask the host to restart a language server.",
+  "ide_ui.host_lsp_reconnect": "Reconnect (your connection only)",
+  "ide_ui.host_lsp_reconnect_failed": "Could not reconnect to the language server: {error}",
+  "ide_ui.host_lsp_restart_asked": "Asked the host to restart {server}. Nothing restarts unless they agree.",
+  "@ide_ui.host_lsp_restart_asked": {
+    "description": "{server} is a language server name"
+  },
+  "ide_ui.host_lsp_restarted": "The host restarted {server}. You are reconnected once it is ready.",
+  "ide_ui.host_lsp_status": "{status} on the host",
+  "@ide_ui.host_lsp_status": {
+    "description": "{status} is a language server status, such as Ready"
+  },
+  "ide_ui.host_lsp_subtitle": "{status} · {connection}",
+  "@ide_ui.host_lsp_subtitle": {
+    "description": "{status} is the server's status, {connection} the guest's connection to it"
+  },
+  "ide_ui.host_lsp_timed_out": "The host did not answer about restarting {server}.",
+  "ide_ui.host_lsp_title": "Language server on the host",
+  "@ide_ui.host_lsp_title": {
+    "description": "Notification title"
+  },
+  "ide_ui.host_lsp_too_soon": "The host was just asked about {server}. Try again in a moment.",
+  "ide_ui.host_lsp_unavailable": "The host cannot restart {server} right now.",
+  "ide_ui.host_lsp_unused": "Not in use here",
+  "ide_ui.host_lsp_waiting": "Waiting for the host to answer",
+  "ide_ui.lsp_connecting": "Connecting...",
+  "@ide_ui.lsp_connecting": {
+    "description": "A language server status"
+  },
+  "ide_ui.lsp_disconnected": "Disconnected",
+  "@ide_ui.lsp_disconnected": {
+    "description": "A language server status"
+  },
+  "ide_ui.lsp_error": "Error",
+  "@ide_ui.lsp_error": {
+    "description": "A language server status"
+  },
+  "ide_ui.lsp_initializing": "Initializing...",
+  "@ide_ui.lsp_initializing": {
+    "description": "A language server status"
+  },
+  "ide_ui.lsp_needs_root": "Open a workspace or file to start {server}.",
+  "@ide_ui.lsp_needs_root": {
+    "description": "{server} is a language server name"
+  },
+  "ide_ui.lsp_preference_failed": "Could not save language server preference: {error}",
+  "ide_ui.lsp_ready": "Ready",
+  "@ide_ui.lsp_ready": {
+    "description": "A language server status"
+  },
+  "ide_ui.lsp_restricted_message": "This project is open in Restricted Mode. Trust it before starting a language server or loading project-specific tooling.",
+  "ide_ui.lsp_restricted_title": "Language servers are disabled",
+  "ide_ui.lsp_start_failed": "Could not start language server: {error}",
+  "ide_ui.lsp_stopping": "Stopping...",
+  "@ide_ui.lsp_stopping": {
+    "description": "A language server status"
+  },
+  "ide_ui.manage_plugins": "Manage Plugins",
+  "ide_ui.no_external_plugins": "No external plugins active.",
+  "ide_ui.no_lsp_providers": "No LSP providers configured.",
+  "ide_ui.ok": "OK",
+  "@ide_ui.ok": {
+    "description": "Button: confirms a dialog"
+  },
+  "ide_ui.pid": "PID: {pid}",
+  "@ide_ui.pid": {
+    "description": "A process id"
+  },
+  "ide_ui.plugin_runner_unavailable": "External Plugin Runner not available.",
+  "ide_ui.restart": "Restart",
+  "@ide_ui.restart": {
+    "description": "Button tooltip: restarts a language server (verb)"
+  },
+  "ide_ui.running": "Running",
+  "@ide_ui.running": {
+    "description": "Runtime popup: a section, and a status, of running plugins and servers"
+  },
+  "ide_ui.runtime_lsp_and_ai": "LSP & AI",
+  "@ide_ui.runtime_lsp_and_ai": {
+    "description": "Runtime popup tab: language servers and AI completion"
+  },
+  "ide_ui.runtime_plugins": "Plugins",
+  "@ide_ui.runtime_plugins": {
+    "description": "Runtime popup tab"
+  },
+  "ide_ui.settings_corrupted": "{scope, select, user {Your User settings.json is malformed or corrupted. Falling back to default settings.\nError: {error}} other {Your Workspace settings.json is malformed or corrupted. Falling back to default settings.\nError: {error}}}",
+  "@ide_ui.settings_corrupted": {
+    "description": "Shown at startup. {error} is the parse error"
+  },
+  "ide_ui.settings_corrupted_title": "Settings Corrupted",
+  "ide_ui.show_terminal": "Show Terminal",
+  "ide_ui.sign_in_browser_failed": "Failed to open browser: {error}",
+  "ide_ui.sign_in_browser_opened": "Browser opened",
+  "ide_ui.sign_in_code_copied": "Code copied to clipboard",
+  "ide_ui.sign_in_copy_code": "Copy Code",
+  "ide_ui.sign_in_copy_link": "Copy Link",
+  "ide_ui.sign_in_link_copied": "Link copied",
+  "ide_ui.sign_in_opening_browser": "Opening browser...",
+  "ide_ui.sign_in_paste_code": "Paste the code below in the browser window that opens. It is copied for you.",
+  "ide_ui.sign_in_waiting": "Waiting for you to finish in the browser...",
+  "ide_ui.start": "Start",
+  "@ide_ui.start": {
+    "description": "Button tooltip: starts a plugin or server (verb)"
+  },
+  "ide_ui.starting": "Starting...",
+  "@ide_ui.starting": {
+    "description": "Runtime popup: a section, and a status, of plugins starting up"
+  },
+  "ide_ui.stop": "Stop",
+  "@ide_ui.stop": {
+    "description": "Button tooltip: stops a plugin, agent or server (verb)"
+  },
+  "ide_ui.stop_all": "Stop All",
+  "@ide_ui.stop_all": {
+    "description": "Button: stops every running plugin"
+  },
+  "ide_ui.stop_all_plugins": "Stop All Plugins",
+  "ide_ui.stop_for_session": "Stop for this session",
+  "ide_ui.stopped_for_session": "Stopped for this session",
+  "ide_ui.terminal_agent": "Terminal Agent",
+  "@ide_ui.terminal_agent": {
+    "description": "An agent CLI running in a terminal"
+  },
+  "ide_ui.terminal_agent_in_background": "Terminal Agent, in the background",
+  "ide_ui.trust_and_enable": "Trust and Enable",
+  "ide_ui.version": "v{version}",
+  "@ide_ui.version": {
+    "description": "A plugin version, such as v1.2.0"
+  },
+  "ide_ui.waiting_for_activation": "Waiting for Activation",
+  "@ide_ui.waiting_for_activation": {
+    "description": "Runtime popup: plugins that start once a file or command they handle is used"
+  }
+}

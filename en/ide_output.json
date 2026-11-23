@@ -1,0 +1,103 @@
+{
+  "ide_output.app_logs": "App Logs",
+  "@ide_output.app_logs": {
+    "description": "Title of the viewer of Lumide's own log files"
+  },
+  "ide_output.clear_output": "Clear Output",
+  "@ide_output.clear_output": {
+    "description": "Context menu item and tooltip (verb)"
+  },
+  "ide_output.click_tooltip": "{action, select, json {{modifier} + Click to view JSON} link {{modifier} + Click to open link} file {{modifier} + Click to open file} other {{modifier} + Click to }}",
+  "@ide_output.click_tooltip": {
+    "description": "Tooltip on JSON or a link in the output. {modifier} is the key name, Cmd or Ctrl"
+  },
+  "ide_output.close": "Close",
+  "@ide_output.close": {
+    "description": "Tooltip: closes the find bar (verb)"
+  },
+  "ide_output.copied": "Copied to clipboard",
+  "ide_output.copy": "Copy",
+  "@ide_output.copy": {
+    "description": "Context menu item (verb)"
+  },
+  "ide_output.copy_all": "Copy All",
+  "@ide_output.copy_all": {
+    "description": "Context menu item (verb)"
+  },
+  "ide_output.copy_error": "Copy error",
+  "ide_output.copy_failed": "Unable to copy output.",
+  "ide_output.copy_to_clipboard": "Copy to clipboard",
+  "ide_output.error_messages": "Error Messages",
+  "ide_output.error_prefix": "Error: ",
+  "@ide_output.error_prefix": {
+    "description": "Shown before the error of a log record; keep the trailing space"
+  },
+  "ide_output.filter_failed": "Unable to filter output.",
+  "ide_output.filter_hint": "Filter...",
+  "@ide_output.filter_hint": {
+    "description": "Placeholder of the field that filters output lines"
+  },
+  "ide_output.filters": "Output Filters",
+  "ide_output.find_in_output": "Find in Output",
+  "ide_output.follow": "Follow output",
+  "@ide_output.follow": {
+    "description": "Button: scroll to and keep following the newest output"
+  },
+  "ide_output.hidden": "Hidden",
+  "@ide_output.hidden": {
+    "description": "Output filter menu: these lines are hidden"
+  },
+  "ide_output.hide_stack_trace": "Hide Stack Trace",
+  "ide_output.include_metadata": "Include metadata",
+  "ide_output.info_messages": "Info Messages",
+  "ide_output.jump_to_trace": "Jump to first trace",
+  "@ide_output.jump_to_trace": {
+    "description": "Tooltip: opens the source of the first frame of a stack trace"
+  },
+  "ide_output.loading_logs": "Loading logs",
+  "ide_output.log_copy_failed": "Unable to copy logs.",
+  "ide_output.log_export_failed": "Unable to export logs.",
+  "ide_output.log_exported": "Log exported to {path}",
+  "ide_output.log_files_failed": "Unable to load log files.",
+  "ide_output.log_read_failed": "Unable to read the selected log file.",
+  "ide_output.match_case": "Match Case",
+  "ide_output.match_whole_word": "Match Whole Word",
+  "ide_output.next_match": "Next Match",
+  "ide_output.no_channels": "No output channels.",
+  "ide_output.no_log_entries": "No log entries yet.",
+  "ide_output.open_link_failed": "Unable to open output link.",
+  "ide_output.open_source_failed": "Unable to open output source.",
+  "ide_output.previous_match": "Previous Match",
+  "ide_output.save_as_txt": "Save as .txt",
+  "ide_output.save_log_file": "Save log file",
+  "@ide_output.save_log_file": {
+    "description": "Save dialog title"
+  },
+  "ide_output.search_error": "Search error on Google",
+  "ide_output.search_invalid": "Invalid",
+  "@ide_output.search_invalid": {
+    "description": "Output find bar: the search pattern is not a valid regular expression"
+  },
+  "ide_output.search_timed_out": "Timed out",
+  "@ide_output.search_timed_out": {
+    "description": "Output find bar: the search took too long"
+  },
+  "ide_output.search_unavailable": "Unavailable",
+  "@ide_output.search_unavailable": {
+    "description": "Output find bar: searching failed"
+  },
+  "ide_output.searching": "Searching...",
+  "ide_output.select_channel": "Select Output Channel",
+  "ide_output.show_stack_trace": "Show Stack Trace",
+  "ide_output.shown": "Shown",
+  "@ide_output.shown": {
+    "description": "Output filter menu: these lines are shown"
+  },
+  "ide_output.timestamps": "Timestamps",
+  "@ide_output.timestamps": {
+    "description": "Output filter menu item: show or hide line timestamps"
+  },
+  "ide_output.use_regex": "Use Regular Expression",
+  "ide_output.warning_messages": "Warning Messages",
+  "ide_output.web_search_failed": "Unable to search output on the web."
+}

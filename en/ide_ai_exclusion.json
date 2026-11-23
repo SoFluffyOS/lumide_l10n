@@ -1,0 +1,24 @@
+{
+  "ide_ai_exclusion.add": "Add",
+  "ide_ai_exclusion.always_kept": "Always kept from AI: {patterns}",
+  "@ide_ai_exclusion.always_kept": {
+    "description": "{patterns} is a comma-separated list of file patterns"
+  },
+  "ide_ai_exclusion.done": "Done",
+  "ide_ai_exclusion.explanation": "In {scope} settings, as gitignore patterns; !pattern lets a file through. A .aiignore file in a workspace folder adds its own. Agents that read files with their own tools need their own rules too.",
+  "@ide_ai_exclusion.explanation": {
+    "description": "{scope} is User or Workspace. Keep !pattern and .aiignore as they are"
+  },
+  "ide_ai_exclusion.kept": "Kept from AI",
+  "@ide_ai_exclusion.kept": {
+    "description": "Verdict for a tested path: AI features can't read it"
+  },
+  "ide_ai_exclusion.may_read": "AI may read it",
+  "ide_ai_exclusion.no_patterns": "No patterns of yours yet.",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  or  !.env.example",
+  "@ide_ai_exclusion.pattern_hint": {
+    "description": "Placeholder: two example patterns. Translate only the word between them"
+  },
+  "ide_ai_exclusion.test_hint": "Test a path: config/prod/.env",
+  "ide_ai_exclusion.title": "Files Kept from AI"
+}

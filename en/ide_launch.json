@@ -1,0 +1,90 @@
+{
+  "ide_launch.attach": "Attach",
+  "@ide_launch.attach": {
+    "description": "Toolbar button: attaches the debugger to a running app"
+  },
+  "ide_launch.cancel": "Cancel",
+  "ide_launch.configuration": "Configuration",
+  "@ide_launch.configuration": {
+    "description": "Section label above a launch configuration's settings"
+  },
+  "ide_launch.create": "Create",
+  "@ide_launch.create": {
+    "description": "Button: creates the launch configuration"
+  },
+  "ide_launch.creating": "Creating…",
+  "ide_launch.creation_failed": "Creation failed",
+  "@ide_launch.creation_failed": {
+    "description": "Notification title when a launch configuration could not be created"
+  },
+  "ide_launch.debug": "Debug",
+  "@ide_launch.debug": {
+    "description": "Toolbar button: runs the launch configuration in the debugger"
+  },
+  "ide_launch.debug_with_keys": "Debug ({keys})",
+  "@ide_launch.debug_with_keys": {
+    "description": "Toolbar button tooltip. {keys} is the shortcut"
+  },
+  "ide_launch.device": "Device",
+  "ide_launch.invalid_value": "Invalid value for {option}",
+  "@ide_launch.invalid_value": {
+    "description": "{option} is the launch option's name"
+  },
+  "ide_launch.issues_header": "LAUNCH CONFIGURATION ISSUES",
+  "@ide_launch.issues_header": {
+    "description": "Menu section header, in capitals like the menu's other headers"
+  },
+  "ide_launch.key_value_error": "Use one KEY=VALUE pair per line",
+  "ide_launch.launch_failed": "Launch failed",
+  "@ide_launch.launch_failed": {
+    "description": "Notification title"
+  },
+  "ide_launch.name": "Name",
+  "ide_launch.name_hint": "Configuration name",
+  "ide_launch.new_configuration_intro": "Create or add an entry in .sofluffy/lumide/launch.json.",
+  "ide_launch.new_configuration_intro_folder": "Create or add an entry in .sofluffy/lumide/launch.json of {folder}.",
+  "@ide_launch.new_configuration_intro_folder": {
+    "description": "{folder} is the workspace folder's name. Keep .sofluffy/lumide/launch.json as it is"
+  },
+  "ide_launch.new_configuration_title": "New Launch Configuration",
+  "ide_launch.no_providers": "No launch providers are available for this workspace.",
+  "ide_launch.not_set": "Not set",
+  "@ide_launch.not_set": {
+    "description": "Dropdown item: leaves an option unset"
+  },
+  "ide_launch.ok": "OK",
+  "ide_launch.one_pair_per_line": "One KEY=VALUE pair per line",
+  "ide_launch.one_value_per_line": "One value per line",
+  "ide_launch.provider": "Provider",
+  "@ide_launch.provider": {
+    "description": "Label: the plugin or kind that runs the configuration (Flutter, Process, …)"
+  },
+  "ide_launch.required_field": "Required",
+  "@ide_launch.required_field": {
+    "description": "Error under a field that must be filled"
+  },
+  "ide_launch.run": "Run",
+  "@ide_launch.run": {
+    "description": "Toolbar button tooltip: runs the launch configuration"
+  },
+  "ide_launch.run_with_keys": "Run ({keys})",
+  "@ide_launch.run_with_keys": {
+    "description": "Toolbar button tooltip. {keys} is the shortcut, such as ⌘R"
+  },
+  "ide_launch.select_device": "Select Device",
+  "ide_launch.select_target": "Select Target",
+  "ide_launch.select_target_entry_point": "Select Target Entry Point",
+  "ide_launch.stop": "Stop",
+  "@ide_launch.stop": {
+    "description": "Toolbar button: stops the run"
+  },
+  "ide_launch.stop_with_keys": "Stop ({keys})",
+  "@ide_launch.stop_with_keys": {
+    "description": "Toolbar button tooltip. {keys} is the shortcut"
+  },
+  "ide_launch.template": "Template",
+  "ide_launch.template_number": "Template {number}",
+  "@ide_launch.template_number": {
+    "description": "A configuration template with no name, numbered from 1"
+  }
+}

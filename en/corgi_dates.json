@@ -1,0 +1,28 @@
+{
+  "corgi_dates.days_ago": "{count, plural, one {# day ago} other {# days ago}}",
+  "corgi_dates.hours_ago": "{count, plural, one {# hour ago} other {# hours ago}}",
+  "corgi_dates.just_now": "just now",
+  "@corgi_dates.just_now": {
+    "description": "When a commit or stash was made, less than a minute ago"
+  },
+  "corgi_dates.minutes_ago": "{count, plural, one {# minute ago} other {# minutes ago}}",
+  "corgi_dates.months_ago": "{count, plural, one {# month ago} other {# months ago}}",
+  "corgi_dates.short_days_ago": "{count} d ago",
+  "@corgi_dates.short_days_ago": {
+    "description": "Compact: days ago"
+  },
+  "corgi_dates.short_hours_ago": "{count} h ago",
+  "@corgi_dates.short_hours_ago": {
+    "description": "Compact: hours ago"
+  },
+  "corgi_dates.short_minutes_ago": "{count} min ago",
+  "@corgi_dates.short_minutes_ago": {
+    "description": "Compact: minutes ago"
+  },
+  "corgi_dates.weeks_ago": "{count, plural, one {# week ago} other {# weeks ago}}",
+  "corgi_dates.years_ago": "{count, plural, one {# year ago} other {# years ago}}",
+  "corgi_dates.yesterday": "yesterday",
+  "@corgi_dates.yesterday": {
+    "description": "When a commit or stash was made"
+  }
+}

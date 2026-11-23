@@ -1,0 +1,16 @@
+{
+  "core_ui_image_preview.copy_file_path": "Copy file path",
+  "core_ui_image_preview.hide_checkerboard": "Hide checkerboard grid",
+  "@core_ui_image_preview.hide_checkerboard": {
+    "description": "The checkerboard behind an image's transparent parts"
+  },
+  "core_ui_image_preview.load_failed": "Unable to load image",
+  "core_ui_image_preview.open_in_default_viewer": "Open in default viewer",
+  "@core_ui_image_preview.open_in_default_viewer": {
+    "description": "Opens the image in the computer's own image viewer"
+  },
+  "core_ui_image_preview.reset_zoom": "Reset zoom",
+  "core_ui_image_preview.show_checkerboard": "Show checkerboard grid",
+  "core_ui_image_preview.zoom_in": "Zoom in",
+  "core_ui_image_preview.zoom_out": "Zoom out"
+}

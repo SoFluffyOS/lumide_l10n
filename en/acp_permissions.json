@@ -1,0 +1,74 @@
+{
+  "acp_permissions.agent_asks": "The Agent Asks",
+  "@acp_permissions.agent_asks": {
+    "description": "Title of a question the agent asks the user"
+  },
+  "acp_permissions.agent_has_question": "The agent has a question for you.",
+  "acp_permissions.allow_once": "Allow Once",
+  "acp_permissions.always_allow": "Always Allow",
+  "acp_permissions.always_allow_prefix": "Always allow commands starting with:",
+  "acp_permissions.always_reject": "Always Reject",
+  "acp_permissions.authenticating_with": "Authenticating with {name}",
+  "acp_permissions.cancelled": "Cancelled",
+  "acp_permissions.choose_auth_method": "To use {name}, choose an authentication method:",
+  "acp_permissions.code_copied": "Code copied",
+  "acp_permissions.complete_in_browser": "Please complete the sign in process in your web browser.",
+  "acp_permissions.copy_code": "Copy Code",
+  "acp_permissions.copy_link": "Copy Link",
+  "acp_permissions.copy_question": "Copy Question",
+  "acp_permissions.decline": "Decline",
+  "@acp_permissions.decline": {
+    "description": "Button (verb)"
+  },
+  "acp_permissions.declined": "Declined",
+  "acp_permissions.disabled": "Disabled",
+  "acp_permissions.enabled": "Enabled",
+  "acp_permissions.enter_code": "Open the browser and enter this code to sign in.",
+  "acp_permissions.enter_field": "Enter {field}...",
+  "@acp_permissions.enter_field": {
+    "description": "Hint of a field the agent asks to fill in. {field} is its name, lowercased"
+  },
+  "acp_permissions.everywhere": "Everywhere",
+  "@acp_permissions.everywhere": {
+    "description": "Where a permission rule applies: in every workspace"
+  },
+  "acp_permissions.field_required": "{field} is required",
+  "@acp_permissions.field_required": {
+    "description": "{field} is the name of a field the agent asks to fill in"
+  },
+  "acp_permissions.i_have_authorized": "I Have Authorized",
+  "acp_permissions.in_this_workspace": "In This Workspace",
+  "acp_permissions.input_requested": "Input Requested",
+  "acp_permissions.launching_login": "Launching login flow...",
+  "acp_permissions.link_copied": "Link copied to clipboard",
+  "acp_permissions.no_auth_methods": "No authentication methods provided by agent. Please configure credentials via the CLI.",
+  "acp_permissions.no_inputs": "No inputs specified.",
+  "acp_permissions.open_browser": "Open Browser",
+  "acp_permissions.open_in_browser": "Open in Browser",
+  "acp_permissions.open_login_page": "Open Login Page",
+  "acp_permissions.permission_requested": "Permission Requested",
+  "acp_permissions.reject_once": "Reject Once",
+  "acp_permissions.rejected": "Rejected",
+  "acp_permissions.reply": "Reply",
+  "@acp_permissions.reply": {
+    "description": "Button (verb)"
+  },
+  "acp_permissions.reply_hint": "Type your reply…",
+  "acp_permissions.request_closed": "Request Closed",
+  "acp_permissions.sign_in_to": "Sign in to {name}",
+  "acp_permissions.sign_in_to_title": "Sign In to {name}",
+  "acp_permissions.signed_in_to": "Signed In to {name}",
+  "acp_permissions.subagent": "Subagent: {name}",
+  "@acp_permissions.subagent": {
+    "description": "Above a permission a subagent asks for"
+  },
+  "acp_permissions.submit": "Submit",
+  "acp_permissions.the_agent": "the Agent",
+  "@acp_permissions.the_agent": {
+    "description": "Stands for an agent with no name: Sign In to the Agent"
+  },
+  "acp_permissions.this_agent": "this agent",
+  "@acp_permissions.this_agent": {
+    "description": "Stands for an agent with no name in a sentence: To use this agent, …"
+  }
+}

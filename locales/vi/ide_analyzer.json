@@ -1,0 +1,19 @@
+{
+  "ide_analyzer.collapse_all": "",
+  "ide_analyzer.collapse_file": "",
+  "ide_analyzer.copy": "",
+  "ide_analyzer.errors": "",
+  "ide_analyzer.errors_only": "",
+  "ide_analyzer.expand_all": "",
+  "ide_analyzer.expand_file": "",
+  "ide_analyzer.filter_hint": "",
+  "ide_analyzer.go_to_line": "",
+  "ide_analyzer.hints": "",
+  "ide_analyzer.info": "",
+  "ide_analyzer.no_matching_problems": "",
+  "ide_analyzer.no_problems": "",
+  "ide_analyzer.outside_workspace": "",
+  "ide_analyzer.refresh": "",
+  "ide_analyzer.show_problems": "",
+  "ide_analyzer.warnings": ""
+}

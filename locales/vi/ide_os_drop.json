@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "",
+  "ide_os_drop.add_to_workspace_title": "",
+  "ide_os_drop.copied": "",
+  "ide_os_drop.copy_failed": "",
+  "ide_os_drop.copy_into_detail": "",
+  "ide_os_drop.copy_into_title": "",
+  "ide_os_drop.file_outside": "",
+  "ide_os_drop.files_outside": "",
+  "ide_os_drop.guest_folders_refused": "",
+  "ide_os_drop.open_detail": "",
+  "ide_os_drop.open_folder_detail": "",
+  "ide_os_drop.open_folder_title": "",
+  "ide_os_drop.open_in_editor_title": "",
+  "ide_os_drop.open_title": "",
+  "ide_os_drop.open_zone": "",
+  "ide_os_drop.remote_files_only": "",
+  "ide_os_drop.remote_folders_refused": "",
+  "ide_os_drop.replace": "",
+  "ide_os_drop.replace_message": "",
+  "ide_os_drop.replace_title": "",
+  "ide_os_drop.shared_files_only": ""
+}

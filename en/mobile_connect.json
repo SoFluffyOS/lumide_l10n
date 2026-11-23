@@ -1,0 +1,57 @@
+{
+  "mobile_connect.a_permission": "A permission",
+  "@mobile_connect.a_permission": {
+    "description": "Stands for {request} when the agent's request has no title"
+  },
+  "mobile_connect.agent_needs_you": "{agent} needs you",
+  "@mobile_connect.agent_needs_you": {
+    "description": "Notification title. {agent} is the agent's name, such as Claude"
+  },
+  "mobile_connect.agents_channel": "Agents",
+  "@mobile_connect.agents_channel": {
+    "description": "Name of the Android notification channel for agents"
+  },
+  "mobile_connect.agents_channel_detail": "When an agent finishes or waits for you",
+  "mobile_connect.back": "Back",
+  "mobile_connect.cancel": "Cancel",
+  "mobile_connect.cannot_connect": "Cannot connect to {host}",
+  "mobile_connect.connected_to": "Connected to {host}",
+  "@mobile_connect.connected_to": {
+    "description": "Android's ongoing notification while a remote session stays up"
+  },
+  "mobile_connect.connecting": "Connecting to {host}…",
+  "mobile_connect.forget_host_placeholder": "Host whose key to forget",
+  "mobile_connect.forgot_host": "Forgot {host}'s key. The next connection asks to trust it again.",
+  "mobile_connect.git_token": "Personal access token",
+  "mobile_connect.git_token_hint": "A token with access to the repository",
+  "mobile_connect.key_changed_message": "{host} doesn't have the key this phone trusts. Someone may be in the middle of the connection, or the host was set up again.\n\nTrusted: {trusted}\nNow: {offered}\n\nReplace it only if you know why the key changed.",
+  "@mobile_connect.key_changed_message": {
+    "description": "{trusted} and {offered} are key types with fingerprints"
+  },
+  "mobile_connect.key_changed_title": "{host}'s Key Changed",
+  "mobile_connect.no_trusted_hosts": "No SSH host keys are trusted yet.",
+  "mobile_connect.password_for": "Password for {user}",
+  "mobile_connect.permission_in_chat": "{request}, in \"{chat}\"",
+  "@mobile_connect.permission_in_chat": {
+    "description": "Notification body. {request} is what the agent asks permission for, {chat} the chat's title"
+  },
+  "mobile_connect.replace_and_connect": "Replace and Connect",
+  "mobile_connect.sign_in": "Sign In",
+  "@mobile_connect.sign_in": {
+    "description": "Button"
+  },
+  "mobile_connect.sign_in_to": "Sign In to {host}",
+  "@mobile_connect.sign_in_to": {
+    "description": "Dialog title"
+  },
+  "mobile_connect.trust": "Trust",
+  "@mobile_connect.trust": {
+    "description": "Button: trusts a host's SSH key"
+  },
+  "mobile_connect.trust_host_message": "This is the first connection to {host}. Its {keyType} key is {fingerprint}. Trust it if this matches the host.",
+  "@mobile_connect.trust_host_message": {
+    "description": "{keyType} is a key type such as ssh-ed25519, {fingerprint} its SHA256 fingerprint"
+  },
+  "mobile_connect.trust_host_title": "Trust {host}?",
+  "mobile_connect.user_name": "User name"
+}

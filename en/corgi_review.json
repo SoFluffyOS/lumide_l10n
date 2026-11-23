@@ -1,0 +1,34 @@
+{
+  "corgi_review.back_to_graph": "Back to Graph",
+  "corgi_review.discard": "Discard",
+  "@corgi_review.discard": {
+    "description": "Button"
+  },
+  "corgi_review.discard_file": "Discard File Changes",
+  "corgi_review.discard_message": "Restore {path} from HEAD, including staged changes?",
+  "@corgi_review.discard_message": {
+    "description": "{path} is a file path"
+  },
+  "corgi_review.discard_title": "Discard Changes",
+  "corgi_review.no_uncommitted": "No uncommitted changes",
+  "corgi_review.partly_staged": "Partly staged",
+  "@corgi_review.partly_staged": {
+    "description": "Label on a file or hunk"
+  },
+  "corgi_review.stage_file": "Stage File",
+  "corgi_review.stage_hunk": "Stage Hunk",
+  "corgi_review.staged": "Staged",
+  "@corgi_review.staged": {
+    "description": "Label on a file or hunk"
+  },
+  "corgi_review.uncommitted_title": "Uncommitted Changes",
+  "@corgi_review.uncommitted_title": {
+    "description": "Title of the review of uncommitted changes"
+  },
+  "corgi_review.unstage_file": "Unstage File",
+  "corgi_review.unstage_hunk": "Unstage Hunk",
+  "corgi_review.unstaged": "Unstaged",
+  "@corgi_review.unstaged": {
+    "description": "Label on a hunk"
+  }
+}

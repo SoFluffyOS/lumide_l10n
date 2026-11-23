@@ -1,0 +1,69 @@
+{
+  "ide_update.available": "Update available",
+  "@ide_update.available": {
+    "description": "Title bar indicator"
+  },
+  "ide_update.available_title": "Update Available",
+  "@ide_update.available_title": {
+    "description": "Update dialog title"
+  },
+  "ide_update.check_again": "Check Again",
+  "ide_update.check_failed": "Failed to check for updates: {error}",
+  "ide_update.check_failed_title": "Update Check Failed",
+  "@ide_update.check_failed_title": {
+    "description": "Update dialog title"
+  },
+  "ide_update.check_for_updates": "Check for Updates",
+  "ide_update.close": "Close",
+  "@ide_update.close": {
+    "description": "Button: closes the update dialog (verb)"
+  },
+  "ide_update.download": "Download Update",
+  "@ide_update.download": {
+    "description": "Button (verb)"
+  },
+  "ide_update.download_failed": "Download failed: {error}",
+  "ide_update.downloading": "Downloading update...",
+  "ide_update.failed": "Update failed",
+  "ide_update.install_and_restart": "Install and Restart",
+  "ide_update.install_failed": "Installation failed: {error}",
+  "ide_update.installing": "Installing update...",
+  "ide_update.installing_button": "Installing...",
+  "@ide_update.installing_button": {
+    "description": "Disabled button while the update installs"
+  },
+  "ide_update.later": "Later",
+  "@ide_update.later": {
+    "description": "Button: closes the update dialog without updating"
+  },
+  "ide_update.latest_version": "You are currently running the latest version.",
+  "ide_update.newer_version": "A newer version is available:",
+  "@ide_update.newer_version": {
+    "description": "Followed by the current version, an arrow and the new version"
+  },
+  "ide_update.no_asset": "No compatible asset found for your platform.",
+  "ide_update.progress": "Update progress",
+  "@ide_update.progress": {
+    "description": "Screen reader label of the update progress"
+  },
+  "ide_update.ready_to_install": "Update ready to install",
+  "ide_update.release_notes": "Release Notes",
+  "@ide_update.release_notes": {
+    "description": "Update dialog title"
+  },
+  "ide_update.restart_now": "Restart Now",
+  "ide_update.retry": "Retry",
+  "ide_update.show_current_notes": "Show Current Version Notes",
+  "ide_update.show_update_info": "Show Update Info",
+  "ide_update.stop_download": "Stop download",
+  "ide_update.successful": "Update successful",
+  "ide_update.switch_to_update_info": "Switch to update info to download and install.",
+  "ide_update.unknown_error": "Unknown error",
+  "ide_update.up_to_date": "Lumide is up to date!",
+  "ide_update.up_to_date_title": "Up to Date",
+  "@ide_update.up_to_date_title": {
+    "description": "Update dialog title"
+  },
+  "ide_update.view_update": "View Update",
+  "ide_update.waiting": "Waiting for update info..."
+}

@@ -1,0 +1,228 @@
+{
+  "ide_settings_ai.add_rule": "Add",
+  "@ide_settings_ai.add_rule": {
+    "description": "Button adding a command rule"
+  },
+  "ide_settings_ai.agents_sidebar": "Agents Sidebar",
+  "@ide_settings_ai.agents_sidebar": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.always": "Always",
+  "@ide_settings_ai.always": {
+    "description": "Option"
+  },
+  "ide_settings_ai.ask": "Ask",
+  "@ide_settings_ai.ask": {
+    "description": "Option: ask first"
+  },
+  "ide_settings_ai.auto": "Auto",
+  "@ide_settings_ai.auto": {
+    "description": "Option: decided automatically"
+  },
+  "ide_settings_ai.chat": "Chat",
+  "@ide_settings_ai.chat": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.child_chats": "Chats Agents Start",
+  "@ide_settings_ai.child_chats": {
+    "description": "Settings section header: chats an agent starts by itself"
+  },
+  "ide_settings_ai.child_chats_user_only": "Set in User settings only, so a workspace you open can't turn off asking before an agent starts a chat.",
+  "ide_settings_ai.child_depth_one": "One Level",
+  "@ide_settings_ai.child_depth_one": {
+    "description": "How deep agents may start chats of their own"
+  },
+  "ide_settings_ai.child_depth_two": "Two Levels",
+  "@ide_settings_ai.child_depth_two": {
+    "description": "How deep agents may start chats of their own"
+  },
+  "ide_settings_ai.close_running_ask": "Always Ask",
+  "@ide_settings_ai.close_running_ask": {
+    "description": "Closing a chat whose agent is still running"
+  },
+  "ide_settings_ai.close_running_keep": "Keep Running in Agents Sidebar",
+  "@ide_settings_ai.close_running_keep": {
+    "description": "Closing a chat whose agent is still running"
+  },
+  "ide_settings_ai.close_running_stop": "Stop It",
+  "@ide_settings_ai.close_running_stop": {
+    "description": "Closing a chat whose agent is still running"
+  },
+  "ide_settings_ai.command_allowed_by": "Runs without asking, by \"{rule}\"",
+  "@ide_settings_ai.command_allowed_by": {
+    "description": "Verdict on a command typed to test the rules. {rule} is the rule allowing it"
+  },
+  "ide_settings_ai.command_always_asks": "Always asks",
+  "@ide_settings_ai.command_always_asks": {
+    "description": "Verdict on a command typed to test the rules"
+  },
+  "ide_settings_ai.command_asks": "Asks: no rule allows every part",
+  "@ide_settings_ai.command_asks": {
+    "description": "Verdict on a command typed to test the rules"
+  },
+  "ide_settings_ai.command_rules_description": "In {scope} settings. A rule allows commands that start with its words; a chained command needs every part allowed, and commands such as sudo always ask.",
+  "@ide_settings_ai.command_rules_description": {
+    "description": "{scope} is User or Workspace"
+  },
+  "ide_settings_ai.command_rules_title": "Commands Allowed Without Asking",
+  "@ide_settings_ai.command_rules_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_ai.density_comfortable": "Comfortable",
+  "@ide_settings_ai.density_comfortable": {
+    "description": "Agents sidebar density"
+  },
+  "ide_settings_ai.density_compact": "Compact",
+  "@ide_settings_ai.density_compact": {
+    "description": "Agents sidebar density"
+  },
+  "ide_settings_ai.dont_ask": "Don't Ask",
+  "@ide_settings_ai.dont_ask": {
+    "description": "Option"
+  },
+  "ide_settings_ai.edit_commands": "Edit Commands",
+  "@ide_settings_ai.edit_commands": {
+    "description": "Button: edit the commands agents may run without asking"
+  },
+  "ide_settings_ai.edit_excluded_files": "Edit Files",
+  "@ide_settings_ai.edit_excluded_files": {
+    "description": "Button: edit the files AI may not read"
+  },
+  "ide_settings_ai.edit_predictions": "Edit Predictions",
+  "@ide_settings_ai.edit_predictions": {
+    "description": "Settings section header: AI code completions"
+  },
+  "ide_settings_ai.edit_predictions_description": "Code predicted as you type, shown as ghost text at the cursor.",
+  "ide_settings_ai.fix_disabled": "Disabled",
+  "@ide_settings_ai.fix_disabled": {
+    "description": "How problems are sent to an agent to fix"
+  },
+  "ide_settings_ai.fix_manual": "Manual",
+  "@ide_settings_ai.fix_manual": {
+    "description": "How problems are sent to an agent to fix"
+  },
+  "ide_settings_ai.fixed": "Fixed",
+  "@ide_settings_ai.fixed": {
+    "description": "Option"
+  },
+  "ide_settings_ai.in_text_boxes": "In Text Boxes",
+  "@ide_settings_ai.in_text_boxes": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.in_text_boxes_description": "Ghost text in message boxes, from the same provider.",
+  "ide_settings_ai.install_more": "Install More",
+  "@ide_settings_ai.install_more": {
+    "description": "Button: get more prediction providers"
+  },
+  "ide_settings_ai.language_count": "{count, plural, one {# Language} other {# Languages}}",
+  "@ide_settings_ai.language_count": {
+    "description": "Languages without predictions"
+  },
+  "ide_settings_ai.message_box": "Message Box",
+  "@ide_settings_ai.message_box": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.never": "Never",
+  "@ide_settings_ai.never": {
+    "description": "Option"
+  },
+  "ide_settings_ai.next_edits": "Next Edits",
+  "@ide_settings_ai.next_edits": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.next_edits_description": "Changes predicted beyond the cursor, such as the rest of a rename, from providers that offer them.",
+  "ide_settings_ai.no_commands": "No commands here yet.",
+  "ide_settings_ai.notify_in_background": "Only When Lumide Is in the Background",
+  "@ide_settings_ai.notify_in_background": {
+    "description": "When to notify that an agent is done"
+  },
+  "ide_settings_ai.paste_code_and_long": "Code and Long Pastes",
+  "@ide_settings_ai.paste_code_and_long": {
+    "description": "When a paste becomes an attachment"
+  },
+  "ide_settings_ai.permissions": "Permissions",
+  "@ide_settings_ai.permissions": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.policy_allow": "Allow",
+  "@ide_settings_ai.policy_allow": {
+    "description": "Tool policy"
+  },
+  "ide_settings_ai.policy_ask": "Ask",
+  "@ide_settings_ai.policy_ask": {
+    "description": "Tool policy"
+  },
+  "ide_settings_ai.policy_deny": "Deny",
+  "@ide_settings_ai.policy_deny": {
+    "description": "Tool policy"
+  },
+  "ide_settings_ai.privacy": "Privacy",
+  "@ide_settings_ai.privacy": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.side_left": "Left",
+  "@ide_settings_ai.side_left": {
+    "description": "Which side the chat opens on"
+  },
+  "ide_settings_ai.side_right": "Right",
+  "@ide_settings_ai.side_right": {
+    "description": "Which side the chat opens on"
+  },
+  "ide_settings_ai.smart": "Smart",
+  "@ide_settings_ai.smart": {
+    "description": "Option"
+  },
+  "ide_settings_ai.suggest": "Suggest",
+  "@ide_settings_ai.suggest": {
+    "description": "Option: offer it, without doing it"
+  },
+  "ide_settings_ai.test_command_hint": "Test a command: flutter test && dart analyze",
+  "@ide_settings_ai.test_command_hint": {
+    "description": "Hint in a field; the commands are examples and stay as they are"
+  },
+  "ide_settings_ai.tool_calls_final_only": "Final Answers Only",
+  "@ide_settings_ai.tool_calls_final_only": {
+    "description": "Which tool calls show in a chat"
+  },
+  "ide_settings_ai.tool_calls_hide_successful": "Hide Successful",
+  "@ide_settings_ai.tool_calls_hide_successful": {
+    "description": "Which tool calls show in a chat"
+  },
+  "ide_settings_ai.tool_calls_show_all": "Show All",
+  "@ide_settings_ai.tool_calls_show_all": {
+    "description": "Which tool calls show in a chat"
+  },
+  "ide_settings_ai.tool_policies": "Tool Policies",
+  "@ide_settings_ai.tool_policies": {
+    "description": "Settings sub-header"
+  },
+  "ide_settings_ai.tool_policies_description": "Allow — auto-approved (JIT sandbox applies).  Ask — prompt once per file.  Deny — always rejected.",
+  "ide_settings_ai.usage": "Usage",
+  "@ide_settings_ai.usage": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.what_agents_are_told": "What Agents Are Told",
+  "@ide_settings_ai.what_agents_are_told": {
+    "description": "Settings section header"
+  },
+  "ide_settings_ai.width_comfortable": "Comfortable (720)",
+  "@ide_settings_ai.width_comfortable": {
+    "description": "Chat message width, in pixels"
+  },
+  "ide_settings_ai.width_custom": "Custom ({width})",
+  "@ide_settings_ai.width_custom": {
+    "description": "Message width set in settings.json. {width} is in pixels"
+  },
+  "ide_settings_ai.width_full": "Full Width",
+  "@ide_settings_ai.width_full": {
+    "description": "Chat message width"
+  },
+  "ide_settings_ai.width_narrow": "Narrow (640)",
+  "@ide_settings_ai.width_narrow": {
+    "description": "Chat message width, in pixels"
+  },
+  "ide_settings_ai.width_wide": "Wide (880)",
+  "@ide_settings_ai.width_wide": {
+    "description": "Chat message width, in pixels"
+  }
+}

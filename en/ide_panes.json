@@ -1,0 +1,248 @@
+{
+  "ide_panes.add_pane": "Add Pane",
+  "ide_panes.agent_chat": "Agent Chat",
+  "@ide_panes.agent_chat": {
+    "description": "Pane title and Add Pane menu item"
+  },
+  "ide_panes.agent_chat_numbered": "Agent Chat ({number})",
+  "@ide_panes.agent_chat_numbered": {
+    "description": "Title of a second or later Agent Chat tab. {number} tells the chats apart"
+  },
+  "ide_panes.agents": "Agents",
+  "@ide_panes.agents": {
+    "description": "Pane title: the Agents sidebar"
+  },
+  "ide_panes.automatic_profile": "Automatic",
+  "@ide_panes.automatic_profile": {
+    "description": "Add Pane > Terminal: the default shell profile"
+  },
+  "ide_panes.board_empty_hint": "Right-click to add a pane, or open a file, a chat or a terminal to place it here",
+  "ide_panes.bookmarks": "Bookmarks",
+  "ide_panes.call_hierarchy": "Call Hierarchy",
+  "ide_panes.cancel": "Cancel",
+  "ide_panes.center_focused_frame": "Center Focused Frame",
+  "ide_panes.close": "Close",
+  "@ide_panes.close": {
+    "description": "Tab context menu item (verb)"
+  },
+  "ide_panes.close_all_tabs": "Close All Tabs",
+  "ide_panes.close_branch": "Close Branch",
+  "@ide_panes.close_branch": {
+    "description": "Closes a frame and the frames opened from it"
+  },
+  "ide_panes.close_buttons_hidden_in_vertical_tabs": "Close Buttons Hidden in Vertical Tabs",
+  "ide_panes.close_disabled": "Close (Disabled)",
+  "ide_panes.close_other_tabs": "Close Other Tabs",
+  "ide_panes.close_saved_tabs": "Close Saved Tabs",
+  "ide_panes.close_tab": "Close Tab",
+  "ide_panes.close_tabs_left": "Close Tabs to the Left",
+  "ide_panes.close_tabs_right": "Close Tabs to the Right",
+  "ide_panes.commit_title": "Commit: {sha}",
+  "@ide_panes.commit_title": {
+    "description": "Tab title. {sha} is a short commit hash"
+  },
+  "ide_panes.compare_menu": "Compare...",
+  "@ide_panes.compare_menu": {
+    "description": "Context menu item opening a new comparison with an empty side"
+  },
+  "ide_panes.compare_submenu": "Compare…",
+  "@ide_panes.compare_submenu": {
+    "description": "Context menu holding where to compare the file: the clipboard, a new diff or an open Diff pane"
+  },
+  "ide_panes.compare_with_clipboard": "Compare with Clipboard",
+  "ide_panes.copy_path": "Copy Path",
+  "ide_panes.copy_relative_path": "Copy Relative Path",
+  "ide_panes.customize_tabs": "Customize Tabs",
+  "ide_panes.dashboard_subtitle": "Let's build something great.",
+  "ide_panes.debug": "Debug",
+  "@ide_panes.debug": {
+    "description": "Pane title: the debugger (noun)"
+  },
+  "ide_panes.diff": "Diff",
+  "@ide_panes.diff": {
+    "description": "Add Pane menu item: a pane comparing two texts (noun)"
+  },
+  "ide_panes.dont_save": "Don't Save",
+  "ide_panes.drop_tab_here": "Drop Tab Here",
+  "ide_panes.files": "Files",
+  "ide_panes.filter_panes": "Filter panes...",
+  "ide_panes.find_in_files": "Find in Files",
+  "ide_panes.fit_trail": "Fit Trail",
+  "@ide_panes.fit_trail": {
+    "description": "Brings the focused frame and the frames it was opened from into view"
+  },
+  "ide_panes.focus_mode": "Focus Mode",
+  "ide_panes.frames": "Frames",
+  "@ide_panes.frames": {
+    "description": "Pane switcher title on the O.W.L. board"
+  },
+  "ide_panes.go_to_file": "Go to File",
+  "ide_panes.go_to_frame": "Go to {title}",
+  "@ide_panes.go_to_frame": {
+    "description": "Tooltip. {title} is the title of the frame this one was opened from"
+  },
+  "ide_panes.greeting_build": "Build mode on.",
+  "ide_panes.greeting_clean": "Clean workspace.",
+  "ide_panes.greeting_focus": "Focus mode.",
+  "ide_panes.greeting_fresh": "Fresh start.",
+  "ide_panes.greeting_next": "What's next?",
+  "ide_panes.greeting_ready": "Ready to code?",
+  "ide_panes.hide_close_buttons": "Hide Close Buttons",
+  "ide_panes.hide_minimap": "Hide Minimap",
+  "ide_panes.hide_tab_labels": "Hide Tab Labels",
+  "ide_panes.history_title": "History: {name}",
+  "@ide_panes.history_title": {
+    "description": "Tab title of a Local History diff. {name} is the file name"
+  },
+  "ide_panes.in_new_diff": "In New Diff",
+  "@ide_panes.in_new_diff": {
+    "description": "Item of the Compare… menu"
+  },
+  "ide_panes.keep_open": "Keep Open",
+  "@ide_panes.keep_open": {
+    "description": "Tab context menu: turn a preview tab into a lasting one"
+  },
+  "ide_panes.kept_from_ai": "Kept from AI",
+  "@ide_panes.kept_from_ai": {
+    "description": "Tooltip on a tab whose file AI features don't read"
+  },
+  "ide_panes.labels_hidden_in_vertical_tabs": "Labels Hidden in Vertical Tabs",
+  "ide_panes.leave_focus_mode": "Leave Focus Mode",
+  "ide_panes.local_history": "Local History",
+  "ide_panes.move_tabs_bottom": "Move Tabs Bottom",
+  "ide_panes.move_tabs_left": "Move Tabs Left",
+  "ide_panes.move_tabs_right": "Move Tabs Right",
+  "ide_panes.move_tabs_top": "Move Tabs Top",
+  "ide_panes.new_chat": "New Chat",
+  "ide_panes.new_chat_with": "New Chat with {agent}",
+  "@ide_panes.new_chat_with": {
+    "description": "Add Pane menu item. {agent} is an agent's name, such as Claude Code"
+  },
+  "ide_panes.new_file": "New File",
+  "ide_panes.new_terminal": "New Terminal",
+  "ide_panes.no_panes_found": "No panes found",
+  "ide_panes.no_project_open": "No Project Open",
+  "ide_panes.no_project_open_hint": "Open a project to browse its files",
+  "ide_panes.no_recent_files": "No recent files",
+  "ide_panes.no_recent_history": "No recent history",
+  "ide_panes.nothing_matches": "Nothing matches",
+  "ide_panes.open_file": "Open File...",
+  "ide_panes.open_in_json_viewer": "Open in JSON Viewer",
+  "ide_panes.open_project": "Open Project",
+  "ide_panes.opened_from": "from {title}",
+  "@ide_panes.opened_from": {
+    "description": "Beside a frame's tabs. {title} is the title of the frame it was opened from"
+  },
+  "ide_panes.output": "Output",
+  "@ide_panes.output": {
+    "description": "Pane title: programs' output (noun)"
+  },
+  "ide_panes.pin_tab": "Pin Tab",
+  "ide_panes.plugin_details": "Plugin Details",
+  "ide_panes.plugins": "Plugins",
+  "ide_panes.problems": "Problems",
+  "ide_panes.project_search": "Project Search",
+  "ide_panes.recent_files": "Recent Files",
+  "ide_panes.rename": "Rename",
+  "@ide_panes.rename": {
+    "description": "Rename Tab dialog: the confirm button (verb)"
+  },
+  "ide_panes.rename_menu": "Rename...",
+  "@ide_panes.rename_menu": {
+    "description": "Tab context menu item, opens the rename dialog"
+  },
+  "ide_panes.rename_tab_title": "Rename Tab",
+  "@ide_panes.rename_tab_title": {
+    "description": "Dialog title"
+  },
+  "ide_panes.reset_zoom": "Reset Zoom",
+  "ide_panes.save": "Save",
+  "ide_panes.save_changes_message": "Your changes will be lost if you don't save them.",
+  "ide_panes.save_changes_title": "Save changes to \"{name}\"?",
+  "@ide_panes.save_changes_title": {
+    "description": "Dialog title when closing an unsaved file. {name} is the file name"
+  },
+  "ide_panes.show_all": "Show All",
+  "@ide_panes.show_all": {
+    "description": "Brings every frame on the board into view"
+  },
+  "ide_panes.show_center_as_tiles": "Show the Center as Tiles",
+  "ide_panes.show_center_in_board": "Show the Center in O.W.L.",
+  "ide_panes.show_close_buttons": "Show Close Buttons",
+  "ide_panes.show_minimap": "Show Minimap",
+  "ide_panes.show_tab_labels": "Show Tab Labels",
+  "ide_panes.split_down": "Split Down",
+  "ide_panes.split_editor_right": "Split Editor Right",
+  "ide_panes.split_right": "Split Right",
+  "ide_panes.start": "Start",
+  "@ide_panes.start": {
+    "description": "Empty pane: heading of the actions to start with (noun)"
+  },
+  "ide_panes.stash_title": "Stash: {name}",
+  "@ide_panes.stash_title": {
+    "description": "Tab title of a stashed file's diff. {name} is the file name"
+  },
+  "ide_panes.structure": "Structure",
+  "@ide_panes.structure": {
+    "description": "Pane title: the open file's classes and members"
+  },
+  "ide_panes.switch_to_tiles": "Switch to Tiles",
+  "ide_panes.tab_name": "Tab Name",
+  "@ide_panes.tab_name": {
+    "description": "Rename Tab dialog: the field's label"
+  },
+  "ide_panes.tabs": "Tabs",
+  "@ide_panes.tabs": {
+    "description": "Pane switcher title in tiles"
+  },
+  "ide_panes.terminal": "Terminal",
+  "ide_panes.tests": "Tests",
+  "ide_panes.tip_accept_word": "Tip: Turn on Accept a Word in Settings → AI to take a completion word by word.",
+  "ide_panes.tip_board_jump": "Tip: In O.W.L., hold Shift+Esc and press a frame's letter to jump to it.",
+  "ide_panes.tip_board_switcher": "Tip: In O.W.L., Ctrl+Tab lists every frame, the most recent first.",
+  "ide_panes.tip_board_zoom_keys": "Tip: In O.W.L., Cmd+0 centers the focused frame at 100%, Cmd+Shift+0 shows every frame.",
+  "ide_panes.tip_board_zoom_slider": "Tip: In O.W.L., drag the zoom percentage for a zoom slider, or hold it to keep the slider open.",
+  "ide_panes.tip_bookmark_line": "Tip: Cmd-click a line number to bookmark its line.",
+  "ide_panes.tip_code_pad": "Tip: On a phone on its side, long-press a button on the code pad to put another action in its place.",
+  "ide_panes.tip_command_palette": "Tip: Cmd+Shift+P opens the command palette for everything.",
+  "ide_panes.tip_hover_definitions": "Tip: Hover over items holding Cmd to see definitions.",
+  "ide_panes.tip_keybindings": "Did you know? You can customize keybindings in Settings.",
+  "ide_panes.tip_long_press": "Tip: Long-press a tab, a file or a line for its menu.",
+  "ide_panes.tip_next_edit": "Tip: An AI next edit further away? Tab jumps there, Tab again applies it.",
+  "ide_panes.tip_problems": "Tip: Check \"Problems\" tab to fix errors before committing.",
+  "ide_panes.tip_quick_open": "Tip: Use Cmd+P to quickly jump between files.",
+  "ide_panes.tip_small_functions": "Pro tip: Keep your functions small and focused.",
+  "ide_panes.tip_split_editors": "Tip: Split editors by dragging tabs to the edges.",
+  "ide_panes.tip_split_keyboard": "Tip: On a phone on its side, drag a half of the split keyboard by its inner edge to make it wider.",
+  "ide_panes.tip_terminal_git": "Tip: Use the terminal panel for quick git commands.",
+  "ide_panes.todos": "TODOs",
+  "@ide_panes.todos": {
+    "description": "Pane title: the TODO comments in the project"
+  },
+  "ide_panes.too_large_to_compare": "This file is too large to compare",
+  "ide_panes.type_to_filter": "Type to filter",
+  "ide_panes.unlock_file": "Unlock file",
+  "ide_panes.unpin_tab": "Unpin Tab",
+  "ide_panes.unsaved_changes": "Unsaved changes",
+  "ide_panes.usages": "Usages",
+  "ide_panes.view_local_history": "View Local History",
+  "ide_panes.with_clipboard": "With Clipboard",
+  "@ide_panes.with_clipboard": {
+    "description": "Item of the Compare… menu"
+  },
+  "ide_panes.with_keys": "{label} ({keys})",
+  "@ide_panes.with_keys": {
+    "description": "A tooltip with its keyboard shortcut. {label} is the action, {keys} the keys, such as ⌘0"
+  },
+  "ide_panes.with_pane": "With “{title}”",
+  "@ide_panes.with_pane": {
+    "description": "Item of the Compare… menu. {title} is an open Diff pane's title"
+  },
+  "ide_panes.zoom_in": "Zoom In",
+  "ide_panes.zoom_out": "Zoom Out",
+  "ide_panes.zoom_percent": "{percent}%",
+  "@ide_panes.zoom_percent": {
+    "description": "The board's zoom, such as 100%"
+  },
+  "ide_panes.zoom_to_fit": "Zoom to Fit"
+}

@@ -1,0 +1,83 @@
+{
+  "core_ui_common.cancel": "Cancel",
+  "core_ui_common.clear": "Clear",
+  "@core_ui_common.clear": {
+    "description": "Tooltip of a filter field's button that empties it"
+  },
+  "core_ui_common.click_to_filter": "Click to filter",
+  "@core_ui_common.click_to_filter": {
+    "description": "Tooltip of a pane's title, which turns into a filter field"
+  },
+  "core_ui_common.close": "Close",
+  "@core_ui_common.close": {
+    "description": "Tooltip of a dialog's or panel's close button"
+  },
+  "core_ui_common.copy": "Copy",
+  "@core_ui_common.copy": {
+    "description": "Selected text's context menu (verb)"
+  },
+  "core_ui_common.cut": "Cut",
+  "@core_ui_common.cut": {
+    "description": "Selected text's context menu (verb)"
+  },
+  "core_ui_common.delete": "Delete",
+  "@core_ui_common.delete": {
+    "description": "Selected text's context menu (verb)"
+  },
+  "core_ui_common.dismiss": "Dismiss",
+  "@core_ui_common.dismiss": {
+    "description": "Tooltip and screen reader label that closes a notification or a dialog's backdrop"
+  },
+  "core_ui_common.live_text": "Live text",
+  "@core_ui_common.live_text": {
+    "description": "Selected text's context menu: Apple's Live Text, typing text in from the camera"
+  },
+  "core_ui_common.load_failed_try_again": "Could not load this. Try Again",
+  "@core_ui_common.load_failed_try_again": {
+    "description": "Shown where part of the app failed to download; clicking it tries again"
+  },
+  "core_ui_common.look_up": "Look up",
+  "@core_ui_common.look_up": {
+    "description": "Selected text's context menu: look the words up in the dictionary"
+  },
+  "core_ui_common.more": "More",
+  "@core_ui_common.more": {
+    "description": "Tooltip of a menu button holding more actions"
+  },
+  "core_ui_common.notification_error": "Error",
+  "@core_ui_common.notification_error": {
+    "description": "A notification's default title"
+  },
+  "core_ui_common.notification_info": "Info",
+  "@core_ui_common.notification_info": {
+    "description": "A notification's default title"
+  },
+  "core_ui_common.notification_success": "Success",
+  "@core_ui_common.notification_success": {
+    "description": "A notification's default title"
+  },
+  "core_ui_common.notification_warning": "Warning",
+  "@core_ui_common.notification_warning": {
+    "description": "A notification's default title"
+  },
+  "core_ui_common.paste": "Paste",
+  "@core_ui_common.paste": {
+    "description": "Selected text's context menu (verb)"
+  },
+  "core_ui_common.search_web": "Search web",
+  "@core_ui_common.search_web": {
+    "description": "Selected text's context menu: search the web for the selection"
+  },
+  "core_ui_common.select_all": "Select all",
+  "@core_ui_common.select_all": {
+    "description": "Selected text's context menu"
+  },
+  "core_ui_common.select_an_option": "Select an option",
+  "@core_ui_common.select_an_option": {
+    "description": "A dropdown's hint when nothing is picked"
+  },
+  "core_ui_common.share": "Share",
+  "@core_ui_common.share": {
+    "description": "Selected text's context menu (verb)"
+  }
+}

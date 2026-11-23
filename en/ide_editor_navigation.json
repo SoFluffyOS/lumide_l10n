@@ -1,0 +1,39 @@
+{
+  "ide_editor_navigation.choose": "{target, select, implementation {Choose Implementation} typeDefinition {Choose Type Definition} other {Choose Super Member}}",
+  "@ide_editor_navigation.choose": {
+    "description": "Title of the list of places to go to"
+  },
+  "ide_editor_navigation.choose_of": "{target, select, implementation {Choose Implementation of {name}} typeDefinition {Choose Type Definition of {name}} other {Choose Super Member of {name}}}",
+  "ide_editor_navigation.definition_timeout_message": "The language server did not respond. Try again, or restart it from the language server controls.",
+  "ide_editor_navigation.definition_timeout_title": "Go to Definition timed out",
+  "ide_editor_navigation.editor_semantics": "{name} editor",
+  "@ide_editor_navigation.editor_semantics": {
+    "description": "Screen reader label of the code. {name} is the file name"
+  },
+  "ide_editor_navigation.hierarchy_none_found": "{kind, select, overriders {No overriders found} subclasses {No subclasses found} other {No the overridden member found}}",
+  "ide_editor_navigation.no_function_at_caret": "No function at the caret to show calls of",
+  "ide_editor_navigation.no_language_server": "No language server answers for this file",
+  "ide_editor_navigation.no_surround_for_language": "Nothing to surround code with in this language",
+  "ide_editor_navigation.no_symbol_at_caret": "No symbol at the caret",
+  "ide_editor_navigation.no_symbol_at_cursor": "No symbol at cursor",
+  "ide_editor_navigation.no_usages_found": "No usages found",
+  "ide_editor_navigation.none_found": "{target, select, implementation {No implementation found} typeDefinition {No type definition found} other {No super member found}}",
+  "ide_editor_navigation.none_found_for": "{target, select, implementation {No implementation found for ''{name}''} typeDefinition {No type definition found for ''{name}''} other {No super member found for ''{name}''}}",
+  "@ide_editor_navigation.none_found_for": {
+    "description": "{name} is the symbol at the cursor"
+  },
+  "ide_editor_navigation.nothing_to_surround": "Nothing to surround on this line",
+  "ide_editor_navigation.only_usage": "It's the only usage",
+  "ide_editor_navigation.server_analyzing": "The language server is still analyzing. Try again in a moment.",
+  "ide_editor_navigation.server_not_opened": "The language server has not opened this file yet. Try again in a moment.",
+  "ide_editor_navigation.server_starting": "The language server is still starting. Try again in a moment.",
+  "ide_editor_navigation.server_timeout": "The language server did not answer in time",
+  "ide_editor_navigation.still_finding": "{kind, select, overriders {Still finding overriders…} subclasses {Still finding subclasses…} other {Still finding the overridden member…}}",
+  "@ide_editor_navigation.still_finding": {
+    "description": "Notice while the language server looks up a type hierarchy"
+  },
+  "ide_editor_navigation.still_loading": "Still loading this file. You can type once it's all in.",
+  "@ide_editor_navigation.still_loading": {
+    "description": "Shown when typing into a large file that is still being read"
+  }
+}

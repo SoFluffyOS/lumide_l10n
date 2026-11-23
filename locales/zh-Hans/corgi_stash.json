@@ -1,0 +1,22 @@
+{
+  "corgi_stash.apply": "",
+  "corgi_stash.apply_stash": "",
+  "corgi_stash.apply_tooltip": "",
+  "corgi_stash.changed_files": "",
+  "corgi_stash.collapse": "",
+  "corgi_stash.drop": "",
+  "corgi_stash.drop_message": "",
+  "corgi_stash.drop_title": "",
+  "corgi_stash.expand": "",
+  "corgi_stash.filter_hint": "",
+  "corgi_stash.load_files_failed": "",
+  "corgi_stash.no_file_changes": "",
+  "corgi_stash.no_match": "",
+  "corgi_stash.none": "",
+  "corgi_stash.pop": "",
+  "corgi_stash.pop_message": "",
+  "corgi_stash.pop_title": "",
+  "corgi_stash.pop_tooltip": "",
+  "corgi_stash.refresh": "",
+  "corgi_stash.select_to_preview": ""
+}

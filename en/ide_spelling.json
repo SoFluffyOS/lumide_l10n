@@ -1,0 +1,6 @@
+{
+  "ide_spelling.typo": "Typo: ''{word}'' isn't a word spell check knows.",
+  "@ide_spelling.typo": {
+    "description": "Hint on a word spelt wrong. {word} is the word"
+  }
+}

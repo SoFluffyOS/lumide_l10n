@@ -1,0 +1,38 @@
+{
+  "ide_themes.active": "Active",
+  "@ide_themes.active": {
+    "description": "Icon theme picker: the theme in use"
+  },
+  "ide_themes.apply": "Apply",
+  "@ide_themes.apply": {
+    "description": "Button: use the chosen theme"
+  },
+  "ide_themes.built_in": "Built-in",
+  "ide_themes.cancel": "Cancel",
+  "ide_themes.change_theme_tooltip": "Preview and change theme",
+  "ide_themes.dark_themes": "Dark Themes",
+  "ide_themes.default_icons": "Default (Lucide Icons)",
+  "@ide_themes.default_icons": {
+    "description": "Icon theme picker: the built-in icons. Lucide is a brand name"
+  },
+  "ide_themes.default_theme": "Default",
+  "@ide_themes.default_theme": {
+    "description": "Theme picker button when no theme is set: the default theme"
+  },
+  "ide_themes.light_themes": "Light Themes",
+  "ide_themes.picker_subtitle": "Preview syntax highlighting and choose your theme.",
+  "ide_themes.select_color_theme": "Select Color Theme",
+  "ide_themes.select_icon_theme": "Select Icon Theme",
+  "ide_themes.type_dark": "Dark",
+  "@ide_themes.type_dark": {
+    "description": "Kind of color theme"
+  },
+  "ide_themes.type_high_contrast": "High Contrast",
+  "@ide_themes.type_high_contrast": {
+    "description": "Kind of color theme"
+  },
+  "ide_themes.type_light": "Light",
+  "@ide_themes.type_light": {
+    "description": "Kind of color theme"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "corgi_tags.another_commit_message": "Tag ''{name}'' is on another commit on ''{remote}''. Replace it there? Anyone who already fetched it keeps the old one until they fetch again.",
+  "corgi_tags.another_commit_title": "Tag on Another Commit",
+  "corgi_tags.create_failed": "Create Tag Failed",
+  "corgi_tags.delete_everywhere_message": "Delete tag ''{name}'' here and from ''{remote}''? Everyone who fetches from ''{remote}'' loses it.",
+  "corgi_tags.delete_everywhere_title": "Delete Tag Everywhere",
+  "corgi_tags.delete_failed": "Delete Tag Failed",
+  "corgi_tags.delete_message": "Delete tag ''{name}''? Remotes keep their copy.",
+  "corgi_tags.delete_remote_failed": "Delete Remote Tag Failed",
+  "corgi_tags.delete_remote_message": "Delete tag ''{name}'' from ''{remote}''? Everyone who fetches from ''{remote}'' loses it; your local tag stays.",
+  "corgi_tags.delete_remote_title": "Delete Remote Tag",
+  "corgi_tags.delete_tag": "Delete Tag…",
+  "@corgi_tags.delete_tag": {
+    "description": "Context menu item"
+  },
+  "corgi_tags.delete_tag_from": "Delete Tag from",
+  "@corgi_tags.delete_tag_from": {
+    "description": "Submenu of remotes"
+  },
+  "corgi_tags.delete_tag_from_remote": "Delete Tag from ''{remote}''…",
+  "corgi_tags.delete_tag_here_and_from": "Delete Tag Here and from",
+  "@corgi_tags.delete_tag_here_and_from": {
+    "description": "Submenu of remotes"
+  },
+  "corgi_tags.delete_tag_here_and_from_remote": "Delete Tag Here and from ''{remote}''…",
+  "corgi_tags.delete_tags": "{count, plural, one {Delete # Tag…} other {Delete # Tags…}}",
+  "@corgi_tags.delete_tags": {
+    "description": "Context menu item"
+  },
+  "corgi_tags.delete_tags_from": "{count, plural, one {Delete # Tag from} other {Delete # Tags from}}",
+  "@corgi_tags.delete_tags_from": {
+    "description": "Submenu of remotes"
+  },
+  "corgi_tags.delete_tags_from_message": "Delete these tags from ''{remote}''?\n\n{names}",
+  "corgi_tags.delete_tags_from_remote": "{count, plural, one {Delete # Tag from ''{remote}''…} other {Delete # Tags from ''{remote}''…}}",
+  "corgi_tags.delete_tags_here_and_from": "{count, plural, one {Delete # Tag Here and from} other {Delete # Tags Here and from}}",
+  "@corgi_tags.delete_tags_here_and_from": {
+    "description": "Submenu of remotes"
+  },
+  "corgi_tags.delete_tags_here_and_from_message": "Delete these tags here and from ''{remote}''?\n\n{names}",
+  "corgi_tags.delete_tags_here_and_from_remote": "{count, plural, one {Delete # Tag Here and from ''{remote}''…} other {Delete # Tags Here and from ''{remote}''…}}",
+  "corgi_tags.delete_tags_message": "Delete these tags?\n\n{names}",
+  "@corgi_tags.delete_tags_message": {
+    "description": "{names} is a list of tag names, one a line"
+  },
+  "corgi_tags.delete_tags_title": "{count, plural, one {Delete # Tag} other {Delete # Tags}}",
+  "@corgi_tags.delete_tags_title": {
+    "description": "Dialog title"
+  },
+  "corgi_tags.delete_title": "Delete Tag",
+  "corgi_tags.exists_message": "Tag ''{name}'' already exists. Move it to {target}? Remotes keep theirs until you push it.",
+  "@corgi_tags.exists_message": {
+    "description": "{target} is a commit, branch or HEAD"
+  },
+  "corgi_tags.exists_title": "Tag Exists",
+  "corgi_tags.move_tag": "Move Tag",
+  "@corgi_tags.move_tag": {
+    "description": "Button"
+  },
+  "corgi_tags.push_all": "Push All",
+  "@corgi_tags.push_all": {
+    "description": "Button"
+  },
+  "corgi_tags.push_all_message": "Push every local tag to ''{remote}''? Tags deleted from ''{remote}'' but still here come back.",
+  "corgi_tags.push_all_title": "Push All Tags",
+  "corgi_tags.push_failed": "Push Tag Failed",
+  "corgi_tags.push_tag_to": "Push Tag to",
+  "@corgi_tags.push_tag_to": {
+    "description": "Submenu of remotes"
+  },
+  "corgi_tags.push_tag_to_remote": "Push Tag to ''{remote}''",
+  "@corgi_tags.push_tag_to_remote": {
+    "description": "Context menu item"
+  },
+  "corgi_tags.pushed_all": "Pushed all tags to {remote}",
+  "corgi_tags.pushed_tag": "Pushed ''{name}'' to {remote}",
+  "corgi_tags.pushing_all": "Pushing all tags to {remote}…",
+  "corgi_tags.pushing_tag": "Pushing ''{name}'' to {remote}…",
+  "corgi_tags.replace": "Replace",
+  "@corgi_tags.replace": {
+    "description": "Button"
+  },
+  "corgi_tags.replaced_on": "Replaced on {remote}",
+  "@corgi_tags.replaced_on": {
+    "description": "Notification after replacing a tag on a remote"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "ide_local_history.ask_intro": "This change to {what} from Local History, \"{source}\" at {time}:",
+  "@ide_local_history.ask_intro": {
+    "description": "Put in the agent chat's message box above a patch. {what} is a file name or a number of files, {source} what made the change, {time} a date and time"
+  },
+  "ide_local_history.back": "Back",
+  "ide_local_history.cancel": "Cancel",
+  "ide_local_history.chat_unavailable": "This chat's agent is not available any more",
+  "ide_local_history.compare_with_current": "Compare with Current",
+  "ide_local_history.copied_patch": "Copied patch",
+  "ide_local_history.copied_path": "Copied path",
+  "ide_local_history.copy_as_patch": "Copy as Patch",
+  "ide_local_history.copy_path": "Copy Path",
+  "ide_local_history.date": "{month, select, jan {Jan} feb {Feb} mar {Mar} apr {Apr} may {May} jun {Jun} jul {Jul} aug {Aug} sep {Sep} oct {Oct} nov {Nov} other {Dec}} {day}, {year}",
+  "@ide_local_history.date": {
+    "description": "A day header, such as Oct 25, 2026. {month} is the month's English short name in lower case"
+  },
+  "ide_local_history.days_ago": "{days}d ago",
+  "ide_local_history.delete": "Delete",
+  "@ide_local_history.delete": {
+    "description": "Button and menu item: deletes a version from the history"
+  },
+  "ide_local_history.delete_failed": "Failed to delete: {error}",
+  "ide_local_history.delete_version": "Delete This Version",
+  "ide_local_history.diff_after": "After",
+  "@ide_local_history.diff_after": {
+    "description": "Diff side title: the file after a change"
+  },
+  "ide_local_history.diff_before": "Before",
+  "@ide_local_history.diff_before": {
+    "description": "Diff side title: the file before a change"
+  },
+  "ide_local_history.diff_current": "Current",
+  "@ide_local_history.diff_current": {
+    "description": "Diff side title: the file as it is now"
+  },
+  "ide_local_history.diff_load_failed": "Failed to load local history diff: {error}",
+  "ide_local_history.diff_version": "Version",
+  "@ide_local_history.diff_version": {
+    "description": "Diff side title: a version kept by Local History"
+  },
+  "ide_local_history.files_count": "{count, plural, one {# file} other {# files}}",
+  "@ide_local_history.files_count": {
+    "description": "How many files a change set changed, used as {what} in other messages"
+  },
+  "ide_local_history.filter_changes": "Filter changes...",
+  "ide_local_history.filter_files": "Filter files...",
+  "ide_local_history.filter_versions": "Filter versions...",
+  "ide_local_history.history_empty_message": "No remaining history versions found for this file.",
+  "ide_local_history.history_empty_title": "History empty or swept",
+  "ide_local_history.hours_ago": "{hours}h ago",
+  "ide_local_history.just_now": "just now",
+  "ide_local_history.kept_by_message": "{host} keeps the versions of the files saved in the folders they share.",
+  "ide_local_history.kept_by_title": "Local History is kept by {host}",
+  "@ide_local_history.kept_by_title": {
+    "description": "In a guest's window. {host} is the name of the person sharing the workspace"
+  },
+  "ide_local_history.minutes_ago": "{minutes}m ago",
+  "ide_local_history.no_changes_message": "What you, agents and other tools change in this workspace shows here.",
+  "ide_local_history.no_changes_title": "No changes yet",
+  "ide_local_history.no_folder_history": "No history in this folder",
+  "ide_local_history.no_history_message": "Save files in this workspace to record local history.",
+  "ide_local_history.no_lines_to_ask": "This change has no lines to ask about",
+  "ide_local_history.no_lines_to_copy": "This change has no lines to copy",
+  "ide_local_history.no_matching_changes_message": "No change was made by, or to a file named, what you typed.",
+  "ide_local_history.no_matching_changes_title": "No matching changes",
+  "ide_local_history.no_matching_files_message": "No file with history has a name or folder holding it.",
+  "ide_local_history.no_matching_files_title": "No matching files",
+  "ide_local_history.no_matching_versions_message": "No version of this file was made by what you typed.",
+  "ide_local_history.no_matching_versions_title": "No matching versions",
+  "ide_local_history.no_workspace_history": "No workspace history",
+  "ide_local_history.open_change": "Open Change",
+  "@ide_local_history.open_change": {
+    "description": "Menu item: opens what a change did to a file, as a diff"
+  },
+  "ide_local_history.open_chat": "Open Chat",
+  "ide_local_history.open_file": "Open File",
+  "ide_local_history.refresh": "Refresh",
+  "ide_local_history.restore": "Restore",
+  "@ide_local_history.restore": {
+    "description": "Button and menu item: puts a version back in the file"
+  },
+  "ide_local_history.restore_before_change": "Restore Before This Change",
+  "ide_local_history.restore_failed": "Failed to restore: {error}",
+  "ide_local_history.restore_file": "Restore This File",
+  "ide_local_history.restore_set_message": "Puts {what} back as before \"{source}\". What they hold now is kept in Local History, so this can be undone too.",
+  "@ide_local_history.restore_set_message": {
+    "description": "{what} is a file name or a number of files, {source} what made the change"
+  },
+  "ide_local_history.restore_set_title": "Restore {what}?",
+  "@ide_local_history.restore_set_title": {
+    "description": "Dialog title. {what} is a file name or a number of files"
+  },
+  "ide_local_history.restore_version": "Restore This Version",
+  "ide_local_history.restored_all_but": "Restored all but {count, plural, one {# file} other {# files}} Local History had no earlier version of",
+  "ide_local_history.restored_file": "Restored {name}",
+  "@ide_local_history.restored_file": {
+    "description": "Notification. {name} is a file name or a number of files"
+  },
+  "ide_local_history.restored_successfully": "Restored successfully",
+  "ide_local_history.show_older": "Show Older Changes",
+  "ide_local_history.source_agent": "Agent",
+  "ide_local_history.source_code_action": "Code Action",
+  "ide_local_history.source_discard": "Discarded in C.O.R.G.I.",
+  "ide_local_history.source_draft": "Unsaved Edits",
+  "ide_local_history.source_legacy": "Kept Before a Save",
+  "ide_local_history.source_outside": "Changed Outside Lumide",
+  "ide_local_history.source_replace": "Replace in Files",
+  "ide_local_history.source_restore": "Restored a Version",
+  "ide_local_history.source_revert": "Reverted {agent} Chat",
+  "@ide_local_history.source_revert": {
+    "description": "{agent} is an agent's name, such as Claude Code"
+  },
+  "ide_local_history.source_revert_agent": "Reverted Agent Chat",
+  "ide_local_history.source_saved": "Saved",
+  "@ide_local_history.source_saved": {
+    "description": "What made a change: the user saved the file"
+  },
+  "ide_local_history.tab_changes": "Changes",
+  "@ide_local_history.tab_changes": {
+    "description": "Tab: the list of change sets, newest first"
+  },
+  "ide_local_history.tab_files": "Files",
+  "@ide_local_history.tab_files": {
+    "description": "Tab: the list of files with history"
+  },
+  "ide_local_history.title": "Local History",
+  "@ide_local_history.title": {
+    "description": "The Local History pane's title when no file or folder is chosen"
+  },
+  "ide_local_history.today": "Today",
+  "ide_local_history.unified_diff_failed": "Failed to load unified diff",
+  "ide_local_history.wrote_line": "Wrote this line, changing {count, plural, =1 {this file} other {# files}} · {ago}",
+  "@ide_local_history.wrote_line": {
+    "description": "Inline blame card. {ago} is how long ago, such as 5m ago"
+  },
+  "ide_local_history.yesterday": "Yesterday"
+}

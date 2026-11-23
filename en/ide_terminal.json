@@ -1,0 +1,66 @@
+{
+  "ide_terminal.allow_once": "Allow Once",
+  "ide_terminal.cancel": "Cancel",
+  "ide_terminal.clear": "Clear",
+  "@ide_terminal.clear": {
+    "description": "Context menu: clear the terminal's output"
+  },
+  "ide_terminal.clipboard_read_message": "A program in \"{terminal}\" asks to read your clipboard. Allow it only if you trust what runs there: the clipboard may hold a password, and anything the terminal shows can ask.",
+  "@ide_terminal.clipboard_read_message": {
+    "description": "{terminal} is the terminal's name"
+  },
+  "ide_terminal.clipboard_read_title": "Allow Reading the Clipboard?",
+  "ide_terminal.close": "Close",
+  "ide_terminal.confirm_paste_message": "The clipboard contains multiple lines or terminal control sequences. Paste it into the terminal?",
+  "ide_terminal.confirm_paste_title": "Confirm terminal paste",
+  "ide_terminal.copy": "Copy",
+  "ide_terminal.deny": "Deny",
+  "ide_terminal.find_hint": "Find in Terminal",
+  "ide_terminal.match_case": "Match Case",
+  "ide_terminal.match_whole_word": "Match Whole Word",
+  "ide_terminal.needs_attention": "Terminal needs attention",
+  "ide_terminal.needs_local_machine": "Terminals need a local machine and are not available in the browser.",
+  "ide_terminal.next_match": "Next Match",
+  "ide_terminal.no_longer_shared": "[{owner}'s terminal is no longer shared]",
+  "ide_terminal.open": "Open",
+  "@ide_terminal.open": {
+    "description": "Button: open the link"
+  },
+  "ide_terminal.open_link_title": "Open this link from the terminal?",
+  "ide_terminal.owner_terminal": "[{owner}'s terminal]",
+  "@ide_terminal.owner_terminal": {
+    "description": "Written in a shared terminal. {owner} is the person who shares it"
+  },
+  "ide_terminal.paste": "Paste",
+  "ide_terminal.paste_anyway": "Paste Anyway",
+  "ide_terminal.plugin_description": "A fast terminal in the bottom pane, with tabs, splits and profiles.",
+  "ide_terminal.plugin_name": "Terminal",
+  "@ide_terminal.plugin_name": {
+    "description": "Name of the built-in Terminal plugin in the Plugins pane"
+  },
+  "ide_terminal.plugin_overview": "A fast terminal in the bottom pane.\n\n- **Open**: press `` Ctrl + ` ``, or **Open in Terminal** on a folder in the Files tree. It starts in the folder of the file you're editing.\n- **Tabs and splits**: open as many as you need, and drag a tab to any pane edge to split.\n- **Links**: `Cmd`-click (`Ctrl`-click) a URL to open it, or a `file:line:col` path to jump there.\n- **Find**: search the output, with regex, whole word and case.\n- **Profiles**: set up shells and their arguments in Settings → Terminal.\n- **Restored**: your terminals come back when you reopen the workspace.\n",
+  "@ide_terminal.plugin_overview": {
+    "description": "Markdown shown on the Terminal plugin's page. Keep the Markdown and the key names"
+  },
+  "ide_terminal.previous_match": "Previous Match",
+  "ide_terminal.process_exited": "[Process exited with code {code}]",
+  "ide_terminal.profile_unavailable": "[Terminal profile \"{profile}\" is unavailable; using Automatic.]",
+  "@ide_terminal.profile_unavailable": {
+    "description": "Automatic is the name of the default terminal profile"
+  },
+  "ide_terminal.progress_status": "{state, select, error {Terminal error} paused {Terminal paused} running {Terminal running} other {Terminal}}{percent}",
+  "@ide_terminal.progress_status": {
+    "description": "Status bar text of a terminal's progress. {percent} is empty or such as ' 40%'"
+  },
+  "ide_terminal.pty_failed": "Failed to start PTY: {error}",
+  "ide_terminal.read_only_note": "[Read only: only trusted guests can type here]",
+  "ide_terminal.search_invalid": "Invalid",
+  "@ide_terminal.search_invalid": {
+    "description": "Find in Terminal: the regular expression is invalid"
+  },
+  "ide_terminal.share": "Share Terminal",
+  "ide_terminal.stop_sharing": "Stop Sharing Terminal",
+  "ide_terminal.unknown_error": "Unknown error",
+  "ide_terminal.use_regex": "Use Regular Expression",
+  "ide_terminal.watching_read_only": "[Watching {owner}'s terminal; read only]"
+}

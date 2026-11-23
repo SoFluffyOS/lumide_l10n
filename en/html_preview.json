@@ -1,0 +1,81 @@
+{
+  "html_preview.address_hint": "File or address, such as localhost:3000",
+  "html_preview.agent_open_detail": "The agent wants to load {address}. Agents open workspace files and pages on this machine without asking; other sites need your yes. What the page shows reaches the agent.",
+  "html_preview.agent_open_title": "Open {site} in Lumide's browser",
+  "html_preview.agent_read_detail": "The page is at {address}. Agents read workspace files and pages on this machine without asking; other sites need your yes. What the page shows reaches the agent.",
+  "html_preview.agent_read_title": "Let the agent read {site} in Lumide's browser",
+  "html_preview.allow_once": "Allow Once",
+  "html_preview.allow_site": "Allow This Site",
+  "html_preview.answered_ok": "{message} (answered OK)",
+  "html_preview.answered_with": "{message} (answered \"{answer}\")",
+  "html_preview.back": "Back",
+  "html_preview.browser_off": "The built-in browser is off.",
+  "html_preview.copy": "Copy",
+  "html_preview.copy_image_address": "Copy Image Address",
+  "html_preview.copy_link_address": "Copy Link Address",
+  "html_preview.could_not_reach": "Could not reach {host}.",
+  "html_preview.could_not_read": "Lumide could not read {path}.",
+  "html_preview.cut": "Cut",
+  "html_preview.deny": "Deny",
+  "html_preview.engine_issues": "{count, plural, one {The page hit # error or unsupported feature: show the console.} other {The page hit # errors or unsupported features: show the console.}}",
+  "html_preview.engine_label": "Built-in engine",
+  "@html_preview.engine_label": {
+    "description": "Chip in the preview header: the page is drawn by Lumide, not a browser"
+  },
+  "html_preview.engine_note": "Drawn by Lumide's built-in engine. It can differ from browsers; use Open in Browser for an exact view.",
+  "html_preview.file_unreadable": "The file could not be read.",
+  "html_preview.forward": "Forward",
+  "html_preview.go_to_frame": "Go to Frame",
+  "html_preview.go_to_frame_tooltip": "Bring the frame forward",
+  "html_preview.highlight_at_cursor": "Highlight element at cursor",
+  "@html_preview.highlight_at_cursor": {
+    "description": "Tooltip: outlines in the preview the element the editor's cursor is in"
+  },
+  "html_preview.highlight_at_cursor_menu": "Highlight Element at Cursor",
+  "html_preview.inspect_element": "Inspect Element",
+  "html_preview.more_actions": "More Actions",
+  "html_preview.new_browser": "New Browser",
+  "@html_preview.new_browser": {
+    "description": "Title of a browser pane with no page yet"
+  },
+  "html_preview.no_network": "This browser has no network.",
+  "html_preview.nothing_answered": "Nothing answered at {host}:{port}. Is the server running?",
+  "html_preview.notification_title": "HTML Preview",
+  "html_preview.open_html_file": "Open an .html file to preview it.",
+  "html_preview.open_in_browser": "Open in Browser",
+  "@html_preview.open_in_browser": {
+    "description": "Opens the page in the computer's web browser"
+  },
+  "html_preview.open_in_own_frame": "This page is open in its own frame.",
+  "html_preview.open_link_in_browser": "Open Link in Browser",
+  "html_preview.page_alert": "Page alert",
+  "@html_preview.page_alert": {
+    "description": "Notification title: the page called alert()"
+  },
+  "html_preview.page_blocked": "Blocked a site this page may not open.",
+  "html_preview.page_confirm": "Page confirm",
+  "html_preview.page_did_not_load": "This page didn't load.",
+  "html_preview.page_prompt": "Page prompt",
+  "html_preview.paste": "Paste",
+  "html_preview.plugin_description": "Shows HTML files as live pages beside their code or in place of it, and any page, such as a dev server on localhost, in a browser pane, drawn without a WebView, with an element inspector that jumps to the source.",
+  "html_preview.preview_dark": "Preview in Dark Theme",
+  "html_preview.preview_light": "Preview in Light Theme",
+  "html_preview.reload": "Reload",
+  "html_preview.reload_preview": "Reload Preview",
+  "html_preview.script_errors": "{count, plural, one {# script error. This engine may differ from your browser.} other {# script errors. This engine may differ from your browser.}}",
+  "html_preview.select_all": "Select All",
+  "html_preview.show_console": "Show Console",
+  "html_preview.stop_highlighting": "Stop highlighting",
+  "html_preview.switch_light_dark": "Switch Light or Dark",
+  "html_preview.unsupported_type": "The server sent {contentType}, which the built-in browser does not show. Open in Browser to see it.",
+  "@html_preview.unsupported_type": {
+    "description": "{contentType} is a content type, such as application/pdf"
+  },
+  "html_preview.width_fit": "Fit",
+  "@html_preview.width_fit": {
+    "description": "Page width: as wide as the pane"
+  },
+  "html_preview.width_laptop": "Laptop 1280",
+  "html_preview.width_phone": "Phone 390",
+  "html_preview.width_tablet": "Tablet 768"
+}

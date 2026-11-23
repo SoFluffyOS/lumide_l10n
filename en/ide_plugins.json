@@ -1,0 +1,233 @@
+{
+  "ide_plugins.activation_at_startup": "At startup",
+  "ide_plugins.activation_commands": "Commands: {names}",
+  "ide_plugins.activation_either": "{first}, or {second}",
+  "ide_plugins.activation_files": "Workspace has: {names}",
+  "ide_plugins.activation_manual": "Starts when you start it",
+  "ide_plugins.activation_more": "{names} and {count} more",
+  "ide_plugins.activation_other": "Other: {names}",
+  "ide_plugins.activation_sdks": "SDKs: {names}",
+  "ide_plugins.activation_starts_when": "Starts when {conditions}",
+  "@ide_plugins.activation_starts_when": {
+    "description": "{conditions} joins the activation_when_* texts"
+  },
+  "ide_plugins.activation_when_commands": "{count, plural, =1 {its command runs} other {one of its # commands runs}}",
+  "ide_plugins.activation_when_file": "the workspace has {file}",
+  "ide_plugins.activation_when_more_files": "the workspace has {first} or {count, plural, one {# other file} other {# other files}}",
+  "ide_plugins.activation_when_others": "{count, plural, =1 {another event happens} other {one of # other events happens}}",
+  "ide_plugins.activation_when_sdks": "{count, plural, =1 {its SDK is needed} other {one of its # SDKs is needed}}",
+  "ide_plugins.activation_when_startup": "Lumide starts",
+  "ide_plugins.activation_when_two_files": "the workspace has {first} or {second}",
+  "ide_plugins.badge_booting": "Booting",
+  "ide_plugins.badge_built_in": "Built-in",
+  "ide_plugins.badge_dev": "DEV",
+  "@ide_plugins.badge_dev": {
+    "description": "Short badge on a plugin loaded from a folder for development"
+  },
+  "ide_plugins.badge_running": "Running",
+  "ide_plugins.badge_waiting": "Waiting",
+  "@ide_plugins.badge_waiting": {
+    "description": "Badge: the plugin waits for its activation event"
+  },
+  "ide_plugins.browse": "Browse",
+  "ide_plugins.category_ai": "AI",
+  "ide_plugins.category_all": "All",
+  "@ide_plugins.category_all": {
+    "description": "Marketplace category: every plugin"
+  },
+  "ide_plugins.category_frameworks": "Frameworks",
+  "ide_plugins.category_icon_themes": "Icon Themes",
+  "ide_plugins.category_language_packs": "Language Packs",
+  "ide_plugins.category_languages": "Languages",
+  "@ide_plugins.category_languages": {
+    "description": "Marketplace category: programming language support"
+  },
+  "ide_plugins.category_snippets": "Snippets",
+  "ide_plugins.category_themes": "Themes",
+  "ide_plugins.category_utilities": "Utilities",
+  "ide_plugins.check_again": "Check again",
+  "ide_plugins.close": "Close",
+  "ide_plugins.config_default": "Default",
+  "@ide_plugins.config_default": {
+    "description": "Hint in an empty plugin setting field"
+  },
+  "ide_plugins.confirm_title": "Confirm",
+  "@ide_plugins.confirm_title": {
+    "description": "Title of a plugin's confirm dialog when the plugin gives none"
+  },
+  "ide_plugins.continue_anyway": "Continue",
+  "@ide_plugins.continue_anyway": {
+    "description": "Button: close the Dart SDK dialog and keep working"
+  },
+  "ide_plugins.dart_checking_banner": "Lumide is checking the selected Dart SDK. Plugin installation will be available when the check succeeds.",
+  "ide_plugins.dart_checking_title": "Checking Dart SDK",
+  "ide_plugins.dart_installing_banner": "The download continues in the background. You can keep using Lumide; only plugin installation and updates are blocked until Dart is ready.",
+  "ide_plugins.dart_installing_dialog": "Dart is still downloading in the background. You can continue using Lumide, but plugin installation will remain unavailable until it is ready.",
+  "ide_plugins.dart_installing_title": "Dart is installing",
+  "ide_plugins.dart_required_banner": "A working Dart SDK is required to install or update plugins. You can keep using the rest of Lumide.",
+  "ide_plugins.dart_required_install_dialog": "A working Dart SDK is required to install plugins. You can continue using Lumide and configure Dart at any time.",
+  "ide_plugins.dart_required_manage_dialog": "A working Dart SDK is required to manage global plugins. You can continue using Lumide and configure Dart at any time.",
+  "ide_plugins.dart_required_title": "Dart SDK required",
+  "ide_plugins.dont_ask_again": "Don't ask again",
+  "ide_plugins.downloads_tooltip": "Downloads (Last 30 days)",
+  "ide_plugins.error_dart_installing": "Dart is still installing. Plugin installation will be available when it finishes.",
+  "ide_plugins.error_dart_required": "A working Dart SDK is required to manage plugins.",
+  "ide_plugins.error_deactivation_failed": "Deactivation failed",
+  "ide_plugins.error_fetch_registry": "Failed to fetch registry: {error}",
+  "ide_plugins.error_install_failed": "Installation failed",
+  "ide_plugins.error_no_package": "No package name specified",
+  "ide_plugins.error_search": "Failed to search: {error}",
+  "ide_plugins.error_update_failed": "Update failed",
+  "ide_plugins.hide_installed": "Hide installed plugins",
+  "ide_plugins.input_title": "Input",
+  "@ide_plugins.input_title": {
+    "description": "Title of a plugin's text input dialog when the plugin gives none"
+  },
+  "ide_plugins.install": "Install",
+  "@ide_plugins.install": {
+    "description": "Button: install the plugin"
+  },
+  "ide_plugins.later": "Later",
+  "ide_plugins.likes_tooltip": "Likes on pub.dev",
+  "ide_plugins.list_and": "{rest} and {last}",
+  "@ide_plugins.list_and": {
+    "description": "The end of a list of names: A, B and C"
+  },
+  "ide_plugins.list_separator": ", ",
+  "@ide_plugins.list_separator": {
+    "description": "Between names in a list, before the last one"
+  },
+  "ide_plugins.load_local": "Load Local Plugin",
+  "ide_plugins.load_local_detail": "Open a plugin folder for development testing",
+  "ide_plugins.manage_plugins": "Manage Plugins",
+  "@ide_plugins.manage_plugins": {
+    "description": "Title of the Plugins dialog"
+  },
+  "ide_plugins.no_content": "{kind, select, readme {No README available} changelog {No CHANGELOG available} other {No overview available}}",
+  "@ide_plugins.no_content": {
+    "description": "Empty plugin page tab. README and CHANGELOG are file names"
+  },
+  "ide_plugins.no_logs": "No logs yet",
+  "ide_plugins.no_plugins_available": "No plugins available",
+  "ide_plugins.no_plugins_found": "No plugins found for \"{query}\"",
+  "@ide_plugins.no_plugins_found": {
+    "description": "{query} is the search text"
+  },
+  "ide_plugins.official": "Official Plugin",
+  "ide_plugins.open_sdk_manager": "Open SDK Manager",
+  "ide_plugins.permission_file": "File access: {path}",
+  "ide_plugins.permission_network": "Network: {domain}",
+  "ide_plugins.permission_shell": "Shell: {command}",
+  "ide_plugins.plugin_not_found": "Plugin not found",
+  "ide_plugins.points_tooltip": "Pub points: {points}/{maxPoints}",
+  "ide_plugins.read_the_docs": "Read the docs",
+  "@ide_plugins.read_the_docs": {
+    "description": "Link at the end of a built-in plugin's page"
+  },
+  "ide_plugins.recommendation_failed": "Couldn't install the {name} plugin. {reason}",
+  "ide_plugins.recommendation_installed": "The {name} plugin is installed.",
+  "ide_plugins.recommendation_installing": "Installing the {name} plugin…",
+  "ide_plugins.recommendation_message": "There is an official {name} plugin for this file. Install it?",
+  "ide_plugins.recommendation_title": "{name} plugin",
+  "@ide_plugins.recommendation_title": {
+    "description": "Notification title. {name} is a plugin's name, such as PHP"
+  },
+  "ide_plugins.refresh_registry": "Refresh registry",
+  "ide_plugins.remove": "Remove",
+  "@ide_plugins.remove": {
+    "description": "Button: remove a local plugin from the list"
+  },
+  "ide_plugins.requires_dart": "Requires Dart",
+  "ide_plugins.restart": "Restart",
+  "@ide_plugins.restart": {
+    "description": "Button: restart the plugin"
+  },
+  "ide_plugins.restart_now": "Restart Now",
+  "ide_plugins.retry": "Retry",
+  "ide_plugins.review": "Review",
+  "@ide_plugins.review": {
+    "description": "Button: open the Plugins pane on the updates"
+  },
+  "ide_plugins.scope_workspace": "Workspace",
+  "@ide_plugins.scope_workspace": {
+    "description": "Where a plugin setting is overridden"
+  },
+  "ide_plugins.search_hint": "Search plugins...",
+  "ide_plugins.section_development": "Development",
+  "@ide_plugins.section_development": {
+    "description": "Installed tab section: plugins loaded from a folder"
+  },
+  "ide_plugins.section_installed": "Installed",
+  "@ide_plugins.section_installed": {
+    "description": "Installed tab section: plugins installed from the marketplace"
+  },
+  "ide_plugins.select_file": "Select File",
+  "ide_plugins.select_folder": "Select Folder",
+  "ide_plugins.select_plugin": "Select a plugin to view details",
+  "ide_plugins.select_plugin_directory": "Select Plugin Directory",
+  "ide_plugins.show_installed": "Show installed plugins",
+  "ide_plugins.source_global": "Global",
+  "@ide_plugins.source_global": {
+    "description": "Badge: installed in the default pub cache, beside 'Puro'"
+  },
+  "ide_plugins.start": "Start",
+  "@ide_plugins.start": {
+    "description": "Button: start the plugin"
+  },
+  "ide_plugins.status_installed": "Installed",
+  "@ide_plugins.status_installed": {
+    "description": "Badge: the plugin is installed"
+  },
+  "ide_plugins.status_updated": "Updated",
+  "@ide_plugins.status_updated": {
+    "description": "Badge: the plugin was just updated"
+  },
+  "ide_plugins.stop": "Stop",
+  "@ide_plugins.stop": {
+    "description": "Button: stop the plugin"
+  },
+  "ide_plugins.stop_download": "Stop download",
+  "ide_plugins.system_unavailable": "Plugin system not available",
+  "ide_plugins.tab_installed": "Installed",
+  "@ide_plugins.tab_installed": {
+    "description": "Plugins pane tab listing the installed plugins"
+  },
+  "ide_plugins.tab_logs": "LOGS",
+  "@ide_plugins.tab_logs": {
+    "description": "Plugin page tab showing its output, upper case like README and CHANGELOG beside it"
+  },
+  "ide_plugins.tab_marketplace": "Marketplace",
+  "@ide_plugins.tab_marketplace": {
+    "description": "Plugins pane tab listing plugins to install"
+  },
+  "ide_plugins.try_again_from_pane": "Try again from the Plugins pane.",
+  "ide_plugins.uninstall": "Uninstall",
+  "ide_plugins.update": "Update",
+  "@ide_plugins.update": {
+    "description": "Button: update the plugin"
+  },
+  "ide_plugins.update_all": "Update All",
+  "ide_plugins.update_available": "Update available",
+  "ide_plugins.update_failed_message": "Couldn't update {names}.",
+  "ide_plugins.update_offer_many": "Updates are available for {names}.",
+  "ide_plugins.update_offer_one": "{name} {latest} is available. You have {installed}.",
+  "@ide_plugins.update_offer_one": {
+    "description": "{latest} and {installed} are version numbers"
+  },
+  "ide_plugins.updated_message": "Updated {names}.",
+  "@ide_plugins.updated_message": {
+    "description": "{names} lists plugins with their new versions"
+  },
+  "ide_plugins.updated_notice_title": "Plugins updated",
+  "ide_plugins.updated_restart_message": "{name} has been updated to v{version}. Would you like to restart the plugin to apply the changes?",
+  "@ide_plugins.updated_restart_message": {
+    "description": "{name} is the plugin's name, {version} its new version number"
+  },
+  "ide_plugins.updated_restart_needed": "Updated {names}. Restart {waiting} to use the new version.",
+  "ide_plugins.updated_title": "Plugin Updated",
+  "ide_plugins.updates_available": "{count, plural, one {# plugin update available} other {# plugin updates available}}",
+  "ide_plugins.updates_title": "Plugin updates",
+  "ide_plugins.updating_many": "Updating {count, plural, one {# plugin} other {# plugins}}…",
+  "ide_plugins.updating_one": "Updating {name}…",
+  "ide_plugins.view_on_pub": "View on pub.dev"
+}

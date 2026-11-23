@@ -1,0 +1,78 @@
+{
+  "cat_preview.add_pane": "Add Pane",
+  "cat_preview.base_theme": "Base theme: {name}",
+  "cat_preview.clear_filter": "Clear filter",
+  "cat_preview.click_to_filter": "Click to filter",
+  "cat_preview.close_filter": "Close filter",
+  "cat_preview.close_find": "Close find",
+  "cat_preview.close_tab": "Close tab",
+  "cat_preview.collapse_all": "Collapse All",
+  "cat_preview.collapse_problems": "Collapse problems",
+  "cat_preview.copy": "Copy",
+  "cat_preview.cut": "Cut",
+  "cat_preview.errors": "Errors",
+  "cat_preview.export_button": "Export",
+  "@cat_preview.export_button": {
+    "description": "Button: exports the theme"
+  },
+  "cat_preview.export_plugin": "Export plugin",
+  "@cat_preview.export_plugin": {
+    "description": "Starts the sentence in export_plugin_detail, highlighted"
+  },
+  "cat_preview.export_plugin_detail": " packages the current plugin files. No executable is required.",
+  "@cat_preview.export_plugin_detail": {
+    "description": "Follows the highlighted words Export plugin"
+  },
+  "cat_preview.export_plugin_menu_detail": "Export as Lumide plugin (.zip)",
+  "cat_preview.export_tooltip": "Export theme",
+  "cat_preview.files": "Files",
+  "@cat_preview.files": {
+    "description": "Tab of the preview's file tree pane"
+  },
+  "cat_preview.filter_files_hint": "Filter files...",
+  "cat_preview.find_hint": "Find in file",
+  "cat_preview.import_button": "Import",
+  "@cat_preview.import_button": {
+    "description": "Button: imports theme files"
+  },
+  "cat_preview.import_tooltip": "Import theme files",
+  "cat_preview.new_file": "New File",
+  "cat_preview.new_folder": "New Folder",
+  "cat_preview.next_match": "Next match",
+  "cat_preview.no_problems": "No problems in the plugin files.",
+  "cat_preview.no_results": "0 results",
+  "cat_preview.paste": "Paste",
+  "cat_preview.plugin": "Plugin",
+  "@cat_preview.plugin": {
+    "description": "Export menu item: export as a plugin"
+  },
+  "cat_preview.plugin_validation": "Plugin validation",
+  "cat_preview.previous_match": "Previous match",
+  "cat_preview.problem_location_file": "File",
+  "@cat_preview.problem_location_file": {
+    "description": "Where a problem is when it has no line and column: the whole file"
+  },
+  "cat_preview.problems": "Problems",
+  "@cat_preview.problems": {
+    "description": "Tab of the preview's bottom pane"
+  },
+  "cat_preview.read_only_file": "Read-only file {name}",
+  "cat_preview.refresh_problems": "Refresh problems",
+  "cat_preview.rename_theme": "Rename theme",
+  "cat_preview.reveal_active_file": "Reveal Active File",
+  "cat_preview.save_json_detail": "Save as JSON file",
+  "cat_preview.show_hidden": "Show Hidden Files and Folders",
+  "cat_preview.show_problems": "Show problems",
+  "cat_preview.split_right": "Split Editor Right",
+  "cat_preview.terminal": "Terminal",
+  "@cat_preview.terminal": {
+    "description": "Tab of the preview's bottom pane"
+  },
+  "cat_preview.terminal_on": " on ",
+  "@cat_preview.terminal_on": {
+    "description": "Shell prompt in the preview terminal: project name, then this, then the branch name"
+  },
+  "cat_preview.toggle_bottom": "Toggle bottom pane",
+  "cat_preview.toggle_files": "Toggle Files pane",
+  "cat_preview.toggle_right": "Toggle right pane"
+}

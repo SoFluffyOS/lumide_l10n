@@ -1,0 +1,83 @@
+{
+  "ide_settings_terminal.add_profile": "Add",
+  "@ide_settings_terminal.add_profile": {
+    "description": "Menu button adding a terminal profile"
+  },
+  "ide_settings_terminal.argument_too_long": "Line {line}: argument is too long",
+  "ide_settings_terminal.arguments_hint": "Enter one argument per line. Blank lines are ignored; spaces within a line are preserved.",
+  "ide_settings_terminal.blank_profile": "Blank profile",
+  "ide_settings_terminal.clipboard": "Clipboard",
+  "@ide_settings_terminal.clipboard": {
+    "description": "Settings section header"
+  },
+  "ide_settings_terminal.clipboard_read_ask": "Ask Each Time",
+  "@ide_settings_terminal.clipboard_read_ask": {
+    "description": "Whether programs in the terminal may read the clipboard"
+  },
+  "ide_settings_terminal.clipboard_read_never": "Never",
+  "@ide_settings_terminal.clipboard_read_never": {
+    "description": "Whether programs in the terminal may read the clipboard"
+  },
+  "ide_settings_terminal.close_busy_ask": "Always Ask",
+  "@ide_settings_terminal.close_busy_ask": {
+    "description": "Closing a terminal that is still running a program"
+  },
+  "ide_settings_terminal.close_busy_stop": "Stop and Close Without Asking",
+  "@ide_settings_terminal.close_busy_stop": {
+    "description": "Closing a terminal that is still running a program"
+  },
+  "ide_settings_terminal.closing": "Closing",
+  "@ide_settings_terminal.closing": {
+    "description": "Settings section header"
+  },
+  "ide_settings_terminal.configure_in_user_settings": "Configure in User Settings",
+  "ide_settings_terminal.configure_profiles": "Configure Profiles",
+  "ide_settings_terminal.custom_profile": "Custom Profile",
+  "@ide_settings_terminal.custom_profile": {
+    "description": "Default name of a new blank terminal profile"
+  },
+  "ide_settings_terminal.env_duplicate": "Line {line}: duplicate variable \"{name}\"",
+  "ide_settings_terminal.env_format": "Line {line}: use NAME=value",
+  "ide_settings_terminal.env_hint": "Enter one NAME=value per line. Blank lines and lines starting with # are ignored.",
+  "ide_settings_terminal.env_invalid_name": "Line {line}: invalid variable name",
+  "ide_settings_terminal.field_arguments": "Arguments",
+  "@ide_settings_terminal.field_arguments": {
+    "description": "Field label"
+  },
+  "ide_settings_terminal.field_environment": "Environment variables",
+  "@ide_settings_terminal.field_environment": {
+    "description": "Field label"
+  },
+  "ide_settings_terminal.field_executable": "Executable",
+  "@ide_settings_terminal.field_executable": {
+    "description": "Field label"
+  },
+  "ide_settings_terminal.field_name": "Name",
+  "@ide_settings_terminal.field_name": {
+    "description": "Field label"
+  },
+  "ide_settings_terminal.font": "Font",
+  "@ide_settings_terminal.font": {
+    "description": "Settings section header"
+  },
+  "ide_settings_terminal.name_taken": "A profile with this name already exists",
+  "ide_settings_terminal.profile_automatic": "Automatic",
+  "@ide_settings_terminal.profile_automatic": {
+    "description": "Default terminal profile: the platform default shell"
+  },
+  "ide_settings_terminal.profile_automatic_detail": "Use the platform default shell",
+  "ide_settings_terminal.profiles_description": "Configure the process started by new integrated terminals.",
+  "ide_settings_terminal.profiles_title": "Terminal Profiles",
+  "@ide_settings_terminal.profiles_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_terminal.remove_profile": "Remove profile",
+  "ide_settings_terminal.remove_profile_semantic": "Remove terminal profile",
+  "ide_settings_terminal.save": "Save",
+  "@ide_settings_terminal.save": {
+    "description": "Button"
+  },
+  "ide_settings_terminal.select_profile": "Select a profile",
+  "ide_settings_terminal.too_many_arguments": "Use at most {count} arguments",
+  "ide_settings_terminal.too_many_variables": "Use at most {count} variables"
+}

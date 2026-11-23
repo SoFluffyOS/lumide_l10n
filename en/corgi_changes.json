@@ -1,0 +1,165 @@
+{
+  "corgi_changes.all_repositories": "All Repositories",
+  "@corgi_changes.all_repositories": {
+    "description": "Shown as the repository name when every repository is shown"
+  },
+  "corgi_changes.amend": "Amend",
+  "@corgi_changes.amend": {
+    "description": "Button"
+  },
+  "corgi_changes.amend_message": "This will modify the most recent commit with the current staged changes and commit message.\n\nAre you sure?",
+  "corgi_changes.amend_title": "Amend Last Commit",
+  "corgi_changes.amending": "Amending…",
+  "corgi_changes.apply_stash_failed": "Apply Stash Failed",
+  "corgi_changes.collapse": "Collapse {name}",
+  "@corgi_changes.collapse": {
+    "description": "Tooltip on a folder"
+  },
+  "corgi_changes.discard": "Discard",
+  "@corgi_changes.discard": {
+    "description": "Button"
+  },
+  "corgi_changes.discard_all": "Discard All",
+  "@corgi_changes.discard_all": {
+    "description": "Button"
+  },
+  "corgi_changes.discard_all_choice": "Discard all changes",
+  "corgi_changes.discard_all_file_message": "Are you sure you want to discard all changes to {name}?",
+  "corgi_changes.discard_all_menu": "Discard All Changes...",
+  "corgi_changes.discard_all_title": "Discard All Changes",
+  "corgi_changes.discard_changes": "Discard Changes",
+  "@corgi_changes.discard_changes": {
+    "description": "Menu item"
+  },
+  "corgi_changes.discard_choose_message": "Choose which changes to discard from {name}. This action cannot be undone.",
+  "corgi_changes.discard_confirm_message": "Are you sure you want to discard changes to {name}?",
+  "corgi_changes.discard_everything_message": "Are you sure you want to discard ALL uncommitted changes?\nThis action cannot be undone.",
+  "corgi_changes.discard_menu": "Discard Changes...",
+  "corgi_changes.discard_submodule_message": "This will stash uncommitted changes in \"{name}\" and update the submodule to the committed state.\n\nAre you sure?",
+  "@corgi_changes.discard_submodule_message": {
+    "description": "{name} is a submodule folder"
+  },
+  "corgi_changes.discard_submodule_title": "Discard Submodule Changes",
+  "corgi_changes.discard_title": "Discard Changes",
+  "corgi_changes.discard_unstaged_choice": "Discard unstaged changes",
+  "corgi_changes.discard_unstaged_file_message": "Are you sure you want to discard unstaged changes to {name}?",
+  "corgi_changes.discard_unstaged_menu": "Discard Unstaged Changes...",
+  "corgi_changes.discard_unstaged_title": "Discard Unstaged Changes",
+  "corgi_changes.discarding_submodule": "Discarding submodule changes…",
+  "corgi_changes.drop_stash_failed": "Drop Stash Failed",
+  "corgi_changes.expand": "Expand {name}",
+  "@corgi_changes.expand": {
+    "description": "Tooltip on a folder"
+  },
+  "corgi_changes.files": "{count, plural, one {# file} other {# files}}",
+  "corgi_changes.hint_discard": "Discard",
+  "@corgi_changes.hint_discard": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_fetch": "Fetch",
+  "@corgi_changes.hint_fetch": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_move": "Move",
+  "@corgi_changes.hint_move": {
+    "description": "Key hint: move through the files"
+  },
+  "corgi_changes.hint_open_diff": "Open Diff",
+  "@corgi_changes.hint_open_diff": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_pull": "Pull",
+  "@corgi_changes.hint_pull": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_push": "Push",
+  "@corgi_changes.hint_push": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_stage": "Stage / Unstage",
+  "@corgi_changes.hint_stage": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_stage_all": "Stage All / Unstage All",
+  "@corgi_changes.hint_stage_all": {
+    "description": "Key hint"
+  },
+  "corgi_changes.hint_undo": "Undo",
+  "@corgi_changes.hint_undo": {
+    "description": "Key hint"
+  },
+  "corgi_changes.list_view": "List view",
+  "corgi_changes.load_tools_failed": "Load Repository Tools Failed",
+  "corgi_changes.no_markers_left": "No conflict markers left in {path}",
+  "corgi_changes.nothing_to_stash": "No local changes to stash",
+  "corgi_changes.pop_stash_failed": "Pop Stash Failed",
+  "corgi_changes.resolve_conflict": "Resolve Conflict",
+  "@corgi_changes.resolve_conflict": {
+    "description": "Menu item"
+  },
+  "corgi_changes.resolve_failed": "Resolve Conflicts Failed",
+  "corgi_changes.resolve_files_current": "Resolve every conflicted file with the current side and stage it? Files deleted on that side are deleted.",
+  "corgi_changes.resolve_files_incoming": "Resolve every conflicted file with the incoming side and stage it? Files deleted on that side are deleted.",
+  "corgi_changes.resolve_files_title": "Resolve {count} Files",
+  "@corgi_changes.resolve_files_title": {
+    "description": "Dialog title"
+  },
+  "corgi_changes.resolved_files": "Resolved {count} conflicted files",
+  "@corgi_changes.resolved_files": {
+    "description": "Notification"
+  },
+  "corgi_changes.resolved_in": "{count, plural, one {Resolved # conflict in {path}} other {Resolved # conflicts in {path}}}",
+  "@corgi_changes.resolved_in": {
+    "description": "Notification"
+  },
+  "corgi_changes.section_staged": "STAGED",
+  "@corgi_changes.section_staged": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_changes.section_unstaged": "UNSTAGED",
+  "@corgi_changes.section_unstaged": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_changes.some_not_resolved": "Some Files Not Resolved",
+  "corgi_changes.stage_all": "Stage All",
+  "@corgi_changes.stage_all": {
+    "description": "Header button"
+  },
+  "corgi_changes.stage_all_changes": "Stage All Changes",
+  "corgi_changes.stage_changes": "Stage Changes",
+  "corgi_changes.stash": "Stash",
+  "@corgi_changes.stash": {
+    "description": "Button: stash the changes"
+  },
+  "corgi_changes.stash_button": "Stash",
+  "@corgi_changes.stash_button": {
+    "description": "Header button: stash the changes"
+  },
+  "corgi_changes.stash_failed": "Stash Changes Failed",
+  "corgi_changes.stash_message": "Stash all uncommitted changes?",
+  "corgi_changes.stash_title": "Stash Changes",
+  "corgi_changes.stashed": "Changes stashed",
+  "corgi_changes.submodule_discarded": "Submodule changes discarded",
+  "corgi_changes.switch_to_submodule": "Switch to Submodule",
+  "corgi_changes.tree_view": "Tree view",
+  "corgi_changes.unstage_all_changes": "Unstage All Changes",
+  "corgi_changes.unstage_changes": "Unstage Changes",
+  "corgi_changes.use_current": "Use Current",
+  "@corgi_changes.use_current": {
+    "description": "Button"
+  },
+  "corgi_changes.use_current_all": "Use Current for All {count} Conflicted Files",
+  "@corgi_changes.use_current_all": {
+    "description": "Menu item"
+  },
+  "corgi_changes.use_current_file": "Use Current for This File",
+  "corgi_changes.use_incoming": "Use Incoming",
+  "@corgi_changes.use_incoming": {
+    "description": "Button"
+  },
+  "corgi_changes.use_incoming_all": "Use Incoming for All {count} Conflicted Files",
+  "@corgi_changes.use_incoming_all": {
+    "description": "Menu item"
+  },
+  "corgi_changes.use_incoming_file": "Use Incoming for This File"
+}

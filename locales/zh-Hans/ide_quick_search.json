@@ -1,0 +1,23 @@
+{
+  "ide_quick_search.commands_hint": "",
+  "ide_quick_search.dismiss": "",
+  "ide_quick_search.document_symbols_hint": "",
+  "ide_quick_search.files_hint": "",
+  "ide_quick_search.hide_gitignored": "",
+  "ide_quick_search.mode_commands": "",
+  "ide_quick_search.mode_files": "",
+  "ide_quick_search.mode_symbols": "",
+  "ide_quick_search.mode_workspace": "",
+  "ide_quick_search.navigate_here": "",
+  "ide_quick_search.no_file_language_server": "",
+  "ide_quick_search.no_results": "",
+  "ide_quick_search.no_workspace_language_server": "",
+  "ide_quick_search.only_files_in": "",
+  "ide_quick_search.open_file_first": "",
+  "ide_quick_search.open_in_editor": "",
+  "ide_quick_search.open_without_closing": "",
+  "ide_quick_search.recent_files": "",
+  "ide_quick_search.show_gitignored": "",
+  "ide_quick_search.type_prefix": "",
+  "ide_quick_search.workspace_symbols_hint": ""
+}

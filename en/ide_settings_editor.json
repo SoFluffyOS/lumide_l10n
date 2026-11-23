@@ -1,0 +1,98 @@
+{
+  "ide_settings_editor.default_setting": "Default {setting}",
+  "@ide_settings_editor.default_setting": {
+    "description": "A setting for every language. {setting} is its title, such as Tab Size"
+  },
+  "ide_settings_editor.diagnostics": "Diagnostics",
+  "@ide_settings_editor.diagnostics": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.display": "Display",
+  "@ide_settings_editor.display": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.editing": "Editing",
+  "@ide_settings_editor.editing": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.html_preview": "HTML Preview",
+  "@ide_settings_editor.html_preview": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.inlay_hints": "Inlay Hints",
+  "@ide_settings_editor.inlay_hints": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.inlay_hints_description": "Types and parameter names the language server shows inside the code. Off until you hold Ctrl + Alt (Ctrl + Option ⌥ on macOS), for a quick look without the clutter.",
+  "ide_settings_editor.language_overrides_banner": "Configuring overrides for {language}. These settings take precedence over All Languages and the defaults.",
+  "@ide_settings_editor.language_overrides_banner": {
+    "description": "{language} is a language name, such as Dart"
+  },
+  "ide_settings_editor.language_servers": "Language Servers",
+  "@ide_settings_editor.language_servers": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.markdown_preview": "Markdown Preview",
+  "@ide_settings_editor.markdown_preview": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.navigation": "Navigation",
+  "@ide_settings_editor.navigation": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.navigation_description": "Where the caret is in the file, and how to get around it.",
+  "ide_settings_editor.open_sdk_manager": "Open SDK Manager",
+  "ide_settings_editor.preview_code": "Code",
+  "@ide_settings_editor.preview_code": {
+    "description": "How a previewable file opens: its source"
+  },
+  "ide_settings_editor.preview_last_used": "As Last Left",
+  "@ide_settings_editor.preview_last_used": {
+    "description": "How a previewable file opens: as it was left"
+  },
+  "ide_settings_editor.preview_preview": "Preview",
+  "@ide_settings_editor.preview_preview": {
+    "description": "How a previewable file opens: rendered"
+  },
+  "ide_settings_editor.preview_split": "Split View",
+  "@ide_settings_editor.preview_split": {
+    "description": "How a previewable file opens"
+  },
+  "ide_settings_editor.previews": "Previews",
+  "@ide_settings_editor.previews": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.reset_to_default": "Reset to Default",
+  "ide_settings_editor.sdk_manager": "SDK Manager",
+  "ide_settings_editor.sdk_manager_description": "Manage installed SDK versions, runtimes, and language toolchains.",
+  "ide_settings_editor.sdks": "SDKs",
+  "@ide_settings_editor.sdks": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.snippets_bottom": "Bottom",
+  "@ide_settings_editor.snippets_bottom": {
+    "description": "Where snippet suggestions show among completions"
+  },
+  "ide_settings_editor.snippets_inline": "Inline",
+  "@ide_settings_editor.snippets_inline": {
+    "description": "Where snippet suggestions show among completions: mixed in"
+  },
+  "ide_settings_editor.snippets_top": "Top",
+  "@ide_settings_editor.snippets_top": {
+    "description": "Where snippet suggestions show among completions"
+  },
+  "ide_settings_editor.spelling": "Spelling",
+  "@ide_settings_editor.spelling": {
+    "description": "Settings section header"
+  },
+  "ide_settings_editor.spelling_description": "Words spelt wrong in comments, strings and declared names. Added words go to your dictionary or the workspace's (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.vim_config_hint": "Path to .vimrc or init.vim...",
+  "ide_settings_editor.vim_mappings": "Mappings",
+  "@ide_settings_editor.vim_mappings": {
+    "description": "Settings section header: Vim key mappings"
+  },
+  "ide_settings_editor.vim_search": "Search",
+  "@ide_settings_editor.vim_search": {
+    "description": "Settings section header: Vim search options"
+  }
+}

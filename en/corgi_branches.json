@@ -1,0 +1,254 @@
+{
+  "corgi_branches.add_favorite": "Add to Favorites",
+  "corgi_branches.branch_exists": "A branch named ''{name}'' already exists.",
+  "corgi_branches.branch_name_label": "Branch name",
+  "corgi_branches.checkout_failed": "Checkout Failed",
+  "corgi_branches.checkout_remote_message": "Branch ''{branch}'' does not exist locally.\nHow do you want to proceed?",
+  "corgi_branches.checkout_remote_title": "Checkout Remote Branch",
+  "corgi_branches.checkout_tag_message": "Check out tag ''{tag}''? You will be in detached HEAD state; create a branch to keep commits you make there.",
+  "corgi_branches.checkout_tag_title": "Checkout Tag",
+  "corgi_branches.clear_selection": "Clear Selection",
+  "corgi_branches.collapse_all": "Collapse All",
+  "corgi_branches.copied": "Copied {names}",
+  "@corgi_branches.copied": {
+    "description": "Notification. {names} is a comma-separated list of branch names"
+  },
+  "corgi_branches.create_branch_failed": "Create Branch Failed",
+  "corgi_branches.create_from": "Create branch ''{name}'' from ''{from}''",
+  "@corgi_branches.create_from": {
+    "description": "Branch switcher row"
+  },
+  "corgi_branches.delete": "Delete…",
+  "@corgi_branches.delete": {
+    "description": "Menu item: delete the branch"
+  },
+  "corgi_branches.delete_branch_failed": "Delete Branch Failed",
+  "corgi_branches.delete_branches_message": "Delete these branches?\n\n{names}",
+  "@corgi_branches.delete_branches_message": {
+    "description": "{names} is a list of branch names, one a line"
+  },
+  "corgi_branches.delete_branches_title": "{count, plural, one {Delete Branch} other {Delete # Branches}}",
+  "@corgi_branches.delete_branches_title": {
+    "description": "Dialog title"
+  },
+  "corgi_branches.delete_remote_branch": "Delete Remote Branch…",
+  "corgi_branches.delete_remote_note": "Remote branches are deleted on the remote.",
+  "corgi_branches.delete_selected": "{count, plural, one {Delete # Branch…} other {Delete # Branches…}}",
+  "corgi_branches.detached_head": "Detached HEAD",
+  "@corgi_branches.detached_head": {
+    "description": "Button: check out the remote branch without a local branch"
+  },
+  "corgi_branches.diverged": "''{name}'' has commits its upstream doesn't, so it can't be fast-forwarded. Check it out and pull or merge instead.",
+  "corgi_branches.fast_forward_from": "Fast-Forward from ''{upstream}''",
+  "@corgi_branches.fast_forward_from": {
+    "description": "Context menu item on a local branch"
+  },
+  "corgi_branches.fast_forwarding": "Fast-forwarding {name}…",
+  "@corgi_branches.fast_forwarding": {
+    "description": "Notification"
+  },
+  "corgi_branches.fetch_failed": "Fetch Failed",
+  "corgi_branches.fetch_selected": "Fetch {count} Selected",
+  "@corgi_branches.fetch_selected": {
+    "description": "Menu item on several selected branches"
+  },
+  "corgi_branches.filter_hint": "Filter branches…",
+  "corgi_branches.folder_enter_name": "Enter a name.",
+  "corgi_branches.folder_no_spaces": "Folder names cannot contain spaces.",
+  "corgi_branches.force_delete": "Force Delete",
+  "@corgi_branches.force_delete": {
+    "description": "Button"
+  },
+  "corgi_branches.group_by_folder": "Group by Folder",
+  "corgi_branches.hide_in_graph": "Hide in Graph",
+  "corgi_branches.keep": "Keep",
+  "@corgi_branches.keep": {
+    "description": "Button: keep the branches"
+  },
+  "corgi_branches.loading": "Loading branches…",
+  "corgi_branches.local_changes_message": "Your local changes would be overwritten by checking out ''{branch}''.\n\nStash them and switch? You can apply the stash later from Stashes.",
+  "@corgi_branches.local_changes_message": {
+    "description": "{branch} is a branch name"
+  },
+  "corgi_branches.local_changes_title": "Local Changes",
+  "@corgi_branches.local_changes_title": {
+    "description": "Dialog title: local changes block a checkout"
+  },
+  "corgi_branches.manage": "Manage Branches",
+  "@corgi_branches.manage": {
+    "description": "Link at the bottom of the branch switcher"
+  },
+  "corgi_branches.merge_failed": "Merge Failed",
+  "corgi_branches.merge_into": "Merge ''{name}'' into ''{current}''…",
+  "@corgi_branches.merge_into": {
+    "description": "Context menu item. {current} is the checked-out branch"
+  },
+  "corgi_branches.merge_unavailable_message": "Checkout a local branch before merging another branch into it.",
+  "corgi_branches.merge_unavailable_title": "Merge unavailable",
+  "corgi_branches.new_branch": "New Branch…",
+  "@corgi_branches.new_branch": {
+    "description": "Button or menu item"
+  },
+  "corgi_branches.new_branch_from": "New Branch from ''{name}''…",
+  "@corgi_branches.new_branch_from": {
+    "description": "Context menu item on a branch"
+  },
+  "corgi_branches.new_branch_from_title": "New Branch from {from}",
+  "@corgi_branches.new_branch_from_title": {
+    "description": "Dialog title. {from} is a branch, tag or commit"
+  },
+  "corgi_branches.new_branch_title": "New Branch",
+  "@corgi_branches.new_branch_title": {
+    "description": "Dialog title"
+  },
+  "corgi_branches.new_folder_name_label": "New folder name",
+  "corgi_branches.new_local_branch": "New Local Branch",
+  "@corgi_branches.new_local_branch": {
+    "description": "Button: create a local branch tracking the remote one"
+  },
+  "corgi_branches.new_name_label": "New name",
+  "corgi_branches.new_tag_at": "New Tag at ''{name}''…",
+  "@corgi_branches.new_tag_at": {
+    "description": "Context menu item on a branch"
+  },
+  "corgi_branches.next": "Next",
+  "@corgi_branches.next": {
+    "description": "Button"
+  },
+  "corgi_branches.no_match": "No branches match \"{query}\"",
+  "@corgi_branches.no_match": {
+    "description": "Empty state of the branch filter"
+  },
+  "corgi_branches.no_remote_branch": "No remote branch named ''{name}''",
+  "corgi_branches.no_upstream": "''{name}'' has no upstream.",
+  "@corgi_branches.no_upstream": {
+    "description": "Why a branch could not be fast-forwarded"
+  },
+  "corgi_branches.none_yet": "No branches yet",
+  "corgi_branches.not_in_history": "''{name}'' is not in the shown history",
+  "@corgi_branches.not_in_history": {
+    "description": "Notification when revealing a branch in the graph"
+  },
+  "corgi_branches.not_merged_message": "These branches have commits not merged into the current branch or their upstream:\n\n{names}\n\nDelete them anyway? Their commits may be lost.",
+  "@corgi_branches.not_merged_message": {
+    "description": "{names} is a list of branch names, one a line"
+  },
+  "corgi_branches.not_merged_title": "Branches Not Merged",
+  "corgi_branches.not_published": "Not published",
+  "@corgi_branches.not_published": {
+    "description": "Tooltip: the branch has no upstream"
+  },
+  "corgi_branches.open_pull_request": "Open Pull Request",
+  "corgi_branches.pull_requests_unavailable": "Pull requests aren't available for ''{remote}''. Its host may need adding in Settings > Git.",
+  "corgi_branches.push_first": "Push ''{name}'' first to open a pull request for it.",
+  "corgi_branches.push_tag_to_remote": "Push Tag to ''{remote}''",
+  "@corgi_branches.push_tag_to_remote": {
+    "description": "Menu item"
+  },
+  "corgi_branches.remove_favorite": "Remove from Favorites",
+  "corgi_branches.rename": "Rename…",
+  "@corgi_branches.rename": {
+    "description": "Menu item: rename the branch"
+  },
+  "corgi_branches.rename_branch_failed": "Rename Branch Failed",
+  "corgi_branches.rename_branch_title": "Rename Branch",
+  "corgi_branches.rename_branches_message": "{preview}\n\nOnly local branches are renamed. Branches you have pushed keep their names on the remote and still track them.",
+  "@corgi_branches.rename_branches_message": {
+    "description": "{preview} is a list of renames, old → new, one a line"
+  },
+  "corgi_branches.rename_branches_title": "{count, plural, one {Rename # Branch} other {Rename # Branches}}",
+  "corgi_branches.rename_folder": "Rename Folder…",
+  "@corgi_branches.rename_folder": {
+    "description": "Menu item on a branch folder"
+  },
+  "corgi_branches.rename_folder_failed": "Rename Folder Failed",
+  "corgi_branches.rename_folder_plain": "Rename Folder",
+  "@corgi_branches.rename_folder_plain": {
+    "description": "Dialog title"
+  },
+  "corgi_branches.rename_folder_title": "Rename Folder ''{folder}''",
+  "@corgi_branches.rename_folder_title": {
+    "description": "Dialog title"
+  },
+  "corgi_branches.rename_preview_more": "…and {count} more",
+  "@corgi_branches.rename_preview_more": {
+    "description": "Last line of a list of branch renames"
+  },
+  "corgi_branches.section_favorites": "Favorites",
+  "@corgi_branches.section_favorites": {
+    "description": "Branches section header"
+  },
+  "corgi_branches.section_local": "Local",
+  "@corgi_branches.section_local": {
+    "description": "Branches section header"
+  },
+  "corgi_branches.section_recent": "Recent",
+  "@corgi_branches.section_recent": {
+    "description": "Branches section header"
+  },
+  "corgi_branches.section_remotes": "Remotes",
+  "@corgi_branches.section_remotes": {
+    "description": "Branches section header"
+  },
+  "corgi_branches.section_tags": "Tags",
+  "@corgi_branches.section_tags": {
+    "description": "Branches section header"
+  },
+  "corgi_branches.set_upstream_failed": "Set Upstream Failed",
+  "corgi_branches.show_all_in_graph": "Show All Branches in Graph",
+  "corgi_branches.show_in_graph": "Show in Graph",
+  "corgi_branches.show_only_in_graph": "Show Only This Branch in Graph",
+  "corgi_branches.sort_by": "Sort by {option}",
+  "@corgi_branches.sort_by": {
+    "description": "Menu item. {option} is Recent activity or Name"
+  },
+  "corgi_branches.sort_name": "Name",
+  "@corgi_branches.sort_name": {
+    "description": "Branch sort option"
+  },
+  "corgi_branches.sort_recent": "Recent activity",
+  "@corgi_branches.sort_recent": {
+    "description": "Branch sort option"
+  },
+  "corgi_branches.stash_and_switch": "Stash & Switch",
+  "@corgi_branches.stash_and_switch": {
+    "description": "Button"
+  },
+  "corgi_branches.stop_tracking": "Stop Tracking ''{name}''",
+  "corgi_branches.switcher_hint": "Switch to or create a branch…",
+  "@corgi_branches.switcher_hint": {
+    "description": "Hint of the branch switcher field"
+  },
+  "corgi_branches.switcher_keys": "↑↓ move · Enter switch · Esc close",
+  "@corgi_branches.switcher_keys": {
+    "description": "Branch switcher footer. Keep the key names"
+  },
+  "corgi_branches.switcher_no_match": "No branches match",
+  "corgi_branches.track": "Track ''{name}''",
+  "@corgi_branches.track": {
+    "description": "Menu item: track a remote branch"
+  },
+  "corgi_branches.tracking": "{counts}  {upstream}",
+  "@corgi_branches.tracking": {
+    "description": "Tooltip line on a branch: ahead/behind counts such as ↑2 ↓1, then the upstream"
+  },
+  "corgi_branches.up_to_date_with": "Up to date with {upstream}",
+  "@corgi_branches.up_to_date_with": {
+    "description": "Tooltip line on a branch"
+  },
+  "corgi_branches.updated": "Updated {names}",
+  "@corgi_branches.updated": {
+    "description": "Notification. {names} is a comma-separated list of branches and remotes"
+  },
+  "corgi_branches.upstream": "Upstream",
+  "@corgi_branches.upstream": {
+    "description": "Submenu: the branch the local branch tracks"
+  },
+  "corgi_branches.upstream_deleted": "Upstream {upstream} deleted",
+  "@corgi_branches.upstream_deleted": {
+    "description": "Tooltip line on a branch"
+  },
+  "corgi_branches.upstream_gone": "''{name}'' upstream ''{upstream}'' is gone.",
+  "corgi_branches.upstream_was_deleted": "Upstream {upstream} was deleted",
+  "corgi_branches.view_options": "View Options"
+}

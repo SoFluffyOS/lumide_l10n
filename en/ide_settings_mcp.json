@@ -1,0 +1,194 @@
+{
+  "ide_settings_mcp.add_server": "Add Server",
+  "ide_settings_mcp.add_title": "Add MCP Server",
+  "@ide_settings_mcp.add_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_mcp.agent_files_description": "Each agent starts the servers in its own files. Lumide doesn't pass them on, so other agents don't get them.",
+  "ide_settings_mcp.agent_files_title": "Read by Agents Themselves",
+  "@ide_settings_mcp.agent_files_title": {
+    "description": "Section title: MCP files each agent reads itself"
+  },
+  "ide_settings_mcp.agent_reads_it": "{agent} reads it · {count, plural, =0 {No servers} one {# server} other {# servers}}",
+  "@ide_settings_mcp.agent_reads_it": {
+    "description": "{agent} is an agent name, such as Claude Code"
+  },
+  "ide_settings_mcp.agent_starts_it": "{agent} starts it itself",
+  "@ide_settings_mcp.agent_starts_it": {
+    "description": "{agent} is an agent's name, such as Claude Code"
+  },
+  "ide_settings_mcp.agents_get_other": "Agents get the one in {place} instead",
+  "@ide_settings_mcp.agents_get_other": {
+    "description": "{place} is a folder and file, such as app · .mcp.json, or \"your user settings\""
+  },
+  "ide_settings_mcp.also_from_user": "{count, plural, one {Agents also get # server from your user settings.} other {Agents also get # servers from your user settings.}}",
+  "ide_settings_mcp.also_from_workspace": "{count, plural, one {Agents also get # server from this workspace's folders.} other {Agents also get # servers from this workspace's folders.}}",
+  "ide_settings_mcp.arguments_hint": "One argument per line.",
+  "ide_settings_mcp.check_again": "Check Again",
+  "@ide_settings_mcp.check_again": {
+    "description": "Button: check the MCP servers again"
+  },
+  "ide_settings_mcp.check_again_tooltip": "Read the MCP files again, and start each server turned on to see its tools",
+  "ide_settings_mcp.checking": "Checking…",
+  "@ide_settings_mcp.checking": {
+    "description": "MCP server status"
+  },
+  "ide_settings_mcp.edit_server": "Edit Server",
+  "ide_settings_mcp.edit_title": "Edit MCP Server",
+  "@ide_settings_mcp.edit_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_mcp.empty_title": "No MCP servers yet",
+  "ide_settings_mcp.empty_user": "Add one to give agents more tools in every workspace.",
+  "ide_settings_mcp.empty_workspace": "Add one to give agents more tools in this workspace.",
+  "ide_settings_mcp.env_duplicate": "Duplicate variable \"{name}\"",
+  "ide_settings_mcp.env_format": "Use NAME=value: \"{line}\"",
+  "@ide_settings_mcp.env_format": {
+    "description": "{line} is the line the user typed"
+  },
+  "ide_settings_mcp.env_hint": "One NAME=value per line. Lines starting with # are ignored.",
+  "ide_settings_mcp.failed_to_start": "Failed to start",
+  "@ide_settings_mcp.failed_to_start": {
+    "description": "MCP server status"
+  },
+  "ide_settings_mcp.field_arguments": "Arguments",
+  "@ide_settings_mcp.field_arguments": {
+    "description": "Field label"
+  },
+  "ide_settings_mcp.field_command": "Command",
+  "@ide_settings_mcp.field_command": {
+    "description": "Field label"
+  },
+  "ide_settings_mcp.field_environment": "Environment Variables",
+  "@ide_settings_mcp.field_environment": {
+    "description": "Field label"
+  },
+  "ide_settings_mcp.field_folder": "Folder",
+  "@ide_settings_mcp.field_folder": {
+    "description": "Field label: the workspace folder whose MCP file holds the server"
+  },
+  "ide_settings_mcp.field_headers": "Headers",
+  "@ide_settings_mcp.field_headers": {
+    "description": "Field label: HTTP headers"
+  },
+  "ide_settings_mcp.field_kind": "Kind",
+  "@ide_settings_mcp.field_kind": {
+    "description": "Field label: local program or remote server"
+  },
+  "ide_settings_mcp.field_name": "Name",
+  "@ide_settings_mcp.field_name": {
+    "description": "Field label"
+  },
+  "ide_settings_mcp.field_url": "URL",
+  "@ide_settings_mcp.field_url": {
+    "description": "Field label"
+  },
+  "ide_settings_mcp.file_cant_be_read": "Can't be read",
+  "@ide_settings_mcp.file_cant_be_read": {
+    "description": "An MCP file that could not be read"
+  },
+  "ide_settings_mcp.file_error": "None of its servers apply: {error}",
+  "ide_settings_mcp.file_unreadable": "{file} can't be read",
+  "ide_settings_mcp.file_unreadable_fix": "{file} in {folder} can't be read. Fix it first, or add the server in your user settings.",
+  "ide_settings_mcp.files_not_read": "Not read: {files}, as {file} comes first.",
+  "@ide_settings_mcp.files_not_read": {
+    "description": "{files} is a comma-separated list of MCP files that are skipped"
+  },
+  "ide_settings_mcp.header_duplicate": "Duplicate header \"{name}\"",
+  "ide_settings_mcp.header_format": "Use Name: value: \"{line}\"",
+  "@ide_settings_mcp.header_format": {
+    "description": "{line} is the line the user typed"
+  },
+  "ide_settings_mcp.headers_hint": "One Name: value per line.",
+  "ide_settings_mcp.kind_http_hint": "A server at a URL, over streamable HTTP, which most remote servers use.",
+  "ide_settings_mcp.kind_local": "Local",
+  "@ide_settings_mcp.kind_local": {
+    "description": "An MCP server run as a program on this machine"
+  },
+  "ide_settings_mcp.kind_local_hint": "A program started on the workspace machine.",
+  "ide_settings_mcp.kind_local_program": "Local Program",
+  "ide_settings_mcp.kind_remote": "Remote",
+  "@ide_settings_mcp.kind_remote": {
+    "description": "An MCP server reached at a URL"
+  },
+  "ide_settings_mcp.kind_remote_http": "Remote (HTTP)",
+  "ide_settings_mcp.kind_remote_sse": "Remote (SSE)",
+  "ide_settings_mcp.kind_sse_hint": "A server at a URL, over Server-Sent Events, which older servers use.",
+  "ide_settings_mcp.name_taken": "A server named \"{name}\" already exists",
+  "ide_settings_mcp.needs_sign_in": "Asks for a sign-in",
+  "@ide_settings_mcp.needs_sign_in": {
+    "description": "MCP server status"
+  },
+  "ide_settings_mcp.no_mcp_file": "No MCP file in {folders}: looked for {files} and {lastFile}.",
+  "@ide_settings_mcp.no_mcp_file": {
+    "description": "{folders} lists workspace folders; {files} lists MCP file names, {lastFile} is the last one"
+  },
+  "ide_settings_mcp.not_a_server": "Not a server: {reason}",
+  "ide_settings_mcp.not_checked": "Not checked",
+  "@ide_settings_mcp.not_checked": {
+    "description": "MCP server status"
+  },
+  "ide_settings_mcp.off_in_file": "Off in {file}",
+  "ide_settings_mcp.off_in_its_file": "Off in its file",
+  "ide_settings_mcp.off_in_settings": "Off in your settings",
+  "ide_settings_mcp.open_file": "Open",
+  "@ide_settings_mcp.open_file": {
+    "description": "Button: open the MCP file"
+  },
+  "ide_settings_mcp.open_file_tooltip": "Open the file in the editor",
+  "ide_settings_mcp.page_description": "Tools agents get from MCP servers: your own, and those in each workspace folder's .sofluffy/lumide/mcp.json. Agents also start the servers in their own settings; a folder's files of theirs are listed at the end.",
+  "ide_settings_mcp.remove": "Remove",
+  "@ide_settings_mcp.remove": {
+    "description": "Button confirming the removal"
+  },
+  "ide_settings_mcp.remove_from_file": "It is removed from {file} in {folder}.",
+  "ide_settings_mcp.remove_from_user": "It is removed from your user settings.",
+  "ide_settings_mcp.remove_server": "Remove Server",
+  "ide_settings_mcp.remove_title": "Remove \"{name}\"?",
+  "@ide_settings_mcp.remove_title": {
+    "description": "Confirmation title. {name} is an MCP server name"
+  },
+  "ide_settings_mcp.replaced_by": "Replaced by {place}, which comes first",
+  "ide_settings_mcp.replaced_in_workspace": "Replaced in this workspace by {place}",
+  "ide_settings_mcp.restricted": "Restricted Mode: doesn't run until the workspace is trusted",
+  "ide_settings_mcp.restricted_notice": "This workspace is in Restricted Mode, so the servers in its folders don't run, for agents or here. Your own servers still do.",
+  "ide_settings_mcp.rewrite_message": "Saving rewrites {file} in {folder}, which drops its comments and trailing commas.",
+  "ide_settings_mcp.rewrite_title": "Save {file} without its comments?",
+  "ide_settings_mcp.running": "{count, plural, one {Running · # tool} other {Running · # tools}}",
+  "@ide_settings_mcp.running": {
+    "description": "MCP server status"
+  },
+  "ide_settings_mcp.save": "Save",
+  "@ide_settings_mcp.save": {
+    "description": "Button"
+  },
+  "ide_settings_mcp.save_failed": "Could not save the server: {error}",
+  "ide_settings_mcp.saved_in_file": "Saved in {file} in {folder}.",
+  "@ide_settings_mcp.saved_in_file": {
+    "description": "{file} is an MCP file name, {folder} a workspace folder"
+  },
+  "ide_settings_mcp.saved_in_file_new": "Saved in {file} in {folder}, for this workspace. To save it for every workspace instead, pick User at the top of Settings.",
+  "ide_settings_mcp.saved_in_folder_file": "Saved in the folder's MCP file, for this workspace. To save it for every workspace instead, pick User at the top of Settings.",
+  "ide_settings_mcp.saved_in_hint": "{savedIn} Agents get it when a chat starts; chats already open keep the servers they started with.",
+  "@ide_settings_mcp.saved_in_hint": {
+    "description": "{savedIn} is a sentence saying where the server is saved"
+  },
+  "ide_settings_mcp.saved_in_user": "Saved in your user settings.",
+  "ide_settings_mcp.saved_in_user_new": "Saved in your user settings, for every workspace. To save it in this workspace instead, switch tabs at the top of Settings.",
+  "ide_settings_mcp.server_count": "{count, plural, =0 {No servers} one {# server} other {# servers}}",
+  "ide_settings_mcp.show_other_tab": "Show",
+  "@ide_settings_mcp.show_other_tab": {
+    "description": "Button: show the other settings tab"
+  },
+  "ide_settings_mcp.trust_workspace": "Trust Workspace…",
+  "ide_settings_mcp.turned_off_in_file": "Turned off in its file: open it to turn it on",
+  "ide_settings_mcp.url_invalid": "Use an http or https URL",
+  "ide_settings_mcp.user_settings": "User settings",
+  "@ide_settings_mcp.user_settings": {
+    "description": "Header over the MCP servers in the user settings"
+  },
+  "ide_settings_mcp.your_user_settings": "your user settings",
+  "@ide_settings_mcp.your_user_settings": {
+    "description": "Fills {place} in other messages"
+  }
+}

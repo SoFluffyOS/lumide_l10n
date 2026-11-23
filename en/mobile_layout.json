@@ -1,0 +1,72 @@
+{
+  "mobile_layout.agent": "Agent",
+  "@mobile_layout.agent": {
+    "description": "Bottom navigation tab: the AI agent chat"
+  },
+  "mobile_layout.call_hierarchy": "Call Hierarchy",
+  "mobile_layout.cancel": "Cancel",
+  "mobile_layout.code": "Code",
+  "@mobile_layout.code": {
+    "description": "Bottom navigation tab: the editor"
+  },
+  "mobile_layout.code_keyboard": "Code Keyboard",
+  "mobile_layout.command_palette": "Command Palette",
+  "mobile_layout.connection_lost": "{host} no longer knows this phone. Join again.",
+  "mobile_layout.files": "Files",
+  "@mobile_layout.files": {
+    "description": "Bottom navigation tab: the file tree"
+  },
+  "mobile_layout.find_in_files": "Find in Files",
+  "mobile_layout.find_usages": "Find Usages",
+  "mobile_layout.go_to_file": "Go to File",
+  "mobile_layout.more": "More",
+  "@mobile_layout.more": {
+    "description": "Bottom navigation tab: a menu of other tools"
+  },
+  "mobile_layout.notifications": "Notifications",
+  "mobile_layout.output": "Output",
+  "@mobile_layout.output": {
+    "description": "The Output pane"
+  },
+  "mobile_layout.path_in": "Path in {folder}",
+  "@mobile_layout.path_in": {
+    "description": "Text field label. {folder} is the project folder's name"
+  },
+  "mobile_layout.problems": "Problems",
+  "@mobile_layout.problems": {
+    "description": "Errors and warnings in the code"
+  },
+  "mobile_layout.recent_projects": "Recent Projects",
+  "mobile_layout.reconnecting": "The connection to {host} dropped. Reconnecting.",
+  "mobile_layout.replace": "Replace",
+  "@mobile_layout.replace": {
+    "description": "Button: overwrites the file"
+  },
+  "mobile_layout.replace_message": "A file named {path} is already there.",
+  "mobile_layout.replace_title": "Replace \"{name}\"?",
+  "@mobile_layout.replace_title": {
+    "description": "{name} is a file name"
+  },
+  "mobile_layout.restricted_mode": "Restricted Mode",
+  "mobile_layout.run": "Run",
+  "@mobile_layout.run": {
+    "description": "Menu item: runs the active launch configuration"
+  },
+  "mobile_layout.save": "Save",
+  "@mobile_layout.save": {
+    "description": "Button"
+  },
+  "mobile_layout.save_as": "Save As",
+  "@mobile_layout.save_as": {
+    "description": "Dialog title"
+  },
+  "mobile_layout.settings": "Settings",
+  "mobile_layout.structure": "Structure",
+  "@mobile_layout.structure": {
+    "description": "Menu item: the outline of the file's symbols"
+  },
+  "mobile_layout.terminal": "Terminal",
+  "@mobile_layout.terminal": {
+    "description": "Bottom navigation tab"
+  }
+}

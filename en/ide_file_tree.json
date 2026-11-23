@@ -1,0 +1,182 @@
+{
+  "ide_file_tree.add_folder_to_workspace": "Add Folder to Workspace...",
+  "ide_file_tree.ahead_behind": "{ahead} ahead, {behind} behind",
+  "@ide_file_tree.ahead_behind": {
+    "description": "Commits the current branch is ahead and behind its upstream; both are numbers"
+  },
+  "ide_file_tree.branch_current": "Current",
+  "@ide_file_tree.branch_current": {
+    "description": "Branch picker: the current branch is up to date with its upstream"
+  },
+  "ide_file_tree.cancel": "Cancel",
+  "ide_file_tree.click_to_filter": "Click to filter",
+  "ide_file_tree.collapse_all": "Collapse All",
+  "ide_file_tree.commits_ahead": "{count, plural, one {# commit ahead} other {# commits ahead}}",
+  "ide_file_tree.commits_behind": "{count, plural, one {# commit behind} other {# commits behind}}",
+  "ide_file_tree.copy": "Copy",
+  "@ide_file_tree.copy": {
+    "description": "File tree context menu: copies the files (verb)"
+  },
+  "ide_file_tree.copy_path": "Copy Path",
+  "ide_file_tree.copy_relative_path": "Copy Relative Path",
+  "ide_file_tree.cut": "Cut",
+  "ide_file_tree.delete_confirm": "Delete",
+  "@ide_file_tree.delete_confirm": {
+    "description": "Button that moves the files to the trash (verb)"
+  },
+  "ide_file_tree.delete_failed": "Failed to delete: {error}",
+  "@ide_file_tree.delete_failed": {
+    "description": "{error} is the system's error, in English"
+  },
+  "ide_file_tree.delete_item_message": "Are you sure you want to delete \"{name}\"?",
+  "ide_file_tree.delete_items_message": "{count, plural, one {Are you sure you want to delete # item?} other {Are you sure you want to delete # items?}}",
+  "ide_file_tree.delete_items_title": "Delete items",
+  "ide_file_tree.delete_menu": "Delete...",
+  "@ide_file_tree.delete_menu": {
+    "description": "File tree context menu: asks before deleting the selection"
+  },
+  "ide_file_tree.delete_permanently": "Delete Permanently",
+  "@ide_file_tree.delete_permanently": {
+    "description": "Title and button of the dialog shown when the trash refuses files"
+  },
+  "ide_file_tree.delete_title": "Delete",
+  "@ide_file_tree.delete_title": {
+    "description": "Title of the dialog asking before one file or folder is deleted"
+  },
+  "ide_file_tree.every_repository": "Every repository",
+  "ide_file_tree.fetch": "Fetch",
+  "@ide_file_tree.fetch": {
+    "description": "Git command (verb)"
+  },
+  "ide_file_tree.fetch_all": "Fetch All",
+  "ide_file_tree.filter_branches": "Filter branches…",
+  "ide_file_tree.filter_files": "Filter files...",
+  "ide_file_tree.find_in_files": "Find in Files...",
+  "ide_file_tree.git_console": "Git Console",
+  "ide_file_tree.git_needs_trusted_role": "Git needs the Trusted role",
+  "@ide_file_tree.git_needs_trusted_role": {
+    "description": "In place of the branch, for a guest whose role can't use Git"
+  },
+  "ide_file_tree.hide_hidden_files": "Hide Hidden Files and Folders",
+  "ide_file_tree.imports_not_updated": "The imports of {name} could not be updated, so it was not renamed",
+  "ide_file_tree.local_branches": "Local Branches",
+  "ide_file_tree.local_branches_all": "Local Branches (all repositories)",
+  "ide_file_tree.local_branches_in": "Local Branches ({repository})",
+  "@ide_file_tree.local_branches_in": {
+    "description": "Branch picker section header. {repository} is the repository's name"
+  },
+  "ide_file_tree.locate": "Locate...",
+  "@ide_file_tree.locate": {
+    "description": "Context menu of a missing workspace folder: pick where it is now"
+  },
+  "ide_file_tree.more": "More",
+  "@ide_file_tree.more": {
+    "description": "Tooltip of the toolbar's ⋯ menu button"
+  },
+  "ide_file_tree.move_confirm": "Move",
+  "@ide_file_tree.move_confirm": {
+    "description": "Button that moves the files (verb)"
+  },
+  "ide_file_tree.move_folder_down": "Move Folder Down",
+  "ide_file_tree.move_folder_up": "Move Folder Up",
+  "ide_file_tree.move_item_message": "Move \"{name}\" to \"{target}\"?",
+  "@ide_file_tree.move_item_message": {
+    "description": "{name} is the file or folder moved, {target} the folder it moves into"
+  },
+  "ide_file_tree.move_items_message": "{count, plural, one {Move # item to \"{target}\"?} other {Move # items to \"{target}\"?}}",
+  "@ide_file_tree.move_items_message": {
+    "description": "{target} is the folder the items move into"
+  },
+  "ide_file_tree.move_title": "{count, plural, one {Move} other {Move items}}",
+  "@ide_file_tree.move_title": {
+    "description": "Title of the dialog asking before files dragged in the tree move"
+  },
+  "ide_file_tree.name_dots": "“.” and “..” name the folder itself",
+  "ide_file_tree.name_empty": "A name is needed",
+  "ide_file_tree.name_extension_changed": "The extension changes, so the file type may too",
+  "ide_file_tree.name_slash": "A name can’t hold “/”",
+  "ide_file_tree.name_spaces": "The name starts or ends with a space",
+  "ide_file_tree.name_taken": "This name is already in the folder",
+  "ide_file_tree.name_windows_character": "A name can’t hold < > : \" \\ | ? or *",
+  "ide_file_tree.name_windows_reserved": "Windows keeps this name for itself",
+  "ide_file_tree.name_windows_trailing": "A name can’t end in a space or a dot",
+  "ide_file_tree.new_file": "New File",
+  "@ide_file_tree.new_file": {
+    "description": "File tree toolbar button tooltip"
+  },
+  "ide_file_tree.new_file_menu": "New File...",
+  "@ide_file_tree.new_file_menu": {
+    "description": "File tree context menu: starts naming a new file"
+  },
+  "ide_file_tree.new_folder": "New Folder",
+  "@ide_file_tree.new_folder": {
+    "description": "File tree toolbar button tooltip"
+  },
+  "ide_file_tree.new_folder_menu": "New Folder...",
+  "@ide_file_tree.new_folder_menu": {
+    "description": "File tree context menu: starts naming a new folder"
+  },
+  "ide_file_tree.new_launch_configuration": "New Launch Configuration...",
+  "ide_file_tree.no_matching_branches": "No matching branches",
+  "ide_file_tree.open": "Open",
+  "@ide_file_tree.open": {
+    "description": "File tree context menu: opens the file (verb)"
+  },
+  "ide_file_tree.open_corgi": "Open C.O.R.G.I.",
+  "ide_file_tree.open_in_json_viewer": "Open in JSON Viewer",
+  "ide_file_tree.open_in_terminal": "Open in Terminal",
+  "ide_file_tree.paste": "Paste",
+  "ide_file_tree.pick_repositories": "Pick repositories",
+  "ide_file_tree.pull": "Pull",
+  "@ide_file_tree.pull": {
+    "description": "Git command (verb)"
+  },
+  "ide_file_tree.pull_all": "Pull All",
+  "ide_file_tree.push": "Push",
+  "@ide_file_tree.push": {
+    "description": "Git command (verb)"
+  },
+  "ide_file_tree.push_all": "Push All…",
+  "ide_file_tree.remote_branches": "Remote Branches",
+  "ide_file_tree.remote_branches_all": "Remote Branches (all repositories)",
+  "ide_file_tree.remote_branches_in": "Remote Branches ({repository})",
+  "@ide_file_tree.remote_branches_in": {
+    "description": "Branch picker section header. {repository} is the repository's name"
+  },
+  "ide_file_tree.remove_folder_from_workspace": "Remove Folder from Workspace",
+  "ide_file_tree.rename": "Rename...",
+  "ide_file_tree.rename_only": "Rename Only",
+  "ide_file_tree.repositories": "Repositories",
+  "@ide_file_tree.repositories": {
+    "description": "Branch picker section header"
+  },
+  "ide_file_tree.repository_tooltip": "Repository {name}: switch branch or repository",
+  "ide_file_tree.retry": "Retry",
+  "@ide_file_tree.retry": {
+    "description": "Context menu of a missing workspace folder: look for it again"
+  },
+  "ide_file_tree.reveal_active_file": "Reveal Active File",
+  "ide_file_tree.shared_with_guests": "Shared with guests",
+  "@ide_file_tree.shared_with_guests": {
+    "description": "Tooltip of the badge on a workspace folder this window shares"
+  },
+  "ide_file_tree.show_hidden_files": "Show Hidden Files and Folders",
+  "ide_file_tree.switch_branch_failed": "Failed to switch branch: {error}",
+  "@ide_file_tree.switch_branch_failed": {
+    "description": "{error} is Git's error"
+  },
+  "ide_file_tree.too_many_matches": "Too many matches. Keep typing to narrow results.",
+  "ide_file_tree.trash_failed_item_message": "Couldn't move \"{name}\" to the trash. Delete it permanently?",
+  "ide_file_tree.trash_failed_items_message": "{count, plural, one {Couldn't move # item to the trash. Delete it permanently?} other {Couldn't move # items to the trash. Delete them permanently?}}",
+  "ide_file_tree.unavailable_folder": "{label} ({reason, select, notShared {not shared} other {missing}})",
+  "@ide_file_tree.unavailable_folder": {
+    "description": "A workspace folder's row when it can't be read. {label} is the folder's name; notShared is in a guest window, when the host doesn't share it"
+  },
+  "ide_file_tree.update_imports": "Update Imports",
+  "ide_file_tree.update_imports_message": "{count, plural, one {# file imports {from}. Update them to import {to}?} other {# files import {from}. Update them to import {to}?}}",
+  "@ide_file_tree.update_imports_message": {
+    "description": "Asked when renaming a file other files import. {from} is the old file name, {to} the new one"
+  },
+  "ide_file_tree.update_imports_title": "Update Imports?",
+  "ide_file_tree.view_local_history": "View Local History"
+}

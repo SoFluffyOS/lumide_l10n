@@ -1,0 +1,88 @@
+{
+  "ide_settings_files.auto_save_after_delay": "After Delay",
+  "@ide_settings_files.auto_save_after_delay": {
+    "description": "When files save automatically"
+  },
+  "ide_settings_files.auto_save_on_focus_change": "On Focus Change",
+  "@ide_settings_files.auto_save_on_focus_change": {
+    "description": "When files save automatically"
+  },
+  "ide_settings_files.auto_save_on_window_change": "On Window Change",
+  "@ide_settings_files.auto_save_on_window_change": {
+    "description": "When files save automatically"
+  },
+  "ide_settings_files.edit_patterns": "Edit Patterns",
+  "ide_settings_files.file_nesting": "File Nesting",
+  "@ide_settings_files.file_nesting": {
+    "description": "Settings section header"
+  },
+  "ide_settings_files.local_history_description": "What changes your files and who changed it, kept apart from Git.",
+  "ide_settings_files.local_history_enabled": "Enabled",
+  "@ide_settings_files.local_history_enabled": {
+    "description": "Setting title: whether Local History is on"
+  },
+  "ide_settings_files.memory": "Memory",
+  "@ide_settings_files.memory": {
+    "description": "Settings section header"
+  },
+  "ide_settings_files.memory_description": "What Local History holds in memory; past these, it reads from disk.",
+  "ide_settings_files.nesting_add": "Add Pattern",
+  "ide_settings_files.nesting_children": "Nested files",
+  "@ide_settings_files.nesting_children": {
+    "description": "Column header"
+  },
+  "ide_settings_files.nesting_dialog_description": "Configure parent and nested file-name patterns for {scope} settings.",
+  "@ide_settings_files.nesting_dialog_description": {
+    "description": "{scope} is User or Workspace"
+  },
+  "ide_settings_files.nesting_dialog_title": "File Nesting Patterns",
+  "@ide_settings_files.nesting_dialog_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_files.nesting_duplicate": "Duplicate pattern",
+  "ide_settings_files.nesting_empty": "No custom nesting patterns.",
+  "ide_settings_files.nesting_one_wildcard": "Use at most one *",
+  "ide_settings_files.nesting_one_wildcard_per_pattern": "Use at most one * per pattern",
+  "ide_settings_files.nesting_parent": "Parent",
+  "@ide_settings_files.nesting_parent": {
+    "description": "Column header: the file other files nest under"
+  },
+  "ide_settings_files.nesting_remove": "Remove pattern",
+  "ide_settings_files.open_double_click": "Double Click",
+  "@ide_settings_files.open_double_click": {
+    "description": "How a file opens from the file tree"
+  },
+  "ide_settings_files.open_single_click": "Single Click",
+  "@ide_settings_files.open_single_click": {
+    "description": "How a file opens from the file tree"
+  },
+  "ide_settings_files.prune_history": "Prune History",
+  "ide_settings_files.prune_history_description": "Delete the changes past these limits now, rather than in the background.",
+  "ide_settings_files.prune_now": "Prune Now",
+  "ide_settings_files.retention": "Retention",
+  "@ide_settings_files.retention": {
+    "description": "Settings section header: how long Local History keeps changes"
+  },
+  "ide_settings_files.retention_description": "How much is kept; past a limit, the oldest changes go first.",
+  "ide_settings_files.saving": "Saving",
+  "@ide_settings_files.saving": {
+    "description": "Settings section header"
+  },
+  "ide_settings_files.unsaved_edits": "Unsaved Edits",
+  "@ide_settings_files.unsaved_edits": {
+    "description": "Settings section header"
+  },
+  "ide_settings_files.unsaved_edits_description": "Text you have not saved yet, kept once you stop typing.",
+  "ide_settings_files.update_imports_always": "Always",
+  "@ide_settings_files.update_imports_always": {
+    "description": "Whether imports update when a file is renamed"
+  },
+  "ide_settings_files.update_imports_ask": "Ask",
+  "@ide_settings_files.update_imports_ask": {
+    "description": "Whether imports update when a file is renamed"
+  },
+  "ide_settings_files.update_imports_never": "Never",
+  "@ide_settings_files.update_imports_never": {
+    "description": "Whether imports update when a file is renamed"
+  }
+}

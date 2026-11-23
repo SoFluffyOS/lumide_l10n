@@ -1,0 +1,30 @@
+{
+  "language.dont_ask_again": "Don't ask again",
+  "language.get_more": "Get More Languages…",
+  "@language.get_more": {
+    "description": "Language picker: opens the marketplace on language packs"
+  },
+  "language.get_more_detail": "Language packs from the marketplace",
+  "language.header": "Language",
+  "@language.header": {
+    "description": "Settings > General: the section holding the language picker"
+  },
+  "language.install": "Install",
+  "language.install_failed": "Couldn't install the {name} language pack. {reason}",
+  "language.installed": "Lumide is now in {name}.",
+  "language.installing": "Installing the {name} language pack…",
+  "language.offer_message": "Lumide is available in {name}. Install the language pack?",
+  "@language.offer_message": {
+    "description": "Shown once when the computer's language has an official pack that isn't installed"
+  },
+  "language.offer_title": "{name} language pack",
+  "@language.offer_title": {
+    "description": "Notification title. {name} is the language in itself, such as 简体中文"
+  },
+  "language.system": "System",
+  "@language.system": {
+    "description": "Language picker: follow the computer's language"
+  },
+  "language.system_detail": "Follows your computer's language",
+  "language.try_again": "Try again from the Plugins pane."
+}

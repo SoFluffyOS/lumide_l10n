@@ -1,0 +1,20 @@
+{
+  "desktop_app.cancel": "",
+  "desktop_app.closing": "",
+  "desktop_app.exit": "",
+  "desktop_app.exit_confirm": "",
+  "desktop_app.exit_stops_running": "",
+  "desktop_app.exit_title": "",
+  "desktop_app.exiting_title": "",
+  "desktop_app.failed_to_initialize": "",
+  "desktop_app.loading_workspace": "",
+  "desktop_app.prepare_exit_failed": "",
+  "desktop_app.quit_now": "",
+  "desktop_app.quit_now_tooltip": "",
+  "desktop_app.quitting": "",
+  "desktop_app.save_failed": "",
+  "desktop_app.save_state_failed": "",
+  "desktop_app.skip_and_load_defaults": "",
+  "desktop_app.startup_slow": "",
+  "desktop_app.waiting_for_plugins": ""
+}

@@ -1,0 +1,93 @@
+{
+  "acp_prompt.add_context": "Add Context (@)",
+  "acp_prompt.add_file": "Add {name} to this message",
+  "acp_prompt.add_selection": "Add the selection to this message",
+  "acp_prompt.command_clear": "Clear chat messages",
+  "@acp_prompt.command_clear": {
+    "description": "Description of the /clear command"
+  },
+  "acp_prompt.command_compact": "Compact conversation context",
+  "@acp_prompt.command_compact": {
+    "description": "Description of the /compact command"
+  },
+  "acp_prompt.command_skill": "Invoke an Agent Skill from .skills/ or skills/",
+  "@acp_prompt.command_skill": {
+    "description": "Description of the /skill command"
+  },
+  "acp_prompt.convert_to_text": "Convert to Text",
+  "@acp_prompt.convert_to_text": {
+    "description": "Replaces a snippet chip with its code in the message"
+  },
+  "acp_prompt.copy": "Copy",
+  "@acp_prompt.copy": {
+    "description": "Menu item (verb)"
+  },
+  "acp_prompt.copy_code": "Copy Code",
+  "acp_prompt.discard": "Discard",
+  "@acp_prompt.discard": {
+    "description": "Button (verb)"
+  },
+  "acp_prompt.discard_changes_message": "Your edits to this snippet are not in the message yet.",
+  "acp_prompt.discard_changes_title": "Discard Changes?",
+  "acp_prompt.done": "Done",
+  "@acp_prompt.done": {
+    "description": "Button: saves the snippet and closes"
+  },
+  "acp_prompt.drop_detail": "Files and folders as mentions, images as pictures",
+  "acp_prompt.drop_to_add": "Drop to Add to Your Message",
+  "acp_prompt.edit_snippet": "Edit Snippet",
+  "acp_prompt.image": "Image",
+  "@acp_prompt.image": {
+    "description": "Chip of a pasted picture with no name"
+  },
+  "acp_prompt.image_as_path": "{name} · as path",
+  "@acp_prompt.image_as_path": {
+    "description": "Chip of an image the agent gets as a file path, as it takes no images"
+  },
+  "acp_prompt.keep_editing": "Keep Editing",
+  "acp_prompt.lines_in_file": "{count, plural, one {# line in {name}} other {# lines in {name}}}",
+  "@acp_prompt.lines_in_file": {
+    "description": "Chip offering the selected lines of a file"
+  },
+  "acp_prompt.more_lines": "{count, plural, one {… # more line} other {… # more lines}}",
+  "@acp_prompt.more_lines": {
+    "description": "End of a clipped preview"
+  },
+  "acp_prompt.no_images_note": "This agent doesn't take images: it gets the image's file path.",
+  "acp_prompt.no_images_picture_note": "This agent doesn't take images: it gets the picture's file path.",
+  "acp_prompt.open": "Open",
+  "@acp_prompt.open": {
+    "description": "Tooltip and menu item (verb)"
+  },
+  "acp_prompt.open_in_pane": "Open in Pane",
+  "acp_prompt.open_snippet": "Open Snippet",
+  "acp_prompt.open_source": "Open Source",
+  "@acp_prompt.open_source": {
+    "description": "Opens the file a snippet was taken from"
+  },
+  "acp_prompt.paste_as_image": "Paste as Image",
+  "acp_prompt.paste_as_text": "Paste as Text",
+  "acp_prompt.pasted_as_chip": "Pasted as a chip",
+  "acp_prompt.pasted_image_link": "Pasted a link to an image",
+  "acp_prompt.pasted_snippet": "Pasted Snippet",
+  "acp_prompt.pin_to_chat": "Pin to Chat",
+  "@acp_prompt.pin_to_chat": {
+    "description": "Keeps a mention with every message of the chat"
+  },
+  "acp_prompt.pinned": "Pinned: goes with every message",
+  "acp_prompt.remove": "Remove",
+  "@acp_prompt.remove": {
+    "description": "Menu item (verb): takes a chip out of the message"
+  },
+  "acp_prompt.snippet": "Snippet",
+  "@acp_prompt.snippet": {
+    "description": "Title of a code snippet dialog (noun)"
+  },
+  "acp_prompt.snippet_removed": "Its chip was taken out of the message, so there is nowhere to save it.",
+  "acp_prompt.snippet_sent": "Sent: this snippet went with its message.",
+  "acp_prompt.snippet_title": "{label} · Snippet",
+  "@acp_prompt.snippet_title": {
+    "description": "Tab title of a snippet taken from a file"
+  },
+  "acp_prompt.unnamed_image_as_path": "Image · as path"
+}

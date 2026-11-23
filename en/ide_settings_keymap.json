@@ -1,0 +1,79 @@
+{
+  "ide_settings_keymap.action_label": "Action: {action}",
+  "@ide_settings_keymap.action_label": {
+    "description": "In the shortcut dialog. {action} is the action's name"
+  },
+  "ide_settings_keymap.assign_shortcut": "Assign shortcut",
+  "ide_settings_keymap.base_keymap": "Base Keymap",
+  "@ide_settings_keymap.base_keymap": {
+    "description": "Setting title: the preset the keyboard shortcuts start from"
+  },
+  "ide_settings_keymap.base_keymap_description": "Choose a preset based on your preferred IDE.",
+  "ide_settings_keymap.base_keymap_search_description": "Choose a preset based on your preferred IDE (JetBrains, VS Code, Sublime).",
+  "ide_settings_keymap.column_action": "Action",
+  "@ide_settings_keymap.column_action": {
+    "description": "Keymap table column header: the command a shortcut runs"
+  },
+  "ide_settings_keymap.column_shortcut": "Shortcut",
+  "@ide_settings_keymap.column_shortcut": {
+    "description": "Keymap table column header"
+  },
+  "ide_settings_keymap.column_when": "When",
+  "@ide_settings_keymap.column_when": {
+    "description": "Keymap table column header: the context in which a shortcut is active"
+  },
+  "ide_settings_keymap.conflict_detected": "Conflict detected: {actions}",
+  "@ide_settings_keymap.conflict_detected": {
+    "description": "Tooltip. {actions} is a comma-separated list of action ids"
+  },
+  "ide_settings_keymap.conflicting_actions": "Conflicting actions: {actions}",
+  "@ide_settings_keymap.conflicting_actions": {
+    "description": "Tooltip. {actions} is a comma-separated list of action names"
+  },
+  "ide_settings_keymap.conflicts_detected": "{count, plural, one {# conflict detected. Check shortcuts marked with warning icon.} other {# conflicts detected. Check shortcuts marked with warning icon.}}",
+  "ide_settings_keymap.custom_when": "Custom: {expression}",
+  "@ide_settings_keymap.custom_when": {
+    "description": "{expression} is a context expression, such as editorFocus"
+  },
+  "ide_settings_keymap.edit_shortcut": "Edit shortcut",
+  "ide_settings_keymap.edit_shortcut_title": "Edit Shortcut",
+  "@ide_settings_keymap.edit_shortcut_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_keymap.global": "Global",
+  "@ide_settings_keymap.global": {
+    "description": "In the When column: the shortcut works everywhere"
+  },
+  "ide_settings_keymap.global_always_active": "Global (Always active)",
+  "ide_settings_keymap.modified_from_default": "Modified from default",
+  "ide_settings_keymap.no_keybindings_found": "No keybindings found",
+  "ide_settings_keymap.not_set": "Not set",
+  "@ide_settings_keymap.not_set": {
+    "description": "In the Shortcut column: the action has no shortcut"
+  },
+  "ide_settings_keymap.press_keys": "Press keys...",
+  "ide_settings_keymap.recording_hint": "Recording keys... Click here to focus and press keys.",
+  "ide_settings_keymap.remove_shortcut": "Remove shortcut",
+  "ide_settings_keymap.removed_default": "Removed default",
+  "@ide_settings_keymap.removed_default": {
+    "description": "Under an action whose default shortcut the user removed"
+  },
+  "ide_settings_keymap.reset": "Reset",
+  "@ide_settings_keymap.reset": {
+    "description": "Button confirming the keymap reset"
+  },
+  "ide_settings_keymap.reset_all": "Reset All Customizations",
+  "ide_settings_keymap.reset_message": "Are you sure you want to reset all keyboard shortcut customizations?",
+  "ide_settings_keymap.reset_title": "Reset Keymap",
+  "@ide_settings_keymap.reset_title": {
+    "description": "Confirmation dialog title"
+  },
+  "ide_settings_keymap.reset_to_default": "Reset to default",
+  "ide_settings_keymap.save_shortcut": "Save Shortcut",
+  "ide_settings_keymap.search_hint": "Search keybindings...",
+  "ide_settings_keymap.user_custom": "User Custom",
+  "@ide_settings_keymap.user_custom": {
+    "description": "Under an action with a shortcut the user added"
+  },
+  "ide_settings_keymap.when_context": "When (Context)"
+}

@@ -1,0 +1,41 @@
+{
+  "acp_changes.accept_all": "Accept All",
+  "acp_changes.accept_all_changes": "Accept All Changes",
+  "acp_changes.accept_file": "Accept Changes to File",
+  "acp_changes.accept_file_short": "Accept File",
+  "acp_changes.agent_changes": "Agent Changes",
+  "acp_changes.agent_diff": "Agent Diff",
+  "acp_changes.already_settled": "Already accepted or rejected",
+  "acp_changes.base_partly_known": "Earlier version partly known",
+  "acp_changes.base_unknown": "Earlier version unknown",
+  "acp_changes.close": "Close",
+  "acp_changes.delete_created": "Delete {path}, which the agent made?",
+  "acp_changes.diff_preview": "Diff Preview:\n{diff}",
+  "acp_changes.files_changed": "{count, plural, one {# File Changed} other {# Files Changed}}",
+  "acp_changes.no_copy": "No copy from before the change was kept.",
+  "acp_changes.no_copy_of": "No copy of {name} from before the change was kept.",
+  "acp_changes.nothing_to_review": "No agent changes to review",
+  "acp_changes.open_in_tab": "Open in Tab",
+  "acp_changes.reject": "Reject",
+  "@acp_changes.reject": {
+    "description": "Button (verb)"
+  },
+  "acp_changes.reject_all": "Reject All",
+  "acp_changes.reject_all_changes": "Reject All Changes",
+  "acp_changes.reject_all_message": "{count, plural, one {The file goes back as it was before the agent changed it; a file the agent made is deleted. Your own edits since stay where they leave the agent's lines alone. You can undo it for 10 seconds.} other {All # files go back as it was before the agent changed it; a file the agent made is deleted. Your own edits since stay where they leave the agent's lines alone. Only the last file can be undone afterwards.}}",
+  "acp_changes.reject_all_title": "Reject All Changes?",
+  "acp_changes.reject_failed_title": "Couldn't reject the change",
+  "acp_changes.reject_file": "Reject Changes to File",
+  "acp_changes.reject_file_message": "{path} goes back as it was before the agent changed it; a file the agent made is deleted. Your own edits since stay where they leave the agent's lines alone. You can undo it for 10 seconds.",
+  "acp_changes.reject_file_short": "Reject File",
+  "acp_changes.reject_file_title": "Reject Changes to File?",
+  "acp_changes.reject_file_unknown": "Reject File: how it was before the agent is not known",
+  "acp_changes.reject_hunk": "Reject Hunk",
+  "acp_changes.restore_changed": "Put {path} back as it was before the agent changed it?",
+  "acp_changes.restore_deleted": "Bring back {path}, which the agent deleted?",
+  "acp_changes.review": "Review",
+  "@acp_changes.review": {
+    "description": "Button: opens the agent changes to review (verb)"
+  },
+  "acp_changes.review_changes": "Review Changes"
+}

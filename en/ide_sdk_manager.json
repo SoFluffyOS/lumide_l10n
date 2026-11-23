@@ -1,0 +1,227 @@
+{
+  "ide_sdk_manager.activation_in_use_tooltip": "This SDK is currently in use.",
+  "ide_sdk_manager.activation_restart": "Restart the Dart analyzer to apply this SDK everywhere.",
+  "ide_sdk_manager.active_global": "Currently active global SDK",
+  "ide_sdk_manager.active_workspace": "Currently active workspace SDK",
+  "ide_sdk_manager.add_custom": "Add Custom SDK…",
+  "ide_sdk_manager.add_custom_hint": "/path/to/sdk or ~/sdks/...",
+  "@ide_sdk_manager.add_custom_hint": {
+    "description": "Hint in the folder path field: example paths"
+  },
+  "ide_sdk_manager.add_custom_title": "Add Custom {sdk} SDK",
+  "@ide_sdk_manager.add_custom_title": {
+    "description": "Dialog title. {sdk} is the SDK's name, such as Flutter"
+  },
+  "ide_sdk_manager.add_sdk": "Add SDK",
+  "@ide_sdk_manager.add_sdk": {
+    "description": "Button confirming a custom SDK folder"
+  },
+  "ide_sdk_manager.apply_path": "Apply Path",
+  "ide_sdk_manager.available": "Available",
+  "@ide_sdk_manager.available": {
+    "description": "Section heading: releases that can be installed"
+  },
+  "ide_sdk_manager.badge_external": "External",
+  "@ide_sdk_manager.badge_external": {
+    "description": "Where an installed SDK comes from: a folder outside Lumide"
+  },
+  "ide_sdk_manager.badge_lumide_managed": "Lumide managed",
+  "@ide_sdk_manager.badge_lumide_managed": {
+    "description": "Where an installed SDK comes from: installed by Lumide"
+  },
+  "ide_sdk_manager.badge_system": "System",
+  "@ide_sdk_manager.badge_system": {
+    "description": "Where an installed SDK comes from: found on the system PATH"
+  },
+  "ide_sdk_manager.browse": "Browse…",
+  "ide_sdk_manager.cached": "Cached",
+  "@ide_sdk_manager.cached": {
+    "description": "A release from the offline catalog cache"
+  },
+  "ide_sdk_manager.cancel": "Cancel",
+  "ide_sdk_manager.cancel_installation": "Cancel installation",
+  "ide_sdk_manager.change_folder": "Change folder…",
+  "ide_sdk_manager.checking_dart": "Checking for Dart…",
+  "ide_sdk_manager.choose_folder": "Choose folder…",
+  "ide_sdk_manager.clear_override": "Clear Workspace Override",
+  "ide_sdk_manager.clear_override_tooltip": "Clear workspace SDK override",
+  "ide_sdk_manager.copy_path": "Copy path",
+  "ide_sdk_manager.current_global_default": "Current Global Default",
+  "ide_sdk_manager.current_ide_sdk": "Current IDE SDK: {source}.",
+  "@ide_sdk_manager.current_ide_sdk": {
+    "description": "{source} is where the SDK comes from, such as System Dart"
+  },
+  "ide_sdk_manager.current_workspace_sdk": "Current Workspace SDK",
+  "ide_sdk_manager.custom_added": "Custom SDK added successfully",
+  "ide_sdk_manager.custom_dart_path_description": "Enter or browse to the folder containing the Dart SDK.",
+  "ide_sdk_manager.custom_dart_path_hint": "/path/to/dart-sdk or ~/sdks/dart-sdk",
+  "@ide_sdk_manager.custom_dart_path_hint": {
+    "description": "Hint in the folder path field: example paths"
+  },
+  "ide_sdk_manager.custom_dart_path_title": "Custom Dart SDK Path",
+  "ide_sdk_manager.custom_folder_description": "Select or enter the path to the folder containing the SDK.",
+  "ide_sdk_manager.custom_folder_hint": "Enter or browse to the SDK folder…",
+  "ide_sdk_manager.custom_folder_title": "Custom SDK Folder",
+  "ide_sdk_manager.dart_sdk_source": "Dart SDK Source",
+  "ide_sdk_manager.dismiss": "Dismiss",
+  "ide_sdk_manager.enter_custom_path": "Enter custom folder path…",
+  "ide_sdk_manager.executable": "{source}: {path}",
+  "@ide_sdk_manager.executable": {
+    "description": "{source} is where the SDK comes from, such as System Dart; {path} the executable's path"
+  },
+  "ide_sdk_manager.filter_hint": "Filter installed and available SDKs…",
+  "ide_sdk_manager.folder_sdks_differ": "Workspace folders use different Dart SDKs: {uses}. One Dart language server runs for the workspace, with {server, select, first {the SDK of {firstFolder}, the first folder} other {{serverSdk}, from the Dart SDK Source setting}}, so analysis follows it. Running and testing can use each folder's own SDK.",
+  "@ide_sdk_manager.folder_sdks_differ": {
+    "description": "Warning notification. {uses} is a comma-separated list of folder_uses items; {firstFolder} is the first workspace folder's name; {serverSdk} the Dart SDK the language server runs with. Dart SDK Source is a setting's name"
+  },
+  "ide_sdk_manager.folder_uses": "{folder} uses {sdk}",
+  "@ide_sdk_manager.folder_uses": {
+    "description": "One item of a list. {folder} is a workspace folder's name; {sdk} a Dart SDK, such as Dart 3.5.0"
+  },
+  "ide_sdk_manager.forget": "Forget SDK",
+  "@ide_sdk_manager.forget": {
+    "description": "Menu item: removes an external SDK from the list without deleting its files"
+  },
+  "ide_sdk_manager.in_use": "In use",
+  "ide_sdk_manager.install_dart": "Install Dart",
+  "ide_sdk_manager.install_version": "Install {version}",
+  "@ide_sdk_manager.install_version": {
+    "description": "Tooltip. {version} is an SDK version, such as 3.5.0"
+  },
+  "ide_sdk_manager.installed": "Installed",
+  "ide_sdk_manager.make_global_default": "Make global default",
+  "ide_sdk_manager.manager_overrides": "{manager} configuration in {workspace} overrides the User SDK configuration.",
+  "@ide_sdk_manager.manager_overrides": {
+    "description": "{manager} is a version manager such as FVM or Puro; {workspace} is the workspace folder's name"
+  },
+  "ide_sdk_manager.more_actions": "More actions",
+  "ide_sdk_manager.no_custom_dart_folder": "No custom Dart SDK folder selected. Choose a folder.",
+  "ide_sdk_manager.no_global_default": "No global default selected. Select an installation below.",
+  "ide_sdk_manager.no_installations": "No installations were found.",
+  "ide_sdk_manager.no_installed_match": "No installed SDKs match this filter.",
+  "ide_sdk_manager.no_managed_dart": "No managed Dart is installed. Install the latest stable release.",
+  "ide_sdk_manager.no_providers": "No SDK providers are available.",
+  "ide_sdk_manager.no_releases": "No releases are available. Refresh when online.",
+  "ide_sdk_manager.no_usable_dart": "No usable Dart executable is available for this source.",
+  "ide_sdk_manager.no_versions_match": "No SDK versions match this filter.",
+  "ide_sdk_manager.no_workspace_default": "No workspace default selected (uses global default).",
+  "ide_sdk_manager.open_workspace_to_set": "Open a workspace to set workspace SDK",
+  "ide_sdk_manager.option_custom_folder": "Custom Folder…",
+  "@ide_sdk_manager.option_custom_folder": {
+    "description": "Dart SDK source option: a folder the user picks"
+  },
+  "ide_sdk_manager.option_lumide_managed": "Lumide Managed",
+  "@ide_sdk_manager.option_lumide_managed": {
+    "description": "Dart SDK source option: a Dart that Lumide installs"
+  },
+  "ide_sdk_manager.option_system": "System / External",
+  "@ide_sdk_manager.option_system": {
+    "description": "Dart SDK source option: the Dart on the system PATH or a version manager"
+  },
+  "ide_sdk_manager.overridden": "Overridden",
+  "ide_sdk_manager.override_tooltip": "This workspace overrides the User SDK configuration.",
+  "ide_sdk_manager.path_copied": "Path copied to clipboard",
+  "ide_sdk_manager.refresh": "Refresh",
+  "ide_sdk_manager.refreshing": "Refreshing...",
+  "ide_sdk_manager.release_date": "{month, select, jan {Jan} feb {Feb} mar {Mar} apr {Apr} may {May} jun {Jun} jul {Jul} aug {Aug} sep {Sep} oct {Oct} nov {Nov} other {Dec}} {day}, {year}",
+  "@ide_sdk_manager.release_date": {
+    "description": "A release's date, short. {month} is jan to dec"
+  },
+  "ide_sdk_manager.restart_analyzer": "Restart analyzer",
+  "@ide_sdk_manager.restart_analyzer": {
+    "description": "Button"
+  },
+  "ide_sdk_manager.restart_analyzer_message": "Dart SDK configuration changed. Restart analyzer to apply changes.",
+  "ide_sdk_manager.reveal_in_file_manager": "Reveal in file manager",
+  "ide_sdk_manager.scope_user": "User",
+  "@ide_sdk_manager.scope_user": {
+    "description": "Tab: the settings scope that applies to every workspace"
+  },
+  "ide_sdk_manager.scope_user_tooltip": "SDK defaults used across all workspaces.",
+  "ide_sdk_manager.scope_workspace": "Workspace ({name})",
+  "@ide_sdk_manager.scope_workspace": {
+    "description": "Tab. {name} is the workspace's name"
+  },
+  "ide_sdk_manager.scope_workspace_folders_tooltip": "SDK defaults used only for {name}. Each workspace folder can use its own SDKs.",
+  "@ide_sdk_manager.scope_workspace_folders_tooltip": {
+    "description": "{name} is the workspace's name"
+  },
+  "ide_sdk_manager.scope_workspace_tooltip": "SDK defaults used only for {name}.",
+  "@ide_sdk_manager.scope_workspace_tooltip": {
+    "description": "{name} is the workspace's name"
+  },
+  "ide_sdk_manager.sdk": "SDK",
+  "@ide_sdk_manager.sdk": {
+    "description": "Stands in for the SDK's name when no provider is selected"
+  },
+  "ide_sdk_manager.section_title": "{title} ({count})",
+  "@ide_sdk_manager.section_title": {
+    "description": "Section heading, such as Installed (3)"
+  },
+  "ide_sdk_manager.section_title_filtered": "{title} ({count} of {total})",
+  "@ide_sdk_manager.section_title_filtered": {
+    "description": "Section heading while filtering, such as Available (2 of 10)"
+  },
+  "ide_sdk_manager.select_custom_folder": "Select Custom SDK Folder",
+  "@ide_sdk_manager.select_custom_folder": {
+    "description": "Title of the system folder picker"
+  },
+  "ide_sdk_manager.select_dart_folder": "Select Dart SDK Folder",
+  "@ide_sdk_manager.select_dart_folder": {
+    "description": "Title of the system folder picker"
+  },
+  "ide_sdk_manager.select_folder": "Select Folder",
+  "ide_sdk_manager.selected": "Selected",
+  "ide_sdk_manager.selected_sdk_restart": "Selected SDK: {source}. Restart the analyzer to apply it.",
+  "@ide_sdk_manager.selected_sdk_restart": {
+    "description": "{source} is where the SDK comes from, such as System Dart"
+  },
+  "ide_sdk_manager.set_global": "Click to set as global SDK",
+  "ide_sdk_manager.set_workspace": "Click to set as workspace SDK",
+  "ide_sdk_manager.source_custom": "Custom {sdk}",
+  "@ide_sdk_manager.source_custom": {
+    "description": "{sdk} is the SDK's name, such as Dart"
+  },
+  "ide_sdk_manager.source_lumide_managed": "Lumide-managed {sdk}",
+  "@ide_sdk_manager.source_lumide_managed": {
+    "description": "{sdk} is the SDK's name, such as Dart"
+  },
+  "ide_sdk_manager.source_manager": "{manager} {sdk}",
+  "@ide_sdk_manager.source_manager": {
+    "description": "{manager} is a version manager such as FVM; {sdk} is the SDK's name, such as Dart"
+  },
+  "ide_sdk_manager.source_system": "System {sdk}",
+  "@ide_sdk_manager.source_system": {
+    "description": "{sdk} is the SDK's name, such as Dart"
+  },
+  "ide_sdk_manager.source_system_manager": "{sdk} ({manager})",
+  "@ide_sdk_manager.source_system_manager": {
+    "description": "{sdk} is the SDK's name; {manager} the tool that installed it"
+  },
+  "ide_sdk_manager.status_cancelled": "Cancelled",
+  "ide_sdk_manager.status_downloading": "Downloading…",
+  "ide_sdk_manager.status_extracting": "Extracting…",
+  "ide_sdk_manager.status_failed": "Failed",
+  "ide_sdk_manager.status_finalizing": "Finalizing…",
+  "ide_sdk_manager.status_preparing": "Preparing installation…",
+  "ide_sdk_manager.status_validating": "Validating…",
+  "ide_sdk_manager.stop": "Stop",
+  "@ide_sdk_manager.stop": {
+    "description": "Button stopping the Dart download"
+  },
+  "ide_sdk_manager.uninstall": "Uninstall SDK",
+  "ide_sdk_manager.use_automatic": "Use automatic",
+  "ide_sdk_manager.use_for_workspace": "Use for workspace",
+  "ide_sdk_manager.use_global_default": "Use global default",
+  "ide_sdk_manager.use_user_source": "Use User Dart source",
+  "@ide_sdk_manager.use_user_source": {
+    "description": "Tooltip: drop the workspace's choice and use the one from User settings"
+  },
+  "ide_sdk_manager.validation_invalid": "Invalid",
+  "ide_sdk_manager.validation_unavailable": "Unavailable",
+  "ide_sdk_manager.validation_warning": "Warning",
+  "ide_sdk_manager.workspace_overrides": "{workspace} overrides the User SDK configuration.",
+  "@ide_sdk_manager.workspace_overrides": {
+    "description": "{workspace} is the workspace folder's name. User is the settings scope"
+  }
+}

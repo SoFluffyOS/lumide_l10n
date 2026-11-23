@@ -1,0 +1,107 @@
+{
+  "ide_settings_git.add_provider": "Add Provider",
+  "ide_settings_git.add_provider_title": "Add Git Hosting Provider",
+  "@ide_settings_git.add_provider_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_git.available_tokens": "Available tokens: {tokens}",
+  "@ide_settings_git.available_tokens": {
+    "description": "{tokens} is a list of template placeholders, such as baseUrl and host in braces"
+  },
+  "ide_settings_git.avatars": "Git Avatars",
+  "@ide_settings_git.avatars": {
+    "description": "Settings section header"
+  },
+  "ide_settings_git.avatars_description": "Configure author avatar display in blame popups and commit inspectors.",
+  "ide_settings_git.base_url_required": "Base URL is required",
+  "ide_settings_git.blame_diff_hunk": "Hunk with Context",
+  "@ide_settings_git.blame_diff_hunk": {
+    "description": "How a blame popup shows the line change"
+  },
+  "ide_settings_git.blame_diff_line": "Line Only (Default)",
+  "@ide_settings_git.blame_diff_line": {
+    "description": "How a blame popup shows the line change"
+  },
+  "ide_settings_git.custom_provider": "Custom Git Provider",
+  "@ide_settings_git.custom_provider": {
+    "description": "Default name of a custom Git hosting provider"
+  },
+  "ide_settings_git.date_absolute": "Date and Time (Default)",
+  "@ide_settings_git.date_absolute": {
+    "description": "How commit dates show"
+  },
+  "ide_settings_git.date_relative": "Relative",
+  "@ide_settings_git.date_relative": {
+    "description": "How commit dates show, such as 2 days ago"
+  },
+  "ide_settings_git.delete_provider": "Delete provider",
+  "ide_settings_git.diff_and_inspector": "Diff & Commit Inspector",
+  "@ide_settings_git.diff_and_inspector": {
+    "description": "Settings section header"
+  },
+  "ide_settings_git.diff_combined": "Combined Diff (Default)",
+  "@ide_settings_git.diff_combined": {
+    "description": "How diffs show"
+  },
+  "ide_settings_git.diff_side_by_side": "Side-by-Side",
+  "@ide_settings_git.diff_side_by_side": {
+    "description": "How diffs show"
+  },
+  "ide_settings_git.edit_provider": "Edit provider",
+  "ide_settings_git.edit_provider_title": "Edit Git Hosting Provider",
+  "@ide_settings_git.edit_provider_title": {
+    "description": "Dialog title"
+  },
+  "ide_settings_git.empty_description": "Public providers (GitHub, GitLab, Bitbucket, Azure DevOps, SourceHut) are automatically supported.",
+  "ide_settings_git.empty_title": "No custom providers configured",
+  "ide_settings_git.field_base_url": "Base URL",
+  "@ide_settings_git.field_base_url": {
+    "description": "Field label"
+  },
+  "ide_settings_git.field_commit_template": "Commit URL Template (Optional)",
+  "@ide_settings_git.field_commit_template": {
+    "description": "Field label"
+  },
+  "ide_settings_git.field_file_template": "File URL Template (Optional)",
+  "@ide_settings_git.field_file_template": {
+    "description": "Field label"
+  },
+  "ide_settings_git.field_name": "Display Name",
+  "@ide_settings_git.field_name": {
+    "description": "Field label"
+  },
+  "ide_settings_git.field_name_hint": "e.g. My Company GitLab",
+  "ide_settings_git.field_platform": "Provider Platform",
+  "@ide_settings_git.field_platform": {
+    "description": "Field label"
+  },
+  "ide_settings_git.gravatar_initials": "404 (Initials Only)",
+  "@ide_settings_git.gravatar_initials": {
+    "description": "Gravatar default image style"
+  },
+  "ide_settings_git.gravatar_mystery_person": "Mystery Person (mp)",
+  "@ide_settings_git.gravatar_mystery_person": {
+    "description": "Gravatar default image style"
+  },
+  "ide_settings_git.hosting_providers": "Git Hosting Providers",
+  "@ide_settings_git.hosting_providers": {
+    "description": "Settings section header"
+  },
+  "ide_settings_git.hosting_providers_description": "Configure self-hosted or custom Git hosting services (e.g. GitHub Enterprise, GitLab Self-Managed) for opening commits and permalinks in your browser.",
+  "ide_settings_git.inline_blame": "Inline Blame",
+  "@ide_settings_git.inline_blame": {
+    "description": "Settings section header"
+  },
+  "ide_settings_git.inspector_dialog": "Dialog (Default)",
+  "@ide_settings_git.inspector_dialog": {
+    "description": "Where the commit inspector opens"
+  },
+  "ide_settings_git.inspector_tab": "Tab Pane",
+  "@ide_settings_git.inspector_tab": {
+    "description": "Where the commit inspector opens"
+  },
+  "ide_settings_git.invalid_url": "Enter a valid URL (e.g. https://git.example.com)",
+  "ide_settings_git.name_required": "Provider name is required",
+  "ide_settings_git.provider_dialog_description": "Configure custom or self-hosted Git providers for commit permalinks and browser integrations.",
+  "ide_settings_git.save_changes": "Save Changes"
+}

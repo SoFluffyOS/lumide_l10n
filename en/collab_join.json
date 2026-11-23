@@ -1,0 +1,68 @@
+{
+  "collab_join.back": "Back",
+  "collab_join.cancel": "Cancel",
+  "collab_join.cannot_join": "Cannot join {host}: {error}",
+  "collab_join.cannot_reach_relay": "Cannot reach the relay: {error}",
+  "collab_join.close": "Close",
+  "collab_join.close_window": "Close Window",
+  "collab_join.failed": "The join did not work.",
+  "collab_join.host_mismatch": "Someone other than the host you were invited to answered at {address}. Ask for a new invite link.",
+  "collab_join.intro": "Paste the invite link someone sent you, or pick someone sharing on your network. The host lets you in.",
+  "collab_join.join": "Join",
+  "@collab_join.join": {
+    "description": "Button: joins the pasted invite link"
+  },
+  "collab_join.join_hover": "Join",
+  "@collab_join.join_hover": {
+    "description": "Shown on a nearby host's row when the pointer is over it"
+  },
+  "collab_join.joining": "Joining {host}.",
+  "@collab_join.joining": {
+    "description": "{host} is the host's name or network address"
+  },
+  "collab_join.leave_message": "Your edits are already with the host. This window closes; you can join again with the invite link.",
+  "collab_join.leave_title": "Leave {host}?",
+  "@collab_join.leave_title": {
+    "description": "Confirm dialog title. {host} is the shared session's name"
+  },
+  "collab_join.left_message": "{reason} Your edits are with the host. Close this window? If you stay, its files are read only.",
+  "@collab_join.left_message": {
+    "description": "{reason} is why the session ended, as the host sent it"
+  },
+  "collab_join.left_title": "Left {host}",
+  "collab_join.link_hint": "https://join.lumide.dev/#… or lumide://…",
+  "@collab_join.link_hint": {
+    "description": "Text field hint: two kinds of invite link. Keep the addresses as they are"
+  },
+  "collab_join.look_again": "Look again",
+  "@collab_join.look_again": {
+    "description": "Tooltip: looks for people sharing on the network again"
+  },
+  "collab_join.looking": "Looking for people sharing…",
+  "collab_join.no_invitation": "{host} did not send an invitation.",
+  "collab_join.no_one_sharing": "No one is sharing on your network right now.",
+  "collab_join.not_an_invite_link": "This lumide:// link is not an invite to a shared workspace.",
+  "collab_join.not_invite": "That is not an invite link. Paste the link the host sent you.",
+  "collab_join.not_let_in": "{host} did not let you in: {reason}",
+  "@collab_join.not_let_in": {
+    "description": "{reason} comes from the host as it is"
+  },
+  "collab_join.not_your_relay": "This link asks you to sign in with GitHub through {address}, which is not your relay. Your GitHub sign-in is only sent to the relay you set. Use this relay only if you trust whoever runs it.",
+  "collab_join.on_your_network": "On Your Network",
+  "@collab_join.on_your_network": {
+    "description": "Section heading above people sharing on the local network"
+  },
+  "collab_join.pairing_check": "Check that {host} sees this same code, then wait for them to let you in.",
+  "collab_join.reaching": "Reaching {host}…",
+  "collab_join.saved_copies": "{count, plural, one {Saved a copy of your changes in {folder}.} other {Saved copies of # files in {folder}.}}",
+  "collab_join.sign_in_to_join": "Sign in with GitHub to join through the relay.",
+  "collab_join.signing_in": "Signing in with GitHub to go through the relay. Enter the code on the page that opened; it is on your clipboard.",
+  "collab_join.stay": "Stay",
+  "collab_join.the_host": "the host",
+  "@collab_join.the_host": {
+    "description": "Stands in for {host} when the host's name is not known"
+  },
+  "collab_join.title": "Join a Session",
+  "collab_join.use_relay_and_join": "Use This Relay and Join",
+  "collab_join.waiting": "Waiting for {host} to let you in…"
+}

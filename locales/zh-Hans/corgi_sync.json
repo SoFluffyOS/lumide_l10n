@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "",
+  "corgi_sync.fetch_failed": "",
+  "corgi_sync.fetching": "",
+  "corgi_sync.force_push_complete": "",
+  "corgi_sync.force_push_failed": "",
+  "corgi_sync.force_push_message": "",
+  "corgi_sync.force_push_title": "",
+  "corgi_sync.force_pushing": "",
+  "corgi_sync.pull_complete": "",
+  "corgi_sync.pull_failed": "",
+  "corgi_sync.pull_rebase": "",
+  "corgi_sync.pull_rebase_complete": "",
+  "corgi_sync.pull_rebase_failed": "",
+  "corgi_sync.pull_rebase_message": "",
+  "corgi_sync.pull_rebase_title": "",
+  "corgi_sync.pulling": "",
+  "corgi_sync.pulling_rebase": "",
+  "corgi_sync.push_complete": "",
+  "corgi_sync.push_failed": "",
+  "corgi_sync.pushing": "",
+  "corgi_sync.refreshing": ""
+}

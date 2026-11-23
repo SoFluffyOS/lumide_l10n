@@ -1,0 +1,25 @@
+{
+  "acp_plan.copy_plan": "Copy Plan",
+  "acp_plan.done_count": "{done} of {total} Done",
+  "@acp_plan.done_count": {
+    "description": "How many of the plan entries are done"
+  },
+  "acp_plan.high_priority": "High",
+  "@acp_plan.high_priority": {
+    "description": "A plan entry of high priority"
+  },
+  "acp_plan.kept_planning": "Kept Planning",
+  "acp_plan.open_plan": "Open Plan",
+  "acp_plan.plan": "Plan",
+  "@acp_plan.plan": {
+    "description": "Title of a plan to review (noun)"
+  },
+  "acp_plan.reply_or_comment": "Reply below to change the plan, or open it to comment.",
+  "acp_plan.reply_to_change": "Reply below to change the plan.",
+  "acp_plan.show_all": "Show All",
+  "acp_plan.show_less": "Show Less",
+  "acp_plan.work_plan": "Work Plan",
+  "@acp_plan.work_plan": {
+    "description": "Title of the plan an agent works through"
+  }
+}

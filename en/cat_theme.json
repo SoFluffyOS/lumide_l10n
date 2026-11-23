@@ -1,0 +1,89 @@
+{
+  "cat_theme.app_title": "CAT — Custom Appearance & Themes",
+  "@cat_theme.app_title": {
+    "description": "Window title of the theme editor. CAT is the tool's name"
+  },
+  "cat_theme.appearance": "Appearance",
+  "@cat_theme.appearance": {
+    "description": "Heading: whether the theme is dark or light"
+  },
+  "cat_theme.appearance_message": "Changes the theme type while keeping your current colors.",
+  "cat_theme.base_theme_message": "Choose a preset to replace your palette and set its appearance:",
+  "cat_theme.base_theme_title": "Base Theme",
+  "cat_theme.bold_token": "Bold {token}",
+  "@cat_theme.bold_token": {
+    "description": "Button: toggles bold on a syntax token. {token} is its id, such as keyword"
+  },
+  "cat_theme.close": "Close",
+  "cat_theme.color_format_error": "Use #RGB, #RRGGBB, or #AARRGGBB.",
+  "cat_theme.dark_presets": "Dark presets",
+  "cat_theme.dark_theme": "Dark theme",
+  "cat_theme.discard_invalid_edits": "Discard invalid edits",
+  "cat_theme.dismiss": "Dismiss",
+  "@cat_theme.dismiss": {
+    "description": "Screen reader label of the area behind a dialog"
+  },
+  "cat_theme.done": "Done",
+  "cat_theme.export_canceled": "Export canceled.",
+  "cat_theme.export_plugin": "Export plugin",
+  "@cat_theme.export_plugin": {
+    "description": "Button: exports the theme as a Lumide plugin"
+  },
+  "cat_theme.export_ready": "Export ready: {filename}",
+  "cat_theme.filter_hint": "Filter by token or hex color...",
+  "cat_theme.fix_files_before_export": "Fix the plugin files before exporting: {error}",
+  "cat_theme.fix_files_to_edit": "Fix the plugin files to resume sidebar editing.",
+  "cat_theme.interface_tab": "Interface",
+  "@cat_theme.interface_tab": {
+    "description": "Tab listing the editor's interface colors"
+  },
+  "cat_theme.italic_token": "Italic {token}",
+  "@cat_theme.italic_token": {
+    "description": "Button: toggles italic on a syntax token. {token} is its id"
+  },
+  "cat_theme.light_presets": "Light presets",
+  "cat_theme.light_theme": "Light theme",
+  "cat_theme.match_count": "{matching} of {total} {kind, select, tokens {tokens} other {colors}}",
+  "@cat_theme.match_count": {
+    "description": "Theme palette: how many of the listed syntax tokens or interface colors match the filter"
+  },
+  "cat_theme.name_required": "Give your theme a name before exporting.",
+  "cat_theme.no_changed_colors": "No changed interface colors.",
+  "cat_theme.no_changed_tokens": "No changed syntax tokens.",
+  "cat_theme.no_matching_colors": "No matching colors. Try another filter.",
+  "cat_theme.no_matching_tokens": "No matching tokens. Try another filter.",
+  "cat_theme.operation_failed": "Could not complete the operation: {error}",
+  "cat_theme.redo": "Redo",
+  "cat_theme.rename_title": "Rename Theme",
+  "cat_theme.reset_to_base": "Reset {key} to base theme",
+  "@cat_theme.reset_to_base": {
+    "description": "Button: {key} is a color or token id, such as editor.background"
+  },
+  "cat_theme.save_json": "Save JSON",
+  "@cat_theme.save_json": {
+    "description": "Button: saves the theme as a JSON file"
+  },
+  "cat_theme.set_appearance": "Set appearance to {appearance, select, light {light} other {dark}}",
+  "@cat_theme.set_appearance": {
+    "description": "Screen reader label of the dark and light theme buttons"
+  },
+  "cat_theme.show_all_items": "Show all items",
+  "cat_theme.show_changed_items": "Show changed items",
+  "cat_theme.show_changed_only": "Show changed items only",
+  "cat_theme.status_hint": "Edit a color to preview it instantly. Save JSON or export a Lumide theme plugin to keep your work.",
+  "cat_theme.syntax_tab": "Syntax",
+  "@cat_theme.syntax_tab": {
+    "description": "Tab listing the syntax token colors"
+  },
+  "cat_theme.theme_name": "Theme name",
+  "cat_theme.toggle_preview": "Toggle Preview",
+  "@cat_theme.toggle_preview": {
+    "description": "Button: shows or hides each syntax token in its own color"
+  },
+  "cat_theme.underline_token": "Underline {token}",
+  "@cat_theme.underline_token": {
+    "description": "Button: toggles underline on a syntax token. {token} is its id"
+  },
+  "cat_theme.undo": "Undo",
+  "cat_theme.working": "Working…"
+}

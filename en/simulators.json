@@ -1,0 +1,143 @@
+{
+  "simulators.appearance_failed": "The appearance did not change",
+  "simulators.biometric_enroll": "Enroll",
+  "simulators.biometric_failed": "Face ID and Touch ID did not take it",
+  "simulators.biometric_match": "Matching Face or Finger",
+  "simulators.biometric_no_match": "Non-matching Face or Finger",
+  "simulators.biometric_unenroll": "Unenroll",
+  "simulators.boot_device": "Boot {device}",
+  "simulators.booted": "Booted",
+  "@simulators.booted": {
+    "description": "A simulator's state: running"
+  },
+  "simulators.booting": "Booting {device}…",
+  "simulators.button_app_switcher": "App Switcher",
+  "simulators.button_fold": "Fold",
+  "simulators.button_home": "Home",
+  "@simulators.button_home": {
+    "description": "A device's Home button"
+  },
+  "simulators.button_keyboard": "Software Keyboard",
+  "simulators.button_lock": "Lock",
+  "@simulators.button_lock": {
+    "description": "A device's side button, locking it"
+  },
+  "simulators.button_rotate_left": "Rotate Left",
+  "simulators.button_rotate_right": "Rotate Right",
+  "simulators.button_unfold": "Unfold",
+  "simulators.button_volume_down": "Volume Down",
+  "simulators.button_volume_up": "Volume Up",
+  "simulators.cannot_list_kinds": "Could not list what Xcode can simulate: {error}",
+  "simulators.connecting": "Connecting…",
+  "simulators.connecting_to": "Connecting to {device}…",
+  "simulators.copy_udid": "Copy UDID",
+  "simulators.could_not_delete": "Could not delete {device}",
+  "simulators.could_not_erase": "Could not erase {device}",
+  "simulators.could_not_make": "Could not make {device}: {error}",
+  "simulators.could_not_restart": "Could not restart {device}",
+  "simulators.could_not_restore": "Could not restore {device}",
+  "simulators.could_not_shut_down": "Could not shut {device} down",
+  "simulators.could_not_slim": "Could not slim {device}",
+  "simulators.create": "Create",
+  "simulators.delete": "Delete",
+  "simulators.delete_menu": "Delete…",
+  "simulators.delete_message": "The simulator, its apps and their data go for good.",
+  "simulators.delete_title": "Delete {device}?",
+  "simulators.erase": "Erase",
+  "simulators.erase_all": "Erase All Content and Settings…",
+  "simulators.erase_message": "Its apps, their data and its settings go, and it shuts down.",
+  "simulators.erase_title": "Erase {device}?",
+  "simulators.face_id": "Face ID and Touch ID",
+  "simulators.face_id_matching": "Face ID and Touch ID: Matching",
+  "simulators.failed_with_error": "{failure}: {error}",
+  "@simulators.failed_with_error": {
+    "description": "{failure} is what went wrong, such as No screenshot; {error} is the reason"
+  },
+  "simulators.filter_hint": "Filter simulators...",
+  "simulators.helper_did_not_listen": "The simulator helper did not listen.",
+  "simulators.helper_did_not_start": "The simulator helper did not start.",
+  "simulators.helper_stopped": "The simulator helper stopped.",
+  "simulators.helper_stopped_error": "The simulator helper stopped: {error}",
+  "simulators.in_all": "In all: {size}",
+  "@simulators.in_all": {
+    "description": "The memory all simulators use, such as In all: 3.2 GB"
+  },
+  "simulators.is_shut_down": "{device} is shut down.",
+  "simulators.looking": "Looking for simulators…",
+  "simulators.looking_for": "Looking for {device}…",
+  "simulators.measuring": "Measuring…",
+  "@simulators.measuring": {
+    "description": "While a simulator's memory use is read"
+  },
+  "simulators.more": "More",
+  "simulators.name": "Name",
+  "simulators.new_simulator": "New Simulator",
+  "simulators.no_longer_here": "{device} is no longer one of this Mac's simulators.",
+  "simulators.no_match": "No simulator by that name.",
+  "simulators.no_runtime": "No iOS runtime is installed. Add one in Xcode: Settings, Components.",
+  "simulators.no_screenshot": "No screenshot",
+  "simulators.no_xcode": "The iOS Simulator needs Xcode. Install it from the App Store, or select it with `sudo xcode-select -s /Applications/Xcode.app`.",
+  "simulators.none_yet": "No iOS simulators yet.",
+  "simulators.none_yet_add_one": "No iOS simulators yet. Add one in Xcode: Window, Devices and Simulators.",
+  "simulators.not_available": "The simulators are not available: {error}",
+  "simulators.open": "Open",
+  "@simulators.open": {
+    "description": "Menu item: opens a simulator in a frame"
+  },
+  "simulators.open_device": "Open {device}",
+  "simulators.open_in_simulator": "Open in Simulator",
+  "simulators.plugin_description": "Shows this Mac's iOS Simulator devices in a frame, with touch and keys, without the Simulator app.",
+  "simulators.refresh": "Refresh",
+  "simulators.restart": "Restart",
+  "simulators.restoring": "Restoring {device}…",
+  "simulators.running": "Running",
+  "simulators.saved_to_desktop": "Saved {name} to the Desktop.",
+  "simulators.screenshot": "Screenshot",
+  "simulators.section_title": "Simulators",
+  "simulators.select_device_kind": "Select a kind of device",
+  "simulators.select_runtime": "Select a runtime for {device}",
+  "@simulators.select_runtime": {
+    "description": "{device} is a kind of device, such as iPhone 17"
+  },
+  "simulators.select_to_open": "Select a simulator to open",
+  "simulators.show_device": "Show {device}",
+  "simulators.show_in_finder": "Show in Finder",
+  "simulators.show_menu": "Show",
+  "@simulators.show_menu": {
+    "description": "Menu item: shows a simulator already open"
+  },
+  "simulators.showing": "Showing",
+  "@simulators.showing": {
+    "description": "A simulator's state: shown in a frame"
+  },
+  "simulators.shut_down": "Shut Down",
+  "@simulators.shut_down": {
+    "description": "Button and menu item: turns the simulator off"
+  },
+  "simulators.shut_down_message": "Closing its frame shuts the simulator down, and the apps on it stop.",
+  "simulators.shut_down_state": "Shut down",
+  "@simulators.shut_down_state": {
+    "description": "A simulator's state: not running"
+  },
+  "simulators.shut_down_title": "Shut Down {device}?",
+  "simulators.simulator_did_not_change": "The simulator did not change",
+  "simulators.simulator_did_not_open": "Simulator did not open",
+  "@simulators.simulator_did_not_open": {
+    "description": "Simulator is Apple's Simulator app"
+  },
+  "simulators.slim": "Slim This Sim",
+  "@simulators.slim": {
+    "description": "Menu item: turns off a simulator's background services to save memory"
+  },
+  "simulators.slim_needs": "Needs iOS 18.5 or later.",
+  "simulators.slim_tooltip": "Turns off background services this simulator rarely needs, such as Siri, widgets, iCloud, the App Store and push, Mail and Photos analysis, taking its memory from about 4 GB to about 1 GB. It restarts the simulator, which stays slim, in Simulator too, until you turn this off.",
+  "simulators.slimming": "Slimming {device}…",
+  "simulators.starting": "Starting…",
+  "simulators.state_slim": "{state} · Slim",
+  "@simulators.state_slim": {
+    "description": "{state} is Booted, Shut down and the like; Slim means its background services are off"
+  },
+  "simulators.toggle_appearance": "Toggle Appearance",
+  "simulators.was_shut_down": "{device} was shut down.",
+  "simulators.working": "Working…"
+}

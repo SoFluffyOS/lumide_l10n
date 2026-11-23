@@ -1,0 +1,58 @@
+{
+  "ide_ai_completion.ai_header": "AI: {name}",
+  "@ide_ai_completion.ai_header": {
+    "description": "Menu header naming the active AI provider"
+  },
+  "ide_ai_completion.authenticated": "I have authenticated",
+  "@ide_ai_completion.authenticated": {
+    "description": "Sign-in dialog button, pressed after signing in in the browser"
+  },
+  "ide_ai_completion.install_more": "Install More Providers…",
+  "ide_ai_completion.mode_eager_tooltip": "Shows predictions as you type",
+  "ide_ai_completion.mode_subtle_tooltip": "Shows predictions while you hold {key}",
+  "@ide_ai_completion.mode_subtle_tooltip": {
+    "description": "{key} is a key name, such as Alt"
+  },
+  "ide_ai_completion.no_providers": "No providers registered",
+  "ide_ai_completion.none": "None",
+  "@ide_ai_completion.none": {
+    "description": "The AI provider choice that turns predictions off"
+  },
+  "ide_ai_completion.prediction_mode": "Prediction Mode",
+  "ide_ai_completion.provider_tooltip": "AI Provider: {name}",
+  "@ide_ai_completion.provider_tooltip": {
+    "description": "Status bar tooltip. {name} is the AI completion provider, such as Copilot"
+  },
+  "ide_ai_completion.providers": "Providers",
+  "ide_ai_completion.remove_preview": "Remove {text}",
+  "@ide_ai_completion.remove_preview": {
+    "description": "Preview of a predicted edit that deletes {text}, a line of code"
+  },
+  "ide_ai_completion.resume": "Resume Predictions ({minutes} min left)",
+  "ide_ai_completion.retry_connection": "Retry Connection",
+  "ide_ai_completion.sign_in_failed": "Failed to start sign in flow: {error}",
+  "ide_ai_completion.sign_in_menu": "Sign In...",
+  "ide_ai_completion.sign_in_title": "Sign in to {name}",
+  "ide_ai_completion.sign_out": "Sign Out",
+  "ide_ai_completion.sign_out_failed": "Failed to sign out: {error}",
+  "ide_ai_completion.signed_in": "Successfully signed in to {name}",
+  "ide_ai_completion.signed_out": "Successfully signed out of {name}",
+  "ide_ai_completion.snooze_hour": "Snooze for 1 Hour",
+  "ide_ai_completion.status_error": "Error",
+  "ide_ai_completion.status_initializing": "Initializing…",
+  "ide_ai_completion.status_not_authorized": "Not Authorized",
+  "ide_ai_completion.status_of": "{name}: {status}",
+  "@ide_ai_completion.status_of": {
+    "description": "{name} is the provider, {status} its status, such as Ready"
+  },
+  "ide_ai_completion.status_ready": "Ready",
+  "ide_ai_completion.status_sign_in_required": "Sign In Required",
+  "ide_ai_completion.status_sign_in_required_tooltip": "Sign in required",
+  "ide_ai_completion.status_snoozed": "Snoozed",
+  "ide_ai_completion.turn_off_for": "Turn Off for {language}",
+  "ide_ai_completion.turn_on_for": "Turn On for {language}",
+  "@ide_ai_completion.turn_on_for": {
+    "description": "Turns AI predictions on for a language, such as Dart"
+  },
+  "ide_ai_completion.waiting_for_activation": "Waiting for activation..."
+}

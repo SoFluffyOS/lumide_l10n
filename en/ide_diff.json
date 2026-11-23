@@ -1,0 +1,45 @@
+{
+  "ide_diff.binary_data": "The selected file contains binary data.",
+  "ide_diff.binary_not_comparable": "Binary files cannot be compared as text.",
+  "ide_diff.choose_side_file": "Choose {side} file",
+  "ide_diff.comparing": "Comparing…",
+  "ide_diff.copied_patch": "Copied patch to clipboard",
+  "ide_diff.copy_as_patch": "Copy as Patch",
+  "ide_diff.fills_left": "fills left",
+  "@ide_diff.fills_left": {
+    "description": "Compare menu: what choosing this open Diff pane does"
+  },
+  "ide_diff.fills_right": "fills right",
+  "ide_diff.format_json": "Format JSON",
+  "ide_diff.format_json_sort_keys": "Format JSON, Sort Keys",
+  "ide_diff.left": "Left",
+  "ide_diff.next_change": "Next Change",
+  "ide_diff.no_differences": "No differences",
+  "ide_diff.no_readable_data": "The selected file does not provide readable data.",
+  "ide_diff.previous_change": "Previous Change",
+  "ide_diff.replaces_right": "replaces right",
+  "ide_diff.right": "Right",
+  "ide_diff.source_choose": "{side}: Choose File",
+  "ide_diff.source_named": "{side}: {name}",
+  "ide_diff.summary": "{count, plural, one {# change · +{added} −{removed}} other {# changes · +{added} −{removed}}}",
+  "@ide_diff.summary": {
+    "description": "Diff header: how many changes, and the lines added and removed"
+  },
+  "ide_diff.swap_sides": "Swap Sides",
+  "ide_diff.title": "Diff",
+  "@ide_diff.title": {
+    "description": "Tab title of a Diff pane whose sides have no names (noun)"
+  },
+  "ide_diff.title_sides": "{original} ↔ {modified}",
+  "@ide_diff.title_sides": {
+    "description": "Tab title: where each side's text came from"
+  },
+  "ide_diff.too_large": "Text comparison files are limited to {size} MiB.",
+  "@ide_diff.too_large": {
+    "description": "{size} is a number such as 10.0"
+  },
+  "ide_diff.with_shortcut": "{label} ({shortcut})",
+  "@ide_diff.with_shortcut": {
+    "description": "Tooltip: a command's name and its keys"
+  }
+}

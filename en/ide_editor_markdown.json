@@ -1,0 +1,41 @@
+{
+  "ide_editor_markdown.bold": "Bold",
+  "ide_editor_markdown.bulleted_list": "Bulleted List",
+  "ide_editor_markdown.code_block": "Code Block",
+  "ide_editor_markdown.format": "Format",
+  "@ide_editor_markdown.format": {
+    "description": "Markdown header: menu of the formatting buttons that don't fit (noun)"
+  },
+  "ide_editor_markdown.heading": "Heading",
+  "ide_editor_markdown.heading1": "Heading 1",
+  "ide_editor_markdown.heading2": "Heading 2",
+  "ide_editor_markdown.heading3": "Heading 3",
+  "ide_editor_markdown.heading4": "Heading 4",
+  "ide_editor_markdown.heading5": "Heading 5",
+  "ide_editor_markdown.heading6": "Heading 6",
+  "ide_editor_markdown.highlight_block": "Highlight block at cursor",
+  "ide_editor_markdown.horizontal_rule": "Horizontal Rule",
+  "ide_editor_markdown.image": "Image",
+  "ide_editor_markdown.inline_code": "Inline Code",
+  "ide_editor_markdown.insert": "Insert",
+  "@ide_editor_markdown.insert": {
+    "description": "Markdown header: menu of blocks to insert (verb)"
+  },
+  "ide_editor_markdown.italic": "Italic",
+  "ide_editor_markdown.link": "Link",
+  "ide_editor_markdown.list": "List",
+  "@ide_editor_markdown.list": {
+    "description": "Markdown header: menu of list styles (noun)"
+  },
+  "ide_editor_markdown.numbered_list": "Numbered List",
+  "ide_editor_markdown.paragraph": "Paragraph",
+  "ide_editor_markdown.quote": "Quote",
+  "ide_editor_markdown.stop_highlighting": "Stop highlighting",
+  "ide_editor_markdown.strikethrough": "Strikethrough",
+  "ide_editor_markdown.table": "Table",
+  "ide_editor_markdown.task_list": "Task List",
+  "ide_editor_markdown.with_shortcut": "{label} ({shortcut})",
+  "@ide_editor_markdown.with_shortcut": {
+    "description": "Tooltip: a command's name and its keys"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ide_recent_projects.dismiss": "Dismiss",
+  "@ide_recent_projects.dismiss": {
+    "description": "Screen reader label for the area around the Recent Projects dialog, which closes it"
+  },
+  "ide_recent_projects.empty": "No recent projects found.",
+  "ide_recent_projects.new_window_failed": "Failed to open new window: {error}",
+  "ide_recent_projects.new_window_unsupported": "New Window is not supported on this platform.",
+  "ide_recent_projects.remove": "Remove from Recent",
+  "@ide_recent_projects.remove": {
+    "description": "Tooltip on a recent project's remove button"
+  },
+  "ide_recent_projects.search_hint": "Search recent projects..."
+}

@@ -1,0 +1,377 @@
+{
+  "corgi_graph.action_failed": "{action, select, drop {Drop Failed} squash {Squash Failed} fixup {Fixup Failed} reword {Reword Failed} other {Drop Failed}}",
+  "@corgi_graph.action_failed": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.action_label": "{action, select, drop {Drop} squash {Squash} fixup {Fixup} reword {Reword} other {Drop}}",
+  "@corgi_graph.action_label": {
+    "description": "Button. {action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.added": "Added",
+  "@corgi_graph.added": {
+    "description": "Inspector file filter"
+  },
+  "corgi_graph.all_authors": "All Authors",
+  "corgi_graph.all_branches": "All Branches",
+  "corgi_graph.all_files": "All files",
+  "@corgi_graph.all_files": {
+    "description": "Inspector file filter"
+  },
+  "corgi_graph.all_time": "All time",
+  "corgi_graph.apply_stash": "Apply Stash",
+  "corgi_graph.back_esc": "Back (Esc)",
+  "@corgi_graph.back_esc": {
+    "description": "Tooltip. Keep the key name"
+  },
+  "corgi_graph.branch_name_label": "Branch name",
+  "corgi_graph.cant": "{action, select, drop {Can''t Drop} squash {Can''t Squash} fixup {Can''t Fixup} reword {Can''t Reword} other {Can''t Drop}}",
+  "@corgi_graph.cant": {
+    "description": "Dialog title. {action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.checking": "Checking {commits}…",
+  "@corgi_graph.checking": {
+    "description": "{commits} is a short hash or a count of commits"
+  },
+  "corgi_graph.checkout_commit": "Checkout commit",
+  "corgi_graph.cherry_pick": "Cherry-pick",
+  "@corgi_graph.cherry_pick": {
+    "description": "Menu item"
+  },
+  "corgi_graph.cherry_pick_count": "Cherry-pick {count} Commits",
+  "@corgi_graph.cherry_pick_count": {
+    "description": "Menu item on several commits"
+  },
+  "corgi_graph.chip_checked_out": "{name} (checked out)",
+  "@corgi_graph.chip_checked_out": {
+    "description": "Tooltip line"
+  },
+  "corgi_graph.chip_head": "HEAD (detached)",
+  "@corgi_graph.chip_head": {
+    "description": "Tooltip line"
+  },
+  "corgi_graph.chip_remote": "{name} (remote)",
+  "@corgi_graph.chip_remote": {
+    "description": "Tooltip line"
+  },
+  "corgi_graph.chip_stash": "{name} (stash)",
+  "@corgi_graph.chip_stash": {
+    "description": "Tooltip line"
+  },
+  "corgi_graph.chip_tag": "{name} (tag)",
+  "@corgi_graph.chip_tag": {
+    "description": "Tooltip line"
+  },
+  "corgi_graph.choose_range": "Choose range...",
+  "corgi_graph.clear_date_filter": "Clear date filter",
+  "corgi_graph.close_esc": "Close (Esc)",
+  "@corgi_graph.close_esc": {
+    "description": "Tooltip. Keep the key name"
+  },
+  "corgi_graph.close_inspector": "Close Inspector (Esc)",
+  "@corgi_graph.close_inspector": {
+    "description": "Tooltip. Keep the key name"
+  },
+  "corgi_graph.column_author": "Author",
+  "@corgi_graph.column_author": {
+    "description": "Graph column header"
+  },
+  "corgi_graph.column_branch": "Branch / Tag",
+  "@corgi_graph.column_branch": {
+    "description": "Graph column header"
+  },
+  "corgi_graph.column_commit": "Commit",
+  "@corgi_graph.column_commit": {
+    "description": "Graph column header"
+  },
+  "corgi_graph.column_date": "Date",
+  "@corgi_graph.column_date": {
+    "description": "Graph column header"
+  },
+  "corgi_graph.column_description": "Description",
+  "@corgi_graph.column_description": {
+    "description": "Graph column header"
+  },
+  "corgi_graph.column_graph": "Graph",
+  "@corgi_graph.column_graph": {
+    "description": "Graph column header"
+  },
+  "corgi_graph.commit_changes": "Commit Changes",
+  "@corgi_graph.commit_changes": {
+    "description": "Diff pane title"
+  },
+  "corgi_graph.commit_count": "{count} commits",
+  "@corgi_graph.commit_count": {
+    "description": "How many commits a rewrite changes"
+  },
+  "corgi_graph.copied": "Copied {text}",
+  "@corgi_graph.copied": {
+    "description": "Notification. {text} is a commit hash"
+  },
+  "corgi_graph.copied_hashes": "Copied {count} commit hashes",
+  "@corgi_graph.copied_hashes": {
+    "description": "Notification"
+  },
+  "corgi_graph.copied_message": "Copied commit message",
+  "corgi_graph.copy_commit_hash": "Copy Commit Hash",
+  "corgi_graph.copy_email": "Copy email",
+  "corgi_graph.copy_hashes": "Copy {count} Commit Hashes",
+  "@corgi_graph.copy_hashes": {
+    "description": "Menu item on several commits"
+  },
+  "corgi_graph.copy_message": "Copy Message",
+  "@corgi_graph.copy_message": {
+    "description": "Menu item: copy the commit message"
+  },
+  "corgi_graph.copy_remote_url": "Copy remote URL",
+  "corgi_graph.copy_sha": "Copy {sha}",
+  "@corgi_graph.copy_sha": {
+    "description": "Tooltip on a commit hash"
+  },
+  "corgi_graph.copy_sha_tooltip": "Copy SHA",
+  "corgi_graph.create_branch_menu": "Create Branch...",
+  "corgi_graph.create_branch_title": "Create Branch",
+  "corgi_graph.create_tag_menu": "Create Tag...",
+  "corgi_graph.custom_range": "CUSTOM RANGE",
+  "@corgi_graph.custom_range": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_graph.date_range": "{from} - {to}",
+  "@corgi_graph.date_range": {
+    "description": "A date range in the date filter"
+  },
+  "corgi_graph.deleted": "Deleted",
+  "@corgi_graph.deleted": {
+    "description": "Inspector file filter"
+  },
+  "corgi_graph.disable_soft_wrap": "Disable Soft Wrap",
+  "corgi_graph.drop": "Drop",
+  "@corgi_graph.drop": {
+    "description": "Button: delete the stash"
+  },
+  "corgi_graph.drop_commit": "Drop Commit",
+  "@corgi_graph.drop_commit": {
+    "description": "Menu item"
+  },
+  "corgi_graph.drop_commits": "Drop {count} Commits",
+  "@corgi_graph.drop_commits": {
+    "description": "Menu item"
+  },
+  "corgi_graph.drop_stash_message": "This will permanently delete {stash}.",
+  "@corgi_graph.drop_stash_message": {
+    "description": "{stash} is a stash, such as stash@{0}"
+  },
+  "corgi_graph.drop_stash_title": "Drop Stash",
+  "corgi_graph.dropped": "Dropped {commits}",
+  "@corgi_graph.dropped": {
+    "description": "Notification. {commits} is a short hash or a count of commits"
+  },
+  "corgi_graph.enable_soft_wrap": "Enable Soft Wrap",
+  "corgi_graph.error_loading_diff": "Error loading diff: {error}",
+  "corgi_graph.filter_authors": "Filter Authors",
+  "corgi_graph.filter_authors_hint": "Filter authors…",
+  "corgi_graph.filter_branches": "Filter Branches",
+  "corgi_graph.filter_branches_hint": "Filter branches…",
+  "corgi_graph.filter_count": "{filter} ({count})",
+  "@corgi_graph.filter_count": {
+    "description": "A file filter and how many files it shows"
+  },
+  "corgi_graph.filter_dates": "Filter Dates",
+  "corgi_graph.filter_files": "Filter files",
+  "corgi_graph.find_commits": "Find Commits",
+  "@corgi_graph.find_commits": {
+    "description": "Hint of the graph search field"
+  },
+  "corgi_graph.fixed_up": "Fixed up {commits} into {target}",
+  "@corgi_graph.fixed_up": {
+    "description": "Notification. {target} is a short hash"
+  },
+  "corgi_graph.fixup_into_below": "{count, plural, =1 {Fixup into Commit Below} other {Fixup # Commits into Commit Below}}",
+  "@corgi_graph.fixup_into_below": {
+    "description": "Menu item"
+  },
+  "corgi_graph.go_to_head": "Go to HEAD",
+  "corgi_graph.head_not_shown": "HEAD is not in the shown history",
+  "corgi_graph.hide_branch": "Hide {branch}",
+  "@corgi_graph.hide_branch": {
+    "description": "Menu item"
+  },
+  "corgi_graph.highlight": "Highlight {branch}",
+  "@corgi_graph.highlight": {
+    "description": "Menu item"
+  },
+  "corgi_graph.historical_hunk": "Historical Hunk",
+  "@corgi_graph.historical_hunk": {
+    "description": "Tooltip on a hunk of a past commit"
+  },
+  "corgi_graph.last_30_days": "Last 30 days",
+  "corgi_graph.last_7_days": "Last 7 days",
+  "corgi_graph.last_90_days": "Last 90 days",
+  "corgi_graph.modified": "Modified",
+  "@corgi_graph.modified": {
+    "description": "Inspector file filter"
+  },
+  "corgi_graph.modified_files": "{count, plural, one {# modified file} other {# modified files}}",
+  "corgi_graph.next_match": "Next Match (⏎)",
+  "@corgi_graph.next_match": {
+    "description": "Tooltip. Keep the keys"
+  },
+  "corgi_graph.no_authors_match": "No authors match",
+  "corgi_graph.no_branches_match": "No branches match",
+  "corgi_graph.no_commits_subtitle": "Load a repository with commit history to populate the graph.",
+  "corgi_graph.no_commits_title": "No commits found",
+  "corgi_graph.no_file_changes": "No file changes",
+  "corgi_graph.no_match_subtitle": "Adjust or clear filters to see more history.",
+  "corgi_graph.no_match_title": "No commits match the current filters",
+  "corgi_graph.open_on_remote": "Open commit on remote",
+  "corgi_graph.pop_stash": "Pop Stash",
+  "corgi_graph.previous_commit": "Previous Commit",
+  "@corgi_graph.previous_commit": {
+    "description": "Diff pane title"
+  },
+  "corgi_graph.previous_match": "Previous Match (⇧⏎)",
+  "@corgi_graph.previous_match": {
+    "description": "Tooltip. Keep the keys"
+  },
+  "corgi_graph.pushed_commits_message": "This rewrites history already on {branches}. You will need to force push afterwards.",
+  "@corgi_graph.pushed_commits_message": {
+    "description": "{branches} is a list of branch names"
+  },
+  "corgi_graph.pushed_commits_title": "{action, select, drop {Drop Pushed Commits} squash {Squash Pushed Commits} fixup {Fixup Pushed Commits} reword {Reword Pushed Commits} other {Drop Pushed Commits}}",
+  "@corgi_graph.pushed_commits_title": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.quick_ranges": "QUICK RANGES",
+  "@corgi_graph.quick_ranges": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_graph.renamed": "Renamed or copied",
+  "@corgi_graph.renamed": {
+    "description": "Inspector file filter"
+  },
+  "corgi_graph.reset": "Reset",
+  "@corgi_graph.reset": {
+    "description": "Button"
+  },
+  "corgi_graph.reset_filters": "{count, plural, one {Reset # filter (Esc)} other {Reset # filters (Esc)}}",
+  "@corgi_graph.reset_filters": {
+    "description": "Tooltip. Keep the key name"
+  },
+  "corgi_graph.reset_hard": "Reset (Hard)",
+  "@corgi_graph.reset_hard": {
+    "description": "Menu item"
+  },
+  "corgi_graph.reset_hard_button": "Reset Hard",
+  "@corgi_graph.reset_hard_button": {
+    "description": "Button"
+  },
+  "corgi_graph.reset_hard_message": "WARNING: This will reset HEAD to {sha} and discard ALL changes.",
+  "corgi_graph.reset_hard_title": "Reset to Commit (Hard)",
+  "corgi_graph.reset_soft": "Reset (Soft)",
+  "@corgi_graph.reset_soft": {
+    "description": "Menu item"
+  },
+  "corgi_graph.reset_soft_message": "This will reset HEAD to {sha}. Changes will remain staged.",
+  "corgi_graph.reset_title": "Reset to Commit",
+  "corgi_graph.revert": "Revert",
+  "@corgi_graph.revert": {
+    "description": "Menu item"
+  },
+  "corgi_graph.revert_count": "Revert {count} Commits",
+  "@corgi_graph.revert_count": {
+    "description": "Menu item on several commits"
+  },
+  "corgi_graph.review_changes": "Review Changes",
+  "corgi_graph.reword_commit": "Reword Commit…",
+  "@corgi_graph.reword_commit": {
+    "description": "Menu item"
+  },
+  "corgi_graph.reword_failed": "Reword Failed",
+  "corgi_graph.reworded": "Reworded {commits}",
+  "@corgi_graph.reworded": {
+    "description": "Notification"
+  },
+  "corgi_graph.rewriting": "{action, select, drop {Dropping {commits}…} squash {Squashing {commits}…} fixup {Fixing up {commits}…} reword {Rewording {commits}…} other {Dropping {commits}…}}",
+  "@corgi_graph.rewriting": {
+    "description": "{action} is drop, squash, fixup or reword. {commits} is a short hash or a count of commits"
+  },
+  "corgi_graph.rule_adjacent": "{action, select, drop {Choose commits next to each other to drop them.} squash {Choose commits next to each other to squash them.} fixup {Choose commits next to each other to fix up them.} reword {Choose commits next to each other to reword them.} other {Choose commits next to each other to drop them.}}",
+  "@corgi_graph.rule_adjacent": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.rule_at_most": "Choose at most {count} commits at a time.",
+  "corgi_graph.rule_below_merge": "{action, select, drop {The commit below, {sha}, is a merge commit, so C.O.R.G.I. can''t drop into it.} squash {The commit below, {sha}, is a merge commit, so C.O.R.G.I. can''t squash into it.} fixup {The commit below, {sha}, is a merge commit, so C.O.R.G.I. can''t fix up into it.} reword {The commit below, {sha}, is a merge commit, so C.O.R.G.I. can''t reword into it.} other {The commit below, {sha}, is a merge commit, so C.O.R.G.I. can''t drop into it.}}",
+  "@corgi_graph.rule_below_merge": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.rule_choose": "{action, select, drop {Choose a commit to drop.} squash {Choose a commit to squash.} fixup {Choose a commit to fix up.} reword {Choose a commit to reword.} other {Choose a commit to drop.}}",
+  "@corgi_graph.rule_choose": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.rule_first": "{action, select, drop {{sha} is the first commit, so there''s no commit below to drop it into.} squash {{sha} is the first commit, so there''s no commit below to squash it into.} fixup {{sha} is the first commit, so there''s no commit below to fix up it into.} reword {{sha} is the first commit, so there''s no commit below to reword it into.} other {{sha} is the first commit, so there''s no commit below to drop it into.}}",
+  "@corgi_graph.rule_first": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.rule_merge": "{action, select, drop {{sha} is a merge commit, which C.O.R.G.I. doesn''t drop.} squash {{sha} is a merge commit, which C.O.R.G.I. doesn''t squash.} fixup {{sha} is a merge commit, which C.O.R.G.I. doesn''t fix up.} reword {{sha} is a merge commit, which C.O.R.G.I. doesn''t reword.} other {{sha} is a merge commit, which C.O.R.G.I. doesn''t drop.}}",
+  "@corgi_graph.rule_merge": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.rule_only_commits": "Only commits can be rewritten.",
+  "corgi_graph.rule_outside": "{sha} isn't in the current branch's history.",
+  "corgi_graph.rule_reword_one": "Reword one commit at a time.",
+  "corgi_graph.section_local": "LOCAL",
+  "@corgi_graph.section_local": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_graph.section_remote": "REMOTE",
+  "@corgi_graph.section_remote": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_graph.selected_commit": "Selected Commit",
+  "@corgi_graph.selected_commit": {
+    "description": "Diff pane title"
+  },
+  "corgi_graph.show_all_branches": "Show All Branches",
+  "corgi_graph.show_only": "Show Only {branch}",
+  "@corgi_graph.show_only": {
+    "description": "Menu item"
+  },
+  "corgi_graph.since": "Since {date}",
+  "@corgi_graph.since": {
+    "description": "Date filter"
+  },
+  "corgi_graph.squash_into_below": "{count, plural, =1 {Squash into Commit Below} other {Squash # Commits into Commit Below}}",
+  "@corgi_graph.squash_into_below": {
+    "description": "Menu item"
+  },
+  "corgi_graph.squashed": "Squashed {commits} into {target}",
+  "@corgi_graph.squashed": {
+    "description": "Notification. {target} is a short hash"
+  },
+  "corgi_graph.stopped_on_conflicts": "{action, select, drop {Drop stopped on conflicts. Resolve them, then continue the rebase, or abort it to undo.} squash {Squash stopped on conflicts. Resolve them, then continue the rebase, or abort it to undo.} fixup {Fixup stopped on conflicts. Resolve them, then continue the rebase, or abort it to undo.} reword {Reword stopped on conflicts. Resolve them, then continue the rebase, or abort it to undo.} other {Drop stopped on conflicts. Resolve them, then continue the rebase, or abort it to undo.}}",
+  "@corgi_graph.stopped_on_conflicts": {
+    "description": "{action} is drop, squash, fixup or reword"
+  },
+  "corgi_graph.tag": "Tag ''{tag}''",
+  "@corgi_graph.tag": {
+    "description": "Submenu of a tag on the commit"
+  },
+  "corgi_graph.this_year": "This year",
+  "corgi_graph.uncommitted_changes": "{count, plural, one {# uncommitted change} other {# uncommitted changes}}",
+  "@corgi_graph.uncommitted_changes": {
+    "description": "The graph row above HEAD"
+  },
+  "corgi_graph.undo": "Undo",
+  "@corgi_graph.undo": {
+    "description": "Button in a notification"
+  },
+  "corgi_graph.undo_failed": "Undo Failed",
+  "corgi_graph.undoing": "Undoing…",
+  "corgi_graph.undone": "Undone",
+  "@corgi_graph.undone": {
+    "description": "Notification"
+  },
+  "corgi_graph.until": "Until {date}",
+  "@corgi_graph.until": {
+    "description": "Date filter"
+  }
+}

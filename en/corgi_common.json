@@ -1,0 +1,47 @@
+{
+  "corgi_common.cancel": "Cancel",
+  "@corgi_common.cancel": {
+    "description": "Button"
+  },
+  "corgi_common.checkout": "Checkout",
+  "@corgi_common.checkout": {
+    "description": "Button or menu item: check out a branch, tag or commit"
+  },
+  "corgi_common.collapse": "Collapse {name}",
+  "@corgi_common.collapse": {
+    "description": "Tooltip on a folder"
+  },
+  "corgi_common.copy_name": "Copy Name",
+  "corgi_common.copy_names": "Copy Names",
+  "corgi_common.create": "Create",
+  "@corgi_common.create": {
+    "description": "Button"
+  },
+  "corgi_common.delete": "Delete",
+  "@corgi_common.delete": {
+    "description": "Button"
+  },
+  "corgi_common.expand": "Expand {name}",
+  "@corgi_common.expand": {
+    "description": "Tooltip on a folder"
+  },
+  "corgi_common.list_view": "List view",
+  "corgi_common.no_files": "No files",
+  "corgi_common.ok": "OK",
+  "@corgi_common.ok": {
+    "description": "Button that closes a message"
+  },
+  "corgi_common.refresh": "Refresh",
+  "@corgi_common.refresh": {
+    "description": "Button or menu item"
+  },
+  "corgi_common.remove": "Remove",
+  "@corgi_common.remove": {
+    "description": "Button"
+  },
+  "corgi_common.rename": "Rename",
+  "@corgi_common.rename": {
+    "description": "Button"
+  },
+  "corgi_common.tree_view": "Tree view"
+}

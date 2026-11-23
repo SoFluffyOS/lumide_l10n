@@ -1,0 +1,52 @@
+{
+  "core_ui_agent_comments.add_comment": "Add Agent Comment",
+  "core_ui_agent_comments.comment_count": "{count, plural, one {# comment} other {# comments}}",
+  "@core_ui_agent_comments.comment_count": {
+    "description": "Title of the tray of agent comments not sent yet"
+  },
+  "core_ui_agent_comments.delete_comment": "Delete Comment",
+  "core_ui_agent_comments.edit_comment": "Edit Comment",
+  "core_ui_agent_comments.hide_comments": "Hide comments",
+  "core_ui_agent_comments.hint": "What should the agent change here?",
+  "@core_ui_agent_comments.hint": {
+    "description": "Hint of an empty agent comment"
+  },
+  "core_ui_agent_comments.line": "Line {line}",
+  "@core_ui_agent_comments.line": {
+    "description": "The line an agent comment is on"
+  },
+  "core_ui_agent_comments.lines": "Lines {start}–{end}",
+  "@core_ui_agent_comments.lines": {
+    "description": "The lines an agent comment is on"
+  },
+  "core_ui_agent_comments.open_in": "Open in {location}",
+  "@core_ui_agent_comments.open_in": {
+    "description": "Tooltip. {location} is a file and line, such as lib/main.dart:12"
+  },
+  "core_ui_agent_comments.remove_comment": "Remove Comment",
+  "core_ui_agent_comments.save": "Save",
+  "@core_ui_agent_comments.save": {
+    "description": "Button (verb)"
+  },
+  "core_ui_agent_comments.save_for_host": "{count, plural, one {Save for Host} other {Save # for Host}}",
+  "@core_ui_agent_comments.save_for_host": {
+    "description": "Button of a guest in a shared workspace: keeps the comments for the host to send"
+  },
+  "core_ui_agent_comments.send": "{count, plural, =0 {Send} one {Send} other {Send #}}",
+  "@core_ui_agent_comments.send": {
+    "description": "Button that sends agent comments to the agent (verb)"
+  },
+  "core_ui_agent_comments.send_to_agent": "{count, plural, =0 {Send to the Agent} one {Send to the Agent} other {Send # Comments to the Agent}}",
+  "@core_ui_agent_comments.send_to_agent": {
+    "description": "Tooltip that sends the pending comments to the agent"
+  },
+  "core_ui_agent_comments.show_comments": "Show comments",
+  "core_ui_agent_comments.waiting_for_agent": "· waiting for agent",
+  "@core_ui_agent_comments.waiting_for_agent": {
+    "description": "After the comment count, while the agent is busy"
+  },
+  "core_ui_agent_comments.with_shortcut": "{action} ({shortcut})",
+  "@core_ui_agent_comments.with_shortcut": {
+    "description": "A tooltip with its keyboard shortcut, such as 'Send to the Agent (⌘⇧↵)'"
+  }
+}

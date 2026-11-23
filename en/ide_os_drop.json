@@ -1,0 +1,50 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "Files open in the editor. To open a folder instead, drop it on the bar at the top or hold {modifier}",
+  "@ide_os_drop.add_to_workspace_detail": {
+    "description": "{modifier} is a key name: Option or Alt"
+  },
+  "ide_os_drop.add_to_workspace_title": "Add to workspace",
+  "ide_os_drop.copied": "{count, plural, one {Copied 1 file into {folder}.} other {Copied # files into {folder}.}}",
+  "ide_os_drop.copy_failed": "Failed to copy files into {folder}: {error}",
+  "ide_os_drop.copy_into_detail": "Files are copied here; folders open as the workspace",
+  "ide_os_drop.copy_into_title": "Copy into {folder}",
+  "@ide_os_drop.copy_into_title": {
+    "description": "{folder} is a folder name"
+  },
+  "ide_os_drop.file_outside": "{name} isn't in {workspace, select, shared {the shared workspace} other {the remote workspace}}, so it can't open here.",
+  "@ide_os_drop.file_outside": {
+    "description": "{name} is a file name. {workspace} is shared for a guest window, remote otherwise"
+  },
+  "ide_os_drop.files_outside": "{count} files aren't in {workspace, select, shared {the shared workspace} other {the remote workspace}}, so they can't open here.",
+  "@ide_os_drop.files_outside": {
+    "description": "{count} is always 2 or more. {workspace} is shared for a guest window, remote otherwise"
+  },
+  "ide_os_drop.guest_folders_refused": "Folders can't be added to a shared workspace.",
+  "@ide_os_drop.guest_folders_refused": {
+    "description": "Shown when folders from the computer are dropped on a guest window"
+  },
+  "ide_os_drop.open_detail": "Folders open as the workspace; files open in the editor",
+  "ide_os_drop.open_folder_detail": "Folders replace this workspace; files open in the editor",
+  "ide_os_drop.open_folder_title": "Open folder",
+  "ide_os_drop.open_in_editor_title": "Open in the editor",
+  "ide_os_drop.open_title": "Open",
+  "@ide_os_drop.open_title": {
+    "description": "Drop overlay title on the Welcome screen: the drop opens what is dragged"
+  },
+  "ide_os_drop.open_zone": "Drop folders here to open them instead",
+  "ide_os_drop.remote_files_only": "Only files inside the remote folders open",
+  "ide_os_drop.remote_folders_refused": "Folders on this computer can't be added to the remote workspace.",
+  "ide_os_drop.replace": "Replace",
+  "@ide_os_drop.replace": {
+    "description": "Button: replace the existing files"
+  },
+  "ide_os_drop.replace_message": "{folder} already has {names}. Copying replaces them.",
+  "@ide_os_drop.replace_message": {
+    "description": "{folder} is a folder name, {names} a comma-separated list of file names"
+  },
+  "ide_os_drop.replace_title": "{count, plural, one {Replace {name}?} other {Replace # files?}}",
+  "@ide_os_drop.replace_title": {
+    "description": "Confirm dialog title when dropped files already exist. {name} is the file name when there is one"
+  },
+  "ide_os_drop.shared_files_only": "Only files inside the shared folders open"
+}

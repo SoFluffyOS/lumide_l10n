@@ -1,0 +1,91 @@
+{
+  "corgi_repositories.all_repositories": "All repositories",
+  "corgi_repositories.changed": "{count} changed",
+  "@corgi_repositories.changed": {
+    "description": "How many files changed in a repository"
+  },
+  "corgi_repositories.column_repository": "Repository",
+  "@corgi_repositories.column_repository": {
+    "description": "Column header in the history of all repositories"
+  },
+  "corgi_repositories.commit_failed_in": "Commit failed in {repository}: {reason}",
+  "@corgi_repositories.commit_failed_in": {
+    "description": "{reason} is what Git said"
+  },
+  "corgi_repositories.commit_includes": "Commit includes {repository}",
+  "@corgi_repositories.commit_includes": {
+    "description": "Tooltip of a checkbox"
+  },
+  "corgi_repositories.commit_leaves_out": "Commit leaves out {repository}",
+  "@corgi_repositories.commit_leaves_out": {
+    "description": "Tooltip of a checkbox"
+  },
+  "corgi_repositories.committed_to": "Committed to {repositories}",
+  "@corgi_repositories.committed_to": {
+    "description": "{repositories} is a comma-separated list"
+  },
+  "corgi_repositories.copy_commit_hash": "Copy Commit Hash",
+  "corgi_repositories.could_not_read": "Could not read {repository}: {reason}",
+  "@corgi_repositories.could_not_read": {
+    "description": "{reason} is what Git said"
+  },
+  "corgi_repositories.discard": "Discard",
+  "@corgi_repositories.discard": {
+    "description": "Button"
+  },
+  "corgi_repositories.discard_all_message": "Discard all changes to {file} in {repository}? This cannot be undone.",
+  "corgi_repositories.discard_changes_menu": "Discard Changes...",
+  "corgi_repositories.discard_title": "Discard Changes",
+  "corgi_repositories.discard_unstaged_message": "Discard the unstaged changes to {file} in {repository}? This cannot be undone.",
+  "corgi_repositories.first_and_more": "{first} + {count}",
+  "@corgi_repositories.first_and_more": {
+    "description": "Repository filter button: the first repository shown, then how many more"
+  },
+  "corgi_repositories.no_changes": "No changes",
+  "corgi_repositories.no_commits": "No commits found",
+  "corgi_repositories.no_repositories": "No repositories",
+  "corgi_repositories.not_a_repository": "Not a Git repository",
+  "corgi_repositories.nothing_to_commit": "No repositories to commit to",
+  "corgi_repositories.only": "Only",
+  "@corgi_repositories.only": {
+    "description": "Button: show only this repository"
+  },
+  "corgi_repositories.open_diff": "Open Diff",
+  "@corgi_repositories.open_diff": {
+    "description": "Menu item"
+  },
+  "corgi_repositories.reload_history": "Reload History",
+  "corgi_repositories.section_staged": "STAGED",
+  "@corgi_repositories.section_staged": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_repositories.section_unstaged": "UNSTAGED",
+  "@corgi_repositories.section_unstaged": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_repositories.show_every": "Show every repository",
+  "corgi_repositories.show_in_graph": "Show in {repository} Graph",
+  "@corgi_repositories.show_in_graph": {
+    "description": "Menu item or tooltip"
+  },
+  "corgi_repositories.show_only": "Show only {repository}",
+  "@corgi_repositories.show_only": {
+    "description": "Tooltip"
+  },
+  "corgi_repositories.skip_not_repository": "not a Git repository",
+  "@corgi_repositories.skip_not_repository": {
+    "description": "Why a repository was skipped in a commit across repositories"
+  },
+  "corgi_repositories.skip_nothing_staged": "nothing staged",
+  "@corgi_repositories.skip_nothing_staged": {
+    "description": "Why a repository was skipped in a commit across repositories"
+  },
+  "corgi_repositories.skipped": "Skipped {repository}: {reason}",
+  "corgi_repositories.some_commits_failed": "Some Commits Failed",
+  "corgi_repositories.stage_all_in": "Stage All in {repository}",
+  "corgi_repositories.stage_changes": "Stage Changes",
+  "corgi_repositories.staged_of": "{staged} of {count} staged",
+  "corgi_repositories.switch_to_submodule": "Switch to Submodule",
+  "corgi_repositories.unstage_all_in": "Unstage All in {repository}",
+  "corgi_repositories.unstage_changes": "Unstage Changes"
+}

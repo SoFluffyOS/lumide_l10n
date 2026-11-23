@@ -1,0 +1,58 @@
+{
+  "ide_editor_menu.add_agent_comment": "Add Agent Comment",
+  "ide_editor_menu.add_breakpoint": "Add Breakpoint",
+  "ide_editor_menu.add_to_agent_chat": "Add to Agent Chat",
+  "ide_editor_menu.add_to_user_dictionary": "Add ''{word}'' to User Dictionary",
+  "ide_editor_menu.add_to_workspace_dictionary": "Add ''{word}'' to Workspace Dictionary",
+  "ide_editor_menu.call_hierarchy": "Call Hierarchy",
+  "ide_editor_menu.change_to": "Change to ''{suggestion}''",
+  "@ide_editor_menu.change_to": {
+    "description": "Spelling fix in the context menu. {suggestion} is a correctly spelt word"
+  },
+  "ide_editor_menu.copy": "Copy",
+  "ide_editor_menu.copy_path": "Copy Path",
+  "ide_editor_menu.copy_path_reference": "Copy Path / Reference",
+  "@ide_editor_menu.copy_path_reference": {
+    "description": "Editor context menu: submenu holding the copy path items"
+  },
+  "ide_editor_menu.copy_relative_path": "Copy Relative Path",
+  "ide_editor_menu.cut": "Cut",
+  "ide_editor_menu.find_usages": "Find Usages",
+  "ide_editor_menu.git_history": "Git History",
+  "ide_editor_menu.git_history_selection": "Git History for Selection",
+  "ide_editor_menu.go_to": "Go To",
+  "@ide_editor_menu.go_to": {
+    "description": "Editor context menu: submenu of navigation targets"
+  },
+  "ide_editor_menu.go_to_definition": "Go to Definition",
+  "ide_editor_menu.history": "History",
+  "@ide_editor_menu.history": {
+    "description": "Editor context menu: submenu of the file's history views"
+  },
+  "ide_editor_menu.implementation": "Implementation",
+  "@ide_editor_menu.implementation": {
+    "description": "Go To submenu item"
+  },
+  "ide_editor_menu.local_history": "Local History",
+  "ide_editor_menu.no_suggestions": "No suggestions for ''{word}''",
+  "ide_editor_menu.open_conflict_editor": "Open the conflict editor",
+  "ide_editor_menu.open_in_json_viewer": "Open in JSON Viewer",
+  "ide_editor_menu.paste": "Paste",
+  "ide_editor_menu.reformat_code": "Reformat Code",
+  "ide_editor_menu.remove_breakpoint": "Remove Breakpoint",
+  "ide_editor_menu.rename_symbol": "Rename Symbol…",
+  "ide_editor_menu.resolve_in_corgi": "Resolve in C.O.R.G.I.",
+  "@ide_editor_menu.resolve_in_corgi": {
+    "description": "Link on a merge conflict in the editor"
+  },
+  "ide_editor_menu.send_agent_comments": "Send Agent Comments",
+  "ide_editor_menu.show_usages": "Show Usages",
+  "ide_editor_menu.super_member": "Super Member",
+  "@ide_editor_menu.super_member": {
+    "description": "Go To submenu item: the member this one overrides"
+  },
+  "ide_editor_menu.type_definition": "Type Definition",
+  "@ide_editor_menu.type_definition": {
+    "description": "Go To submenu item"
+  }
+}

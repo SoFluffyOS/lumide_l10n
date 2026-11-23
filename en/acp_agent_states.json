@@ -1,0 +1,95 @@
+{
+  "acp_agent_states.and_more": "and {count} more",
+  "@acp_agent_states.and_more": {
+    "description": "After a list of changed files"
+  },
+  "acp_agent_states.chat_count": "{count, plural, other {# chats}}",
+  "@acp_agent_states.chat_count": {
+    "description": "How many chats an agent started"
+  },
+  "acp_agent_states.done": "Done",
+  "@acp_agent_states.done": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.edits_in_worktree": "edits in a worktree",
+  "acp_agent_states.ended": "Ended",
+  "@acp_agent_states.ended": {
+    "description": "A subagent state"
+  },
+  "acp_agent_states.failed": "Failed",
+  "@acp_agent_states.failed": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.hide_work": "Hide its work",
+  "acp_agent_states.it_failed": "It failed.",
+  "acp_agent_states.live_chats": "{count, plural, one {+# chat} other {+# chats}}",
+  "@acp_agent_states.live_chats": {
+    "description": "How many chats a started chat runs of its own"
+  },
+  "acp_agent_states.lost_contact": "Lost contact",
+  "@acp_agent_states.lost_contact": {
+    "description": "A subagent state: no news of it"
+  },
+  "acp_agent_states.needs_you": "Needs you",
+  "@acp_agent_states.needs_you": {
+    "description": "An agent chat state: it waits for the user"
+  },
+  "acp_agent_states.needs_you_detail": "needs you",
+  "@acp_agent_states.needs_you_detail": {
+    "description": "Beside a started chat that waits for the user"
+  },
+  "acp_agent_states.needs_you_title": "Needs You",
+  "@acp_agent_states.needs_you_title": {
+    "description": "Status of a started chat waiting for the user"
+  },
+  "acp_agent_states.next_turn_waits": "Its next turn waits: {reason}.",
+  "acp_agent_states.open_chat": "Open Chat",
+  "acp_agent_states.open_parent_chat": "Open Parent Chat",
+  "acp_agent_states.open_transcript": "Open Transcript",
+  "acp_agent_states.paused": "Paused",
+  "@acp_agent_states.paused": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.paused_reason": "paused: {reason}",
+  "acp_agent_states.reads_only": "reads only",
+  "acp_agent_states.reports_when_turn_ends": "reports when this turn ends",
+  "acp_agent_states.running": "Running",
+  "@acp_agent_states.running": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.show_work": "Show its work",
+  "acp_agent_states.started_from": " from “{chat}” as {id}",
+  "@acp_agent_states.started_from": {
+    "description": "After: Claude started this chat. {chat} is the chat it started from, {id} the name it gave this one"
+  },
+  "acp_agent_states.started_this_chat": "{agent} started this chat",
+  "acp_agent_states.starting": "Starting",
+  "@acp_agent_states.starting": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.starts_once": "Starts once it can: {reason}.",
+  "@acp_agent_states.starts_once": {
+    "description": "{reason} says what holds a started chat back, such as a limit of chats running at once"
+  },
+  "acp_agent_states.status_count": "{status, select, needsYou {{count} needs you} failed {{count} failed} paused {{count} paused} waiting {{count} waiting} starting {{count} starting} running {{count} running} done {{count} done} stopped {{count} stopped} other {{count} to report}}",
+  "@acp_agent_states.status_count": {
+    "description": "How many started chats stand one way, such as 2 running"
+  },
+  "acp_agent_states.stop_all": "Stop All",
+  "acp_agent_states.stopped": "Stopped",
+  "@acp_agent_states.stopped": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.stopping": "Stopping…",
+  "acp_agent_states.subagent_count": "{count, plural, other {# subagents}}",
+  "acp_agent_states.subagent_gone": "This subagent is no longer in the chat.",
+  "acp_agent_states.subagent_status_count": "{state, select, needsYou {{count} needs you} failed {{count} failed} running {{count} running} done {{count} done} stopped {{count} stopped} ended {{count} ended} other {{count} lost contact}}",
+  "@acp_agent_states.subagent_status_count": {
+    "description": "How many subagents stand one way, such as 2 running"
+  },
+  "acp_agent_states.waiting": "Waiting",
+  "@acp_agent_states.waiting": {
+    "description": "An agent chat state"
+  },
+  "acp_agent_states.waits_for_you": "It waits for you: open it to answer."
+}

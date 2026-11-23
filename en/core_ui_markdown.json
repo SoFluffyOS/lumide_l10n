@@ -1,0 +1,53 @@
+{
+  "core_ui_markdown.cant_draw_diagram": "Can't draw this diagram: {reason}",
+  "@core_ui_markdown.cant_draw_diagram": {
+    "description": "{reason} comes from the Mermaid parser, in English"
+  },
+  "core_ui_markdown.copied": "Copied {item, select, code {code} table {table} tableAsMarkdown {table as Markdown} diagram {diagram} diagramAsPng {diagram as PNG} other {diagram as SVG}}",
+  "@core_ui_markdown.copied": {
+    "description": "Notification after copying from a Markdown preview"
+  },
+  "core_ui_markdown.copied_as_text": "Copied {item, select, code {code} table {table} tableAsMarkdown {table as Markdown} diagram {diagram} diagramAsPng {diagram as PNG} other {diagram as SVG}} as text only: this platform takes no richer format",
+  "core_ui_markdown.copy": "Copy",
+  "@core_ui_markdown.copy": {
+    "description": "Context menu item (verb)"
+  },
+  "core_ui_markdown.copy_as_html": "Copy as HTML",
+  "core_ui_markdown.copy_as_markdown": "Copy as Markdown",
+  "core_ui_markdown.copy_as_png": "Copy as PNG",
+  "core_ui_markdown.copy_as_svg": "Copy as SVG",
+  "core_ui_markdown.copy_code": "Copy Code",
+  "core_ui_markdown.copy_failed": "Could not copy {item, select, code {code} table {table} tableAsMarkdown {table as Markdown} diagram {diagram} diagramAsPng {diagram as PNG} other {diagram as SVG}}",
+  "core_ui_markdown.copy_image_address": "Copy Image Address",
+  "core_ui_markdown.copy_link_address": "Copy Link Address",
+  "core_ui_markdown.copy_mermaid_source": "Copy Mermaid Source",
+  "core_ui_markdown.copy_table": "Copy Table",
+  "core_ui_markdown.copy_table_as_markdown": "Copy Table as Markdown",
+  "core_ui_markdown.copy_to_clipboard": "Copy to clipboard",
+  "core_ui_markdown.copy_unsupported": "Copying {item, select, code {code} table {table} tableAsMarkdown {table as Markdown} diagram {diagram} diagramAsPng {diagram as PNG} other {diagram as SVG}} is not supported on this platform",
+  "core_ui_markdown.diagram": "Diagram",
+  "@core_ui_markdown.diagram": {
+    "description": "Title of the dialog showing a diagram larger"
+  },
+  "core_ui_markdown.load_image": "Load Image",
+  "@core_ui_markdown.load_image": {
+    "description": "Button that downloads an image a Markdown file links to"
+  },
+  "core_ui_markdown.open_larger": "Open Larger",
+  "@core_ui_markdown.open_larger": {
+    "description": "Opens a table or diagram in a bigger dialog"
+  },
+  "core_ui_markdown.open_link": "Open Link",
+  "core_ui_markdown.parse_error_at_line": "line {line}, {message}",
+  "@core_ui_markdown.parse_error_at_line": {
+    "description": "Where a diagram fails to parse. {message} comes from the Mermaid parser, in English"
+  },
+  "core_ui_markdown.reset_zoom": "Reset Zoom",
+  "core_ui_markdown.select_all": "Select All",
+  "core_ui_markdown.table": "Table",
+  "@core_ui_markdown.table": {
+    "description": "Title of the dialog showing a table larger"
+  },
+  "core_ui_markdown.zoom_in": "Zoom In",
+  "core_ui_markdown.zoom_out": "Zoom Out"
+}

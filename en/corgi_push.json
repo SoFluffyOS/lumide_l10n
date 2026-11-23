@@ -1,0 +1,41 @@
+{
+  "corgi_push.behind": "The remote branch has {count} commits that are not local. Push may be rejected.",
+  "corgi_push.detached": "Check out a branch before pushing.",
+  "corgi_push.first": "First {count}",
+  "@corgi_push.first": {
+    "description": "How many of the outgoing commits are listed"
+  },
+  "corgi_push.load_details_failed": "Failed to load commit details: {error}",
+  "corgi_push.load_info_failed": "Failed to load push information: {error}",
+  "corgi_push.load_outgoing_failed": "Failed to load outgoing commits: {error}",
+  "corgi_push.loading": "Loading…",
+  "corgi_push.loading_branch": "Loading branch…",
+  "corgi_push.new_branch": "The remote branch is new and will be published.",
+  "corgi_push.no_remote": "No remote",
+  "corgi_push.no_remotes": "No Git remotes are configured for this repository.",
+  "corgi_push.nothing_to_push": "There are no commits to push.",
+  "corgi_push.outgoing": "{count, plural, one {# outgoing commit} other {# outgoing commits}}",
+  "corgi_push.push": "Push",
+  "@corgi_push.push": {
+    "description": "Button"
+  },
+  "corgi_push.push_many_tags": "Push {count} tags: {tags}, …",
+  "@corgi_push.push_many_tags": {
+    "description": "Checkbox. {tags} lists the first three"
+  },
+  "corgi_push.push_tag": "Push tag {tag}",
+  "@corgi_push.push_tag": {
+    "description": "Checkbox"
+  },
+  "corgi_push.push_tags": "Push tags {tags}",
+  "@corgi_push.push_tags": {
+    "description": "Checkbox. {tags} is a comma-separated list"
+  },
+  "corgi_push.remote_branch_hint": "Remote branch",
+  "corgi_push.retry": "Retry",
+  "@corgi_push.retry": {
+    "description": "Button"
+  },
+  "corgi_push.select_commit": "Select a commit to inspect its changes.",
+  "corgi_push.select_target": "Select a remote and branch to preview outgoing commits."
+}

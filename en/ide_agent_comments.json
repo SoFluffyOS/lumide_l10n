@@ -1,0 +1,14 @@
+{
+  "ide_agent_comments.ask_agent": "Ask Agent",
+  "ide_agent_comments.new_chat": "New Chat",
+  "ide_agent_comments.no_changes": "This chat has no changes to review.",
+  "ide_agent_comments.none": "No agent comments.",
+  "ide_agent_comments.none_add_one": "No agent comments. Add one on a line with Add Agent Comment.",
+  "ide_agent_comments.open_chat_to_review": "Open an Agent Chat to review its changes.",
+  "ide_agent_comments.pending_tooltip": "{count, plural, one {# agent comment not sent yet. Click to review and send them.} other {# agent comments not sent yet. Click to review and send them.}}",
+  "ide_agent_comments.waiting_count": "{count} · waiting",
+  "@ide_agent_comments.waiting_count": {
+    "description": "Status bar: comments waiting for an agent to connect"
+  },
+  "ide_agent_comments.waiting_tooltip": "{count, plural, one {# agent comment waiting for an agent to connect in Agent Chat. Until then you can still edit or remove them. Click to list them.} other {# agent comments waiting for an agent to connect in Agent Chat. Until then you can still edit or remove them. Click to list them.}}"
+}

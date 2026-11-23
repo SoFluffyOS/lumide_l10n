@@ -1,0 +1,21 @@
+{
+  "corgi_line_history.close": "Close",
+  "@corgi_line_history.close": {
+    "description": "Tooltip of the close button"
+  },
+  "corgi_line_history.git_failed": "Git could not read the history of these lines: {reason}",
+  "@corgi_line_history.git_failed": {
+    "description": "{reason} is what Git said"
+  },
+  "corgi_line_history.no_commits": "No commit has changed these lines yet.",
+  "corgi_line_history.not_committed": "These lines are not committed yet, so Git has no history for them.",
+  "corgi_line_history.not_in_repository": "This file is not in a Git repository.",
+  "corgi_line_history.open_commit": "Open Commit",
+  "@corgi_line_history.open_commit": {
+    "description": "Button"
+  },
+  "corgi_line_history.title": "History of {lines}",
+  "@corgi_line_history.title": {
+    "description": "Panel title. {lines} is a file and its lines, such as room.dart:12–18"
+  }
+}

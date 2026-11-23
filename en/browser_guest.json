@@ -1,0 +1,75 @@
+{
+  "browser_guest.app_only_link": "This link is for Lumide on the same network as the host. Open it in Lumide, or ask the host for their invite link.",
+  "browser_guest.cancel": "Cancel",
+  "browser_guest.cannot_join_through": "Cannot join through {relay}: {error}",
+  "browser_guest.cannot_reach": "Cannot reach {host}. They may have stopped sharing, or their connection is down. Try again in a moment.",
+  "browser_guest.cannot_sign_in": "Cannot sign in through {relay}: {error}",
+  "browser_guest.code_expired": "The code expired. Try again.",
+  "browser_guest.compare_message": "The first time you join, you and {host} see the same code. Tell them yours, so they know it is really you.",
+  "browser_guest.compare_title": "Check the code with {host}",
+  "browser_guest.confirm_relay_message": "Only people the host picked may join, so you sign in to GitHub through the relay at {relay}. Only continue if you expected this link from the person sharing.",
+  "browser_guest.confirm_relay_title": "Join through {relay}?",
+  "@browser_guest.confirm_relay_title": {
+    "description": "{relay} is a server address, such as relay.lumide.dev"
+  },
+  "browser_guest.connecting": "Connecting…",
+  "browser_guest.continue_button": "Continue",
+  "@browser_guest.continue_button": {
+    "description": "Button"
+  },
+  "browser_guest.copy_code": "Copy Code",
+  "browser_guest.downloaded_changes": "{count, plural, one {Downloaded a copy of your changes as {name}.} other {Downloaded copies of # files as {name}.}}",
+  "@browser_guest.downloaded_changes": {
+    "description": "{name} is the downloaded .zip file's name"
+  },
+  "browser_guest.failed_fallback": "Something went wrong.",
+  "browser_guest.failed_title": "Could not join",
+  "browser_guest.get_lumide": "Get Lumide",
+  "browser_guest.github_refused": "GitHub refused: {answer}",
+  "browser_guest.go_back": "Go Back",
+  "browser_guest.join": "Join",
+  "@browser_guest.join": {
+    "description": "Button: joins the shared workspace"
+  },
+  "browser_guest.join_intro": "Edit together in your browser, with nothing to install. The connection is encrypted end to end.",
+  "browser_guest.join_title": "Join {host}’s workspace",
+  "@browser_guest.join_title": {
+    "description": "Join page heading. {host} is the name of the person sharing"
+  },
+  "browser_guest.landing_intro": "Paste the invite link you were sent. You edit together in your browser, with nothing to install.",
+  "browser_guest.landing_title": "Join a shared workspace",
+  "browser_guest.leave_message": "Your edits are already with the host. You can join again with the invite link.",
+  "browser_guest.leave_title": "Leave {host}?",
+  "browser_guest.left_ask_message": "{reason} Your edits are with the host. Go back to the start page? If you stay, the files here are read only.",
+  "@browser_guest.left_ask_message": {
+    "description": "{reason} is a sentence saying why the session ended"
+  },
+  "browser_guest.left_read_only_message": "{reason} Your edits are with the host. You can still read the files here, or close this tab.",
+  "@browser_guest.left_read_only_message": {
+    "description": "{reason} is a sentence saying why the session ended"
+  },
+  "browser_guest.left_title": "Left {host}",
+  "browser_guest.name_hint": "How the host and others see you",
+  "browser_guest.no_code": "GitHub did not give a code: {answer}",
+  "browser_guest.not_invite_link": "That is not an invite link. Paste the link the host sent you.",
+  "browser_guest.open_github": "Open GitHub",
+  "browser_guest.open_in_lumide": "Open in Lumide",
+  "browser_guest.relay_answered": "The relay answered {status}.",
+  "@browser_guest.relay_answered": {
+    "description": "{status} is an HTTP status code, such as 502"
+  },
+  "browser_guest.share_your_own": "Want to share a workspace of your own? Lumide runs on macOS, Windows and Linux.",
+  "browser_guest.sign_in_cancelled": "Signing in was cancelled.",
+  "browser_guest.sign_in_declined": "Signing in was declined at GitHub.",
+  "browser_guest.sign_in_message": "Enter this code on the GitHub page that opened. It tells the host who you are; Lumide reads only your public profile.",
+  "browser_guest.sign_in_title": "Sign in with GitHub",
+  "browser_guest.someone": "Someone",
+  "@browser_guest.someone": {
+    "description": "Stands for the host's name when the invite link names nobody"
+  },
+  "browser_guest.someone_else_answered": "Someone other than {host} answered. Ask for a new invite link.",
+  "browser_guest.stay": "Stay",
+  "browser_guest.try_again": "Try Again",
+  "browser_guest.waiting": "Waiting for {host} to let you in…",
+  "browser_guest.your_name": "Your name"
+}

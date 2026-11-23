@@ -1,0 +1,83 @@
+{
+  "acp_mentions.agent_reads_page": "The agent reads this page",
+  "acp_mentions.all_problems": "All Problems",
+  "acp_mentions.branch": "Branch",
+  "@acp_mentions.branch": {
+    "description": "A Git branch (noun)"
+  },
+  "acp_mentions.every_file": "Every file",
+  "acp_mentions.external_url": "External URL",
+  "acp_mentions.file_count": "{count, plural, one {# file} other {# files}}",
+  "acp_mentions.finish_directory": "Finish selecting this directory",
+  "acp_mentions.in_path": "in {path}",
+  "@acp_mentions.in_path": {
+    "description": "Beside a symbol: the file it is in"
+  },
+  "acp_mentions.issue": "Issue",
+  "@acp_mentions.issue": {
+    "description": "An issue of the Git host"
+  },
+  "acp_mentions.kind_branch": "Branches",
+  "acp_mentions.kind_changes": "Uncommitted Changes",
+  "acp_mentions.kind_commit": "Commits",
+  "acp_mentions.kind_current": "Current File",
+  "acp_mentions.kind_dir": "Directories",
+  "acp_mentions.kind_errors": "Problems",
+  "acp_mentions.kind_file": "Files",
+  "@acp_mentions.kind_file": {
+    "description": "A kind of thing to mention in a message to the agent"
+  },
+  "acp_mentions.kind_git": "Git",
+  "acp_mentions.kind_issue": "Issues",
+  "acp_mentions.kind_pr": "Pull Requests",
+  "acp_mentions.kind_skill": "Skills",
+  "acp_mentions.kind_symbol": "Symbols",
+  "acp_mentions.kind_terminal": "Terminal",
+  "acp_mentions.kind_url": "Web Page",
+  "acp_mentions.kind_workspace": "Workspace Search",
+  "acp_mentions.open_file": "Open",
+  "@acp_mentions.open_file": {
+    "description": "Beside a file that is open in an editor tab (adjective)"
+  },
+  "acp_mentions.parent_directory": "Go back to parent directory",
+  "acp_mentions.problem_count": "{errors, plural, =0 {{warnings, plural, one {# warning} other {# warnings}}} one {{warnings, plural, =0 {{errors} error} one {{errors} error, # warning} other {{errors} error, # warnings}}} other {{warnings, plural, =0 {{errors} errors} one {{errors} errors, # warning} other {{errors} errors, # warnings}}}}",
+  "acp_mentions.problems_in": "Problems in {file}",
+  "acp_mentions.pull_request": "Pull Request",
+  "acp_mentions.section_browse": "Browse",
+  "@acp_mentions.section_browse": {
+    "description": "A section of the @ mention picker: kinds to browse into"
+  },
+  "acp_mentions.section_files": "Files",
+  "@acp_mentions.section_files": {
+    "description": "A section of the @ mention picker"
+  },
+  "acp_mentions.section_folders": "Folders",
+  "@acp_mentions.section_folders": {
+    "description": "A section of the @ mention picker"
+  },
+  "acp_mentions.section_skills": "Skills",
+  "@acp_mentions.section_skills": {
+    "description": "A section of the @ mention picker"
+  },
+  "acp_mentions.section_suggested": "Suggested",
+  "@acp_mentions.section_suggested": {
+    "description": "A section of the @ mention picker"
+  },
+  "acp_mentions.section_symbols": "Symbols",
+  "@acp_mentions.section_symbols": {
+    "description": "A section of the @ mention picker"
+  },
+  "acp_mentions.symbol": "Symbol",
+  "@acp_mentions.symbol": {
+    "description": "A code symbol, such as a class or function"
+  },
+  "acp_mentions.symbol_in": "Symbol in {path}",
+  "acp_mentions.terminal_output": "Its last output",
+  "@acp_mentions.terminal_output": {
+    "description": "A terminal mention: what it printed last"
+  },
+  "acp_mentions.terminal_selection": "Its selection",
+  "@acp_mentions.terminal_selection": {
+    "description": "A terminal mention: what is selected in it"
+  }
+}

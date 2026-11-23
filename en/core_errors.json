@@ -1,0 +1,12 @@
+{
+  "core_errors.compress_failed": "Compress failed",
+  "core_errors.directory_already_exists": "Directory already exists",
+  "core_errors.directory_not_found": "Directory not found",
+  "core_errors.file_already_exists": "File already exists",
+  "core_errors.file_not_found": "File not found",
+  "core_errors.no_app_for_url": "No application knows how to open URL",
+  "core_errors.not_a_directory": "Not a directory",
+  "core_errors.not_supported": "Not supported",
+  "core_errors.open_failed": "Open failed",
+  "core_errors.unsupported_file": "Unsupported file"
+}

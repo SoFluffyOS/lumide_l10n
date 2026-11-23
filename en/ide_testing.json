@@ -1,0 +1,65 @@
+{
+  "ide_testing.all_tests": "All Tests",
+  "ide_testing.close_details": "Close Details",
+  "ide_testing.collapse_all": "Collapse All",
+  "ide_testing.copy_error": "Copy Error",
+  "ide_testing.copy_name": "Copy Name",
+  "ide_testing.debug": "Debug",
+  "@ide_testing.debug": {
+    "description": "Context menu: debug the test"
+  },
+  "ide_testing.debug_target": "{target, select, group {Debug Group} other {Debug Test}}",
+  "ide_testing.explorer_summary": "{tests} tests in {files} files",
+  "@ide_testing.explorer_summary": {
+    "description": "Tests pane header: how many tests the workspace's test files hold"
+  },
+  "ide_testing.failed_count": "{count} Failed",
+  "ide_testing.find_tests_again": "Find Tests Again",
+  "ide_testing.finding_tests": "Finding tests…",
+  "ide_testing.finished": "Finished",
+  "@ide_testing.finished": {
+    "description": "Status of a test run that ended"
+  },
+  "ide_testing.go_to_source": "Go to Source",
+  "ide_testing.hide_coverage": "Hide Coverage",
+  "ide_testing.install_flutter_plugin": "Install the Flutter plugin to run Dart tests.",
+  "ide_testing.more_actions": "More Actions",
+  "ide_testing.next_failed": "Next Failed Test",
+  "ide_testing.no_failed_tests": "No failed tests.",
+  "ide_testing.no_tests_found": "No Dart tests found. Test files end with _test.dart.",
+  "ide_testing.passed_count": "{count} Passed",
+  "ide_testing.pin": "Pin: Keep These Results When Other Tests Run",
+  "ide_testing.previous_failed": "Previous Failed Test",
+  "ide_testing.rerun": "Rerun",
+  "ide_testing.rerun_failed": "Rerun Failed Tests",
+  "ide_testing.run": "Run",
+  "@ide_testing.run": {
+    "description": "Context menu: run the test"
+  },
+  "ide_testing.run_all_tests": "Run All Tests",
+  "ide_testing.run_reported_no_tests": "This run reported no tests.",
+  "ide_testing.run_target": "{target, select, group {Run Group} other {Run Test}}",
+  "@ide_testing.run_target": {
+    "description": "Tooltip on a row of the Tests pane: a group of tests or one test"
+  },
+  "ide_testing.run_unavailable": "This test run is no longer available.",
+  "ide_testing.running": "Running…",
+  "ide_testing.show_all_tests": "Show All Tests",
+  "ide_testing.show_coverage": "Show Coverage",
+  "ide_testing.show_failed_only": "Show Failed Tests Only",
+  "ide_testing.show_output": "Show Output",
+  "ide_testing.showing_first_files": "Showing the first {count} test files.",
+  "ide_testing.skipped_count": "{count} Skipped",
+  "ide_testing.stop": "Stop",
+  "@ide_testing.stop": {
+    "description": "Button: stop the test run"
+  },
+  "ide_testing.tests": "Tests",
+  "@ide_testing.tests": {
+    "description": "Title of the test results pane before a run"
+  },
+  "ide_testing.turn_off_rerun_on_save": "Turn Off Rerun on Save",
+  "ide_testing.turn_on_rerun_on_save": "Turn On Rerun on Save",
+  "ide_testing.unpin": "Unpin",
+  "ide_testing.waiting_for_tests": "Waiting for tests…"
+}

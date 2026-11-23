@@ -1,0 +1,23 @@
+{
+  "corgi_push.behind": "",
+  "corgi_push.detached": "",
+  "corgi_push.first": "",
+  "corgi_push.load_details_failed": "",
+  "corgi_push.load_info_failed": "",
+  "corgi_push.load_outgoing_failed": "",
+  "corgi_push.loading": "",
+  "corgi_push.loading_branch": "",
+  "corgi_push.new_branch": "",
+  "corgi_push.no_remote": "",
+  "corgi_push.no_remotes": "",
+  "corgi_push.nothing_to_push": "",
+  "corgi_push.outgoing": "",
+  "corgi_push.push": "",
+  "corgi_push.push_many_tags": "",
+  "corgi_push.push_tag": "",
+  "corgi_push.push_tags": "",
+  "corgi_push.remote_branch_hint": "",
+  "corgi_push.retry": "",
+  "corgi_push.select_commit": "",
+  "corgi_push.select_target": ""
+}

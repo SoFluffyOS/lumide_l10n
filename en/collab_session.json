@@ -1,0 +1,64 @@
+{
+  "collab_session.already_shared": "\"{name}\" is already shared.",
+  "@collab_session.already_shared": {
+    "description": "{name} is a terminal's or an Agent Chat's title"
+  },
+  "collab_session.cannot_list_terminals": "Cannot list terminals: {error}",
+  "collab_session.cannot_open_terminal": "Cannot open {owner}'s terminal: {error}",
+  "collab_session.cannot_share_chat": "Cannot share the Agent Chat: {error}",
+  "collab_session.cannot_share_terminal": "Cannot share the terminal: {error}",
+  "collab_session.chat_not_shared": "This Agent Chat is not shared.",
+  "collab_session.chat_switched": "Stopped sharing the Agent Chat: it now shows another session. Share it again to let guests see this one.",
+  "collab_session.comments_left": "{count, plural, one {{author} left you an agent comment. Read it on the code, then send it to the agent or remove it.} other {{author} left you # agent comments. Read them on the code, then send them to the agent or remove them.}}",
+  "collab_session.forgot": "Forgot {name}. You'll compare a code again the next time you pair.",
+  "collab_session.joined_you": "Joined you · paired {day}",
+  "@collab_session.joined_you": {
+    "description": "{day} is a date such as 2026-11-23"
+  },
+  "collab_session.message_no_agent": "{author}'s message did not reach the agent: connect one in \"{title}\" first.",
+  "collab_session.named_not_shared": "\"{name}\" is not shared.",
+  "collab_session.no_contacts": "No contacts yet.",
+  "collab_session.no_devices": "No paired devices.",
+  "collab_session.no_guest_terminal": "No guest has a terminal open on this machine.",
+  "collab_session.not_sent": "Not sent to the agent: {reason}",
+  "@collab_session.not_sent": {
+    "description": "{reason} is why, in English as guests hear it"
+  },
+  "collab_session.not_sent_message": "Not sent to the agent: {author}'s message. {reason}",
+  "collab_session.not_signed_in": "Not signed in to GitHub.",
+  "collab_session.only_own_terminals": "Only your own running terminals can be shared.",
+  "collab_session.open_chat_to_share": "Open an Agent Chat to share it.",
+  "collab_session.open_terminal_to_share": "Open a terminal to share it.",
+  "collab_session.opened_by": "Opened by {owner}",
+  "collab_session.opened_terminal_message": "What they type is listed in Output → Shared Terminals.",
+  "collab_session.opened_terminal_title": "{name} opened a terminal on this machine",
+  "collab_session.pick_contact": "Select a contact to remove",
+  "collab_session.pick_device": "Select a device to forget",
+  "collab_session.pick_guest_terminal": "Select a guest's terminal to watch",
+  "collab_session.plugin_description": "Edit together with anyone from a link, in Lumide or their browser. Share terminals and Agent Chats, and follow each other.",
+  "collab_session.plugin_name": "Sharing",
+  "@collab_session.plugin_name": {
+    "description": "The built-in plugin's name in the Plugins pane"
+  },
+  "collab_session.plugin_overview": "Edit together, live.\n\n- **Share**: click the share button and send the link. People join in Lumide or right in their browser, with no account, and you let each one in.\n- **Roles**: Viewer reads, Editor edits and saves, Trusted also runs terminals, tasks and Git on your machine.\n- **Your setup for everyone**: guests get your language servers, Git status and editor settings.\n- **Live carets and follow**: see everyone's cursors, and follow anyone.\n- **Terminals and Agent Chats**: share one to watch live; trusted guests can type in it.\n- **Your folders, your choice**: guests reach only the folders you share.\n\nLinks go through `relay.lumide.dev`, with your own Cloudflare tunnel as a backup. Connections are encrypted end to end.\n",
+  "@collab_session.plugin_overview": {
+    "description": "Markdown. Keep the formatting and relay.lumide.dev as they are"
+  },
+  "collab_session.removed_contact": "Removed {login} from your contacts.",
+  "collab_session.set_client_id": "Set a GitHub client ID in Settings to sign in.",
+  "collab_session.share_workspace_first": "Share the workspace first.",
+  "collab_session.sharing_chat": "Sharing \"{title}\". Guests can watch it and leave you agent comments; trusted guests can message the agent.",
+  "collab_session.sharing_terminal": "Sharing \"{name}\". Editors can watch it, and trusted guests can type in it.",
+  "collab_session.sign_in_failed": "Signing in to GitHub failed: {error}",
+  "collab_session.sign_in_title": "Sign in with GitHub",
+  "collab_session.signed_in": "Signed in to GitHub as {login}.",
+  "collab_session.signed_out": "Signed out of GitHub ({login}).",
+  "collab_session.stopped_sharing_named": "Stopped sharing \"{name}\".",
+  "collab_session.terminal_closed": "{owner}'s terminal has closed.",
+  "collab_session.terminal_not_shared": "This terminal is not shared.",
+  "collab_session.watch": "Watch",
+  "@collab_session.watch": {
+    "description": "Notification button: opens a guest's terminal to watch it"
+  },
+  "collab_session.you_joined": "You joined them"
+}

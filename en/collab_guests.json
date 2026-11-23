@@ -1,0 +1,60 @@
+{
+  "collab_guests.allow_as": "Allow as {role}",
+  "@collab_guests.allow_as": {
+    "description": "Button. {role} is Viewer, Editor or Trusted"
+  },
+  "collab_guests.compare_code": "Check that {name} sees this same code before you let them in.",
+  "collab_guests.decline": "Decline",
+  "collab_guests.from": "From {from}.",
+  "collab_guests.from_address": "{address}, not signed in to GitHub",
+  "@collab_guests.from_address": {
+    "description": "Where someone asking to join comes from; goes into {from}. {address} is a network address"
+  },
+  "collab_guests.from_github": "GitHub user {login}",
+  "@collab_guests.from_github": {
+    "description": "Where someone asking to join comes from; goes into {from}"
+  },
+  "collab_guests.from_internet": "the internet, not signed in to GitHub",
+  "@collab_guests.from_internet": {
+    "description": "Where someone asking to join comes from; goes into {from}"
+  },
+  "collab_guests.from_with_code": "From {from}. They should see code {code}.",
+  "collab_guests.language_server": "Language server",
+  "collab_guests.let_in_as": "Let them in as",
+  "@collab_guests.let_in_as": {
+    "description": "Section heading above the role picker"
+  },
+  "collab_guests.remove_guest": "Remove {name}",
+  "collab_guests.request_ended": "{guest}'s request has ended; {server} did not restart.",
+  "collab_guests.restart": "Restart",
+  "collab_guests.restart_dialog_message": "It stops and starts again on this machine, for you and every guest. Guests reconnect once it is ready.",
+  "collab_guests.restart_notice_message": "It restarts for everyone, you included. Nothing restarts unless you agree.",
+  "collab_guests.restart_title": "{guest} asks to restart {server}",
+  "@collab_guests.restart_title": {
+    "description": "{server} is a language server's name"
+  },
+  "collab_guests.review": "Review…",
+  "@collab_guests.review": {
+    "description": "Notification button: opens the request to answer it"
+  },
+  "collab_guests.role": "Role",
+  "@collab_guests.role": {
+    "description": "Tooltip of a guest's role dropdown"
+  },
+  "collab_guests.role_editor": "Editor",
+  "@collab_guests.role_editor": {
+    "description": "A guest's role: also edits and saves files"
+  },
+  "collab_guests.role_editor_detail": "Also edits and saves files",
+  "collab_guests.role_trusted": "Trusted",
+  "@collab_guests.role_trusted": {
+    "description": "A guest's role: also runs terminals and tasks on the host's machine"
+  },
+  "collab_guests.role_trusted_detail": "Also runs terminals and tasks on this machine",
+  "collab_guests.role_viewer": "Viewer",
+  "@collab_guests.role_viewer": {
+    "description": "A guest's role: reads files and follows along"
+  },
+  "collab_guests.role_viewer_detail": "Reads files and follows along",
+  "collab_guests.wants_to_join": "{name} wants to join"
+}

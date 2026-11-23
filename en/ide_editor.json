@@ -1,0 +1,152 @@
+{
+  "ide_editor.binary_file": "Binary file",
+  "ide_editor.binary_not_displayed": "This file is not displayed because it is binary",
+  "ide_editor.cancel": "Cancel",
+  "ide_editor.change_color_format": "Change format",
+  "@ide_editor.change_color_format": {
+    "description": "Color picker: switches between color notations"
+  },
+  "ide_editor.close": "Close",
+  "ide_editor.copied": "Copied {text}",
+  "@ide_editor.copied": {
+    "description": "{text} is the path just copied"
+  },
+  "ide_editor.copy_absolute_path": "Copy Absolute Path",
+  "ide_editor.copy_hash": "Copy Hash",
+  "ide_editor.copy_path": "Copy Path",
+  "ide_editor.copy_relative_path": "Copy Relative Path",
+  "ide_editor.could_not_list": "Could not list {folder}: {error}",
+  "ide_editor.empty_folder": "Empty folder",
+  "ide_editor.failed_to_load": "Failed to load file",
+  "ide_editor.filter_folder": "Filter {folder}…",
+  "@ide_editor.filter_folder": {
+    "description": "Placeholder of the breadcrumb's folder filter. {folder} is the folder's name"
+  },
+  "ide_editor.filter_symbols": "Filter symbols…",
+  "ide_editor.format_timeout_message": "Formatting {name} took longer than {seconds}s, so it was saved as is.",
+  "@ide_editor.format_timeout_message": {
+    "description": "{name} is a file name, {seconds} a number of seconds"
+  },
+  "ide_editor.inspect_commit": "Inspect Commit ({hash})",
+  "@ide_editor.inspect_commit": {
+    "description": "Git blame tooltip. {hash} is a short commit hash"
+  },
+  "ide_editor.json_viewer_failed": "Unable to open JSON Viewer: {error}",
+  "ide_editor.lens_debug": "Debug",
+  "@ide_editor.lens_debug": {
+    "description": "Code lens above main or a test (verb)"
+  },
+  "ide_editor.lens_debug_tests": "Debug Tests",
+  "ide_editor.lens_profile": "Profile",
+  "@ide_editor.lens_profile": {
+    "description": "Code lens above main: run in profile mode (verb)"
+  },
+  "ide_editor.lens_run": "Run",
+  "@ide_editor.lens_run": {
+    "description": "Code lens above main or a test (verb)"
+  },
+  "ide_editor.lens_run_tests": "Run Tests",
+  "ide_editor.lens_run_with_state": "{state}Run",
+  "@ide_editor.lens_run_with_state": {
+    "description": "Code lens above a test. {state} is the last result's mark and a space, or nothing"
+  },
+  "ide_editor.loading": "Loading…",
+  "ide_editor.loading_line_changes": "Loading line changes...",
+  "ide_editor.long_lines_wrap": "Long lines wrap",
+  "@ide_editor.long_lines_wrap": {
+    "description": "Status chip: lines past a length wrap"
+  },
+  "ide_editor.long_lines_wrap_tooltip": "Lines over {columns} columns wrap even with Soft Wrap off, so they stay quick to scroll. Change it in Settings > Editor > Long Line Wrap.",
+  "@ide_editor.long_lines_wrap_tooltip": {
+    "description": "{columns} is a number, such as 12,000"
+  },
+  "ide_editor.mode_preview": "Preview",
+  "@ide_editor.mode_preview": {
+    "description": "Editor header: show the rendered preview (noun)"
+  },
+  "ide_editor.mode_source": "Edit Source",
+  "ide_editor.mode_split": "Split View",
+  "ide_editor.more_not_shown": "{count} more not shown",
+  "ide_editor.no_encodings_found": "No encodings found",
+  "ide_editor.no_file_templates": "No file snippet templates are available for this language.",
+  "ide_editor.no_matching_files": "No matching files",
+  "ide_editor.no_matching_symbols": "No matching symbols",
+  "ide_editor.open_anyway_as_text": "Open Anyway as Text",
+  "ide_editor.open_with_default_app": "Open with Default App",
+  "ide_editor.open_workspace_for_snippets": "Open a workspace to configure its snippets.",
+  "ide_editor.pick_color": "Pick a color",
+  "ide_editor.postfix_detail": "Postfix: {description}",
+  "@ide_editor.postfix_detail": {
+    "description": "Completion detail. {description} is code, such as if (expr) {}"
+  },
+  "ide_editor.preview_dark": "Preview in Dark Theme",
+  "ide_editor.preview_light": "Preview in Light Theme",
+  "ide_editor.rename_cancelled": "Rename was cancelled.",
+  "ide_editor.rename_failed": "Rename failed. Check the language server logs.",
+  "ide_editor.rename_no_edits": "No rename edits were returned.",
+  "ide_editor.rename_partial": "Rename could not update every affected file.",
+  "ide_editor.rename_prepare_failed": "Could not prepare symbol rename.",
+  "ide_editor.reopen": "Reopen",
+  "@ide_editor.reopen": {
+    "description": "Button (verb)"
+  },
+  "ide_editor.reopen_discard_message": "Reopening will reload this file from disk and discard unsaved changes.",
+  "ide_editor.reopen_with_encoding": "Reopen with Encoding",
+  "@ide_editor.reopen_with_encoding": {
+    "description": "Dialog title"
+  },
+  "ide_editor.reopen_with_encoding_menu": "Reopen with Encoding...",
+  "ide_editor.reopen_with_encoding_tooltip": "Decode file from disk",
+  "ide_editor.retry": "Retry",
+  "ide_editor.save_with_encoding": "Save with Encoding",
+  "@ide_editor.save_with_encoding": {
+    "description": "Dialog title"
+  },
+  "ide_editor.save_with_encoding_menu": "Save with Encoding...",
+  "ide_editor.save_with_encoding_tooltip": "Convert on save",
+  "ide_editor.saved_without_formatting": "Saved without formatting",
+  "ide_editor.saving_message": "Writing {name} to disk.",
+  "ide_editor.saving_title": "Saving {name}…",
+  "@ide_editor.saving_title": {
+    "description": "{name} is a file name"
+  },
+  "ide_editor.search_encodings": "Search encodings...",
+  "ide_editor.select_file_template": "Select a file snippet template",
+  "ide_editor.session_ended": "Editor session ended",
+  "ide_editor.snippet_open_failed": "Could not open {path}: {error}",
+  "ide_editor.snippets_title": "Snippets",
+  "@ide_editor.snippets_title": {
+    "description": "Title of notifications about snippets"
+  },
+  "ide_editor.surround_section_code": "Code",
+  "@ide_editor.surround_section_code": {
+    "description": "Surround With picker section: Lumide's own wraps, such as if and try"
+  },
+  "ide_editor.surround_section_snippets": "Snippets",
+  "ide_editor.surround_section_widgets": "Widgets",
+  "@ide_editor.surround_section_widgets": {
+    "description": "Surround With picker section: Flutter widget wraps"
+  },
+  "ide_editor.surround_with": "Surround With",
+  "@ide_editor.surround_with": {
+    "description": "Title of the picker that wraps code"
+  },
+  "ide_editor.symbol_cannot_be_renamed": "The symbol cannot be renamed.",
+  "ide_editor.symbol_name_empty": "Symbol name cannot be empty.",
+  "ide_editor.symbol_renamed": "Symbol renamed.",
+  "ide_editor.typed_file": "{kind} file",
+  "@ide_editor.typed_file": {
+    "description": "A file's kind. {kind} is its extension in capitals, such as ZIP"
+  },
+  "ide_editor.undo": "Undo",
+  "@ide_editor.undo": {
+    "description": "Notification button (verb)"
+  },
+  "ide_editor.unsaved_changes": "This file has unsaved changes",
+  "ide_editor.user_snippets_unavailable": "The user snippet directory is unavailable.",
+  "ide_editor.vim_description": "Edit with Vim's modes, motions, operators, registers and : commands.",
+  "ide_editor.vim_name": "Vim Mode",
+  "@ide_editor.vim_name": {
+    "description": "Built-in plugin name"
+  }
+}

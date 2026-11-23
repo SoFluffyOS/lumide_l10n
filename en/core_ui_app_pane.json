@@ -1,0 +1,17 @@
+{
+  "core_ui_app_pane.custom": "Custom",
+  "@core_ui_app_pane.custom": {
+    "description": "A hosted app's size the user typed"
+  },
+  "core_ui_app_pane.desktop": "Desktop",
+  "core_ui_app_pane.fit": "Fit",
+  "@core_ui_app_pane.fit": {
+    "description": "A hosted app's size: fills the tab"
+  },
+  "core_ui_app_pane.phone": "Phone",
+  "core_ui_app_pane.size": "Size: {size}",
+  "@core_ui_app_pane.size": {
+    "description": "Tooltip of the size menu, such as 'Size: Phone 390×844 @3x'"
+  },
+  "core_ui_app_pane.tablet": "Tablet"
+}

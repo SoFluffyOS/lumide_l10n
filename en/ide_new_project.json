@@ -1,0 +1,79 @@
+{
+  "ide_new_project.browse": "Browse…",
+  "ide_new_project.cancel": "Cancel",
+  "ide_new_project.cannot_run_git": "Cannot run git: {error}",
+  "ide_new_project.create": "Create",
+  "@ide_new_project.create": {
+    "description": "Button: create the project"
+  },
+  "ide_new_project.create_in": "Create In",
+  "@ide_new_project.create_in": {
+    "description": "Title of the folder picker for where the project goes"
+  },
+  "ide_new_project.creates_at": "Creates {path}",
+  "@ide_new_project.creates_at": {
+    "description": "{path} is the folder the project will be created in"
+  },
+  "ide_new_project.creating": "Creating…",
+  "@ide_new_project.creating": {
+    "description": "Disabled button while the project is created"
+  },
+  "ide_new_project.creating_status": "Creating the project…",
+  "ide_new_project.git_not_set_up": "Git wasn't set up: {reason}",
+  "ide_new_project.init_git": "Initialize Git Repository",
+  "ide_new_project.location": "Location",
+  "ide_new_project.more": "More",
+  "@ide_new_project.more": {
+    "description": "Heading of the template's advanced options"
+  },
+  "ide_new_project.name": "Name",
+  "@ide_new_project.name": {
+    "description": "Label of the project's name field"
+  },
+  "ide_new_project.name_exists": "{name} already exists in this folder.",
+  "ide_new_project.name_has_separator": "A name can't contain / or \\.",
+  "ide_new_project.name_not_allowed": "This name isn't allowed here.",
+  "ide_new_project.name_rule_or_package_name": "{rule} Or set a Package Name under More.",
+  "@ide_new_project.name_rule_or_package_name": {
+    "description": "{rule} is the template's rule for names, a sentence"
+  },
+  "ide_new_project.name_to_see_destination": "Name the project to see where it goes.",
+  "ide_new_project.new_window": "New Window",
+  "ide_new_project.no_templates": "No templates yet. Plugins add them, such as the Flutter plugin.",
+  "ide_new_project.no_templates_match": "No templates match.",
+  "ide_new_project.not_created": "The project wasn't created.",
+  "ide_new_project.open_in": "Open in",
+  "@ide_new_project.open_in": {
+    "description": "Before a picker: New Window or This Window"
+  },
+  "ide_new_project.open_window_failed": "Failed to open a window: {error}",
+  "ide_new_project.opening": "Opening…",
+  "ide_new_project.package_name": "Package Name",
+  "ide_new_project.package_name_note": "Leave empty to use the name.",
+  "ide_new_project.pick_at_least_one": "Pick at least one.",
+  "ide_new_project.plugin_did_not_create": "{plugin} finished, but {path} wasn't created.",
+  "@ide_new_project.plugin_did_not_create": {
+    "description": "{plugin} is the name of what made the template, such as a plugin"
+  },
+  "ide_new_project.project_created": "Project Created",
+  "@ide_new_project.project_created": {
+    "description": "Notification title"
+  },
+  "ide_new_project.pub_get_failed": "The plugin was created, but pub get failed:\n{output}",
+  "@ide_new_project.pub_get_failed": {
+    "description": "{output} is the last lines pub printed. Keep 'pub get'"
+  },
+  "ide_new_project.recent": "Recent",
+  "@ide_new_project.recent": {
+    "description": "Sidebar group of the recently used templates"
+  },
+  "ide_new_project.same_as_name": "Same as the name",
+  "ide_new_project.search_templates": "Search templates",
+  "ide_new_project.this_window": "This Window",
+  "ide_new_project.title": "New Project",
+  "@ide_new_project.title": {
+    "description": "New Project dialog title"
+  },
+  "ide_new_project.try_again": "Try Again",
+  "ide_new_project.value_not_valid": "This value isn't valid."
+}

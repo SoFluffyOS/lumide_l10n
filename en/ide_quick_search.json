@@ -1,0 +1,47 @@
+{
+  "ide_quick_search.commands_hint": "Type a command...",
+  "ide_quick_search.dismiss": "Dismiss",
+  "@ide_quick_search.dismiss": {
+    "description": "Screen reader label of the barrier that closes the search"
+  },
+  "ide_quick_search.document_symbols_hint": "Search document symbols...",
+  "ide_quick_search.files_hint": "Search files by name...",
+  "ide_quick_search.hide_gitignored": "Hide Gitignored Files",
+  "ide_quick_search.mode_commands": ">commands",
+  "@ide_quick_search.mode_commands": {
+    "description": "Search mode: typing > searches commands. Keep the >"
+  },
+  "ide_quick_search.mode_files": "files",
+  "@ide_quick_search.mode_files": {
+    "description": "Search mode hint: typing nothing before the query searches files"
+  },
+  "ide_quick_search.mode_symbols": "@symbols",
+  "@ide_quick_search.mode_symbols": {
+    "description": "Search mode: typing @ searches the file's symbols. Keep the @"
+  },
+  "ide_quick_search.mode_workspace": "#workspace",
+  "@ide_quick_search.mode_workspace": {
+    "description": "Search mode: typing # searches the workspace's symbols. Keep the #"
+  },
+  "ide_quick_search.navigate_here": "Navigate here (keep search open)",
+  "ide_quick_search.no_file_language_server": "No language server is running for this file type.",
+  "ide_quick_search.no_results": "No results found",
+  "ide_quick_search.no_workspace_language_server": "No language server is running in this workspace.",
+  "ide_quick_search.only_files_in": "Only files in {folder}",
+  "@ide_quick_search.only_files_in": {
+    "description": "{folder} is a workspace folder's name"
+  },
+  "ide_quick_search.open_file_first": "Open a file first to search for document symbols.",
+  "ide_quick_search.open_in_editor": "Open in editor (keep search open)",
+  "ide_quick_search.open_without_closing": "open without closing",
+  "@ide_quick_search.open_without_closing": {
+    "description": "After the → key: opening the result keeps the search open"
+  },
+  "ide_quick_search.recent_files": "Recent Files",
+  "ide_quick_search.show_gitignored": "Show Gitignored Files",
+  "ide_quick_search.type_prefix": "Type: ",
+  "@ide_quick_search.type_prefix": {
+    "description": "Before the list of search modes the user can type, such as @symbols"
+  },
+  "ide_quick_search.workspace_symbols_hint": "Search workspace symbols..."
+}

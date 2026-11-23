@@ -1,0 +1,203 @@
+{
+  "collab_share.add": "Add",
+  "@collab_share.add": {
+    "description": "Button: adds the typed GitHub login"
+  },
+  "collab_share.add_login_hint": "Add a GitHub login, such as octocat",
+  "@collab_share.add_login_hint": {
+    "description": "Text field hint. octocat is a GitHub login and stays as it is"
+  },
+  "collab_share.anyone_with_link": "Anyone with the Link",
+  "collab_share.cancel": "Cancel",
+  "collab_share.cancelled": "Sharing cancelled.",
+  "collab_share.cannot_share": "Cannot share this workspace: {error}",
+  "collab_share.cannot_share_guest": "You can't share someone else's session. Ask the host to invite people.",
+  "collab_share.cannot_share_remote": "You can't share a workspace on {host} from here: sharing serves files from this computer. Open the folder in a local window to share it.",
+  "@collab_share.cannot_share_remote": {
+    "description": "{host} names where the workspace lives, such as an SSH host"
+  },
+  "collab_share.cannot_share_web": "Lumide in a browser can't share a workspace.",
+  "collab_share.cannot_share_windows": "Sharing from Windows is not available yet. You can still join others' sessions.",
+  "collab_share.change": "Change",
+  "@collab_share.change": {
+    "description": "Button: change the relay"
+  },
+  "collab_share.chat_agent_note": "The agent runs here, as you. When a trusted guest asks it something, Lumide refuses its file, terminal and permission requests outside the shared folders until it answers. What an agent does without asking, such as reading a file itself, is beyond Lumide's reach.",
+  "collab_share.chat_title": "Share this Agent Chat?",
+  "collab_share.chat_unshared": "{count, plural, one {You don't share {names}. Guests see what the chat says about files there as hidden: their names, contents, diffs and terminal lines.} other {You don't share # folders ({names}). Guests see what the chat says about files there as hidden: their names, contents, diffs and terminal lines.}}",
+  "@collab_share.chat_unshared": {
+    "description": "{names} is the folders' names, separated by commas"
+  },
+  "collab_share.copied": "Copied",
+  "@collab_share.copied": {
+    "description": "The Copy button once the link is copied"
+  },
+  "collab_share.copy": "Copy",
+  "@collab_share.copy": {
+    "description": "Button: copies an invite link"
+  },
+  "collab_share.discard_and_stop": "Discard and Stop",
+  "collab_share.done": "Done",
+  "collab_share.folder_back_message": "It is not shared with guests until you share it again.",
+  "collab_share.folder_back_title": "{name} is back",
+  "@collab_share.folder_back_title": {
+    "description": "Notification title. {name} is a folder's name"
+  },
+  "collab_share.folders": "Folders",
+  "@collab_share.folders": {
+    "description": "Section heading above the workspace folders to share"
+  },
+  "collab_share.folders_gone": "The folders you picked are no longer in the workspace.",
+  "collab_share.getting_ready": "Getting your invite link ready. The first time takes a little longer.",
+  "collab_share.guests_join_as": "Guests join as",
+  "@collab_share.guests_join_as": {
+    "description": "Section heading above the role picker: Viewer, Editor or Trusted"
+  },
+  "collab_share.hide_progress": "Hide",
+  "@collab_share.hide_progress": {
+    "description": "Button: hides the progress dialog while sharing starts"
+  },
+  "collab_share.idle_message": "No one has been connected for a while. Keep sharing if you are still waiting for someone: the invite link stops working once sharing stops.",
+  "collab_share.idle_title": "Sharing stops in 5 minutes",
+  "collab_share.invite_copied": "Invite link copied. You let in each person who opens it.",
+  "collab_share.invite_link": "Invite link",
+  "collab_share.invite_link_detail": "Opens in a browser, or in Lumide for people who have it",
+  "collab_share.keep_sharing": "Keep Sharing",
+  "collab_share.kept_message": "They are in folders you stopped sharing. Open them to keep the changes in their editors, or stop sharing without them.",
+  "collab_share.kept_notice_message": "You stopped sharing their folder. Open them to keep or discard the changes; they are lost once you stop sharing.",
+  "collab_share.kept_notice_title_one": "Guests left unsaved changes in {name}",
+  "@collab_share.kept_notice_title_one": {
+    "description": "Notification title. {name} is a file name"
+  },
+  "collab_share.kept_title": "{count, plural, one {Guests left unsaved changes in a file} other {Guests left unsaved changes in # files}}",
+  "collab_share.local_only": "Only people on your network can join. Set a relay or turn on Share Through Your Own Tunnel in Settings to share over the internet.",
+  "collab_share.lumide_link": "Lumide link",
+  "collab_share.lumide_link_detail": "Opens straight in Lumide",
+  "collab_share.needs_openssl": "Sharing needs OpenSSL to make this device's certificate the first time. Install openssl and try again.",
+  "collab_share.network_only": "Only people on your network can join: {reason}.",
+  "@collab_share.network_only": {
+    "description": "{reason} is why_relay_… or why_tunnel…, or both joined by why_both"
+  },
+  "collab_share.no_guests": "No one has joined yet. When someone opens a link, Lumide asks you to let them in.",
+  "collab_share.not_a_login": "\"{text}\" is not a GitHub login.",
+  "collab_share.not_shared": "This workspace is not shared.",
+  "collab_share.on_this_network": "On This Network",
+  "collab_share.only_people_i_choose": "Only People I Choose",
+  "collab_share.open": "Open",
+  "@collab_share.open": {
+    "description": "Notification button: opens guests' unsaved changes"
+  },
+  "collab_share.open_and_stop": "Open and Stop",
+  "collab_share.open_folder": "Open a folder to share it.",
+  "collab_share.other_ways": "Other ways to join",
+  "collab_share.people": "People",
+  "@collab_share.people": {
+    "description": "Section heading above the guests"
+  },
+  "collab_share.reach_local": "People on your network can join. You let in each person.",
+  "collab_share.reach_online": "Anyone with the link can ask to join, from anywhere. You let in each person.",
+  "collab_share.reconnecting_relay": "Reconnecting to {relay}… Meanwhile, only people on your network can join.",
+  "collab_share.reconnecting_tunnel": "Your tunnel is reconnecting… Meanwhile, only people on your network can join.",
+  "collab_share.relay_hint": "Paste the Relay URL from Lumide Relay on your phone, or the address of a relay you run.",
+  "collab_share.relay_invalid": "\"{text}\" is not a relay address, such as wss://relay.example.com.",
+  "collab_share.relay_message": "A relay carries shared workspaces over the internet, for people not on your network. Guests set the same relay. Without one, you share on your network only.",
+  "collab_share.relay_offline_tunnel": "{relay} is offline, so people join through your own tunnel.",
+  "collab_share.relay_paste_first": "Paste a relay address first.",
+  "collab_share.relay_title": "Relay",
+  "@collab_share.relay_title": {
+    "description": "Dialog title: the relay that carries shared workspaces over the internet"
+  },
+  "collab_share.remove": "Remove",
+  "@collab_share.remove": {
+    "description": "Button: removes the relay"
+  },
+  "collab_share.route_none": "No relay set.",
+  "collab_share.route_relay": "Relay: {host}",
+  "@collab_share.route_relay": {
+    "description": "{host} is the relay's host name, such as relay.lumide.dev"
+  },
+  "collab_share.route_tunnel_only": "No relay: through your own tunnel only.",
+  "collab_share.scope_anyone_detail": "No sign-in needed. You let in each person.",
+  "collab_share.scope_chosen_detail": "They sign in with GitHub to join. Everyone else is turned away.",
+  "collab_share.send_link": "Send the link. You let in each person who opens it.",
+  "collab_share.set_relay": "Set Relay",
+  "@collab_share.set_relay": {
+    "description": "Button"
+  },
+  "collab_share.share": "Share",
+  "@collab_share.share": {
+    "description": "Notification button: shares the folder again"
+  },
+  "collab_share.share_agent_chat": "Share Agent Chat",
+  "collab_share.share_chat": "Share Chat",
+  "collab_share.share_terminal": "Share Terminal",
+  "collab_share.share_title": "Share {name}",
+  "@collab_share.share_title": {
+    "description": "Share dialog title. {name} is the workspace's name"
+  },
+  "collab_share.shared_with_parent": "Shared with {parent}, which holds it",
+  "@collab_share.shared_with_parent": {
+    "description": "Under a folder inside a shared one. {parent} is that folder's name"
+  },
+  "collab_share.sharing_click_share": "Sharing. Click the share button for the invite link.",
+  "collab_share.sharing_title": "Sharing {name}",
+  "@collab_share.sharing_title": {
+    "description": "Dialog title. {name} is the workspace's name"
+  },
+  "collab_share.start_sharing": "Start Sharing",
+  "collab_share.status": "{count, plural, =0 {Sharing} one {Sharing · 1 guest} other {Sharing · # guests}}",
+  "@collab_share.status": {
+    "description": "Status bar item while sharing"
+  },
+  "collab_share.status_tooltip": "Manage guests and invite links",
+  "collab_share.step_checking": "Checking {host}",
+  "@collab_share.step_checking": {
+    "description": "Sharing progress step. {host} is the relay's host name"
+  },
+  "collab_share.step_cloudflared": "Downloading cloudflared for your own tunnel, once",
+  "collab_share.step_network": "Starting to share on your network",
+  "collab_share.step_room": "Opening your room on {host}",
+  "collab_share.step_room_and_tunnel": "Opening your room on {host} and your tunnel",
+  "collab_share.step_signing_in": "Signing in to GitHub, to open your room on the relay",
+  "collab_share.step_tunnel": "Opening your own tunnel",
+  "collab_share.stop_sharing": "Stop Sharing",
+  "collab_share.stop_sharing_agent_chat": "Stop Sharing Agent Chat",
+  "collab_share.stop_sharing_terminal": "Stop Sharing Terminal",
+  "collab_share.stopped": "Stopped sharing.",
+  "collab_share.stopped_closed_workspace": "{count, plural, =0 {Stopped sharing: you closed the workspace.} one {Stopped sharing: you closed the workspace. Guests' unsaved changes in a file you had stopped sharing were dropped.} other {Stopped sharing: you closed the workspace. Guests' unsaved changes in # files you had stopped sharing were dropped.}}",
+  "collab_share.stopped_idle": "Stopped sharing: no one was connected for an hour.",
+  "collab_share.stopped_no_folder": "Stopped sharing: no folder you shared is in the workspace any more.",
+  "collab_share.stopped_reason": "Sharing stopped: {reason}",
+  "collab_share.stopping": "Sharing is stopping.",
+  "collab_share.this_workspace": "this workspace",
+  "@collab_share.this_workspace": {
+    "description": "Stands in for the workspace's name in sharing_title"
+  },
+  "collab_share.through_relay": "Through {relay}.",
+  "collab_share.through_relay_or_tunnel": "Through {relay}, or your own tunnel if it goes offline.",
+  "collab_share.through_tunnel": "Through your own tunnel.",
+  "collab_share.toolbar_tooltip": "Sharing",
+  "@collab_share.toolbar_tooltip": {
+    "description": "Title bar button for sharing"
+  },
+  "collab_share.tunnel": "Your own Cloudflare tunnel",
+  "collab_share.tunnel_backup": "Your own Cloudflare tunnel as a backup",
+  "collab_share.use": "Use",
+  "@collab_share.use": {
+    "description": "Button: uses the relay address typed"
+  },
+  "collab_share.watch_guest_terminal": "Watch a Guest's Terminal…",
+  "collab_share.who_can_join": "Who can join",
+  "@collab_share.who_can_join": {
+    "description": "Section heading"
+  },
+  "collab_share.why_both": "{relay}, and {tunnel}",
+  "@collab_share.why_both": {
+    "description": "Joins why the relay and why the tunnel did not work, in network_only"
+  },
+  "collab_share.why_relay_offline": "{host} is offline",
+  "collab_share.why_relay_offline_error": "{host} is offline ({error})",
+  "collab_share.why_relay_sign_in": "{host} needs you to sign in to GitHub",
+  "collab_share.why_tunnel": "your tunnel did not start",
+  "collab_share.why_tunnel_error": "your tunnel did not start ({error})"
+}

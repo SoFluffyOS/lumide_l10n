@@ -1,0 +1,19 @@
+{
+  "acp_problems.dismiss": "Dismiss",
+  "acp_problems.fix": "Fix",
+  "@acp_problems.fix": {
+    "description": "Button (verb)"
+  },
+  "acp_problems.fix_tooltip": "Send the Problems to the Agent to Fix",
+  "acp_problems.gave_up": " · Left after {count} automatic fixes",
+  "@acp_problems.gave_up": {
+    "description": "After the problems title, once the agent stopped fixing them"
+  },
+  "acp_problems.hide_problems": "Hide Problems",
+  "acp_problems.show_problems": "Show Problems",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, one {New # Warning} other {New # Warnings}}} one {{warnings, plural, =0 {New {errors} Error} one {New {errors} Error, # Warning} other {New {errors} Error, # Warnings}}} other {{warnings, plural, =0 {New {errors} Errors} one {New {errors} Errors, # Warning} other {New {errors} Errors, # Warnings}}}}",
+  "@acp_problems.title": {
+    "description": "Title of the problems the last agent turn left"
+  },
+  "acp_problems.tooltip": "Problems the last turn left in the files the agent changed"
+}

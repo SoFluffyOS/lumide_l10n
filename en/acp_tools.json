@@ -1,0 +1,53 @@
+{
+  "acp_tools.action": "action",
+  "@acp_tools.action": {
+    "description": "Stands for an unnamed tool call in: Pending permission: action"
+  },
+  "acp_tools.allowed_by_rule": "Allowed by rule: {rule}",
+  "@acp_tools.allowed_by_rule": {
+    "description": "{rule} is a command prefix the user always allows, such as flutter test"
+  },
+  "acp_tools.asking_user": "Asking user",
+  "acp_tools.changed_files": "{count, plural, one {Changed # file} other {Changed # files}}",
+  "@acp_tools.changed_files": {
+    "description": "What a command changed"
+  },
+  "acp_tools.changed_files_and_more": "{count, plural, one {Changed # file and {more} more} other {Changed # files and {more} more}}",
+  "@acp_tools.changed_files_and_more": {
+    "description": "What a command changed: files shown, and how many more"
+  },
+  "acp_tools.click_open": "Click to open {path}",
+  "acp_tools.click_view_diff": "Click to view diff",
+  "acp_tools.click_view_output": "Click to view command output",
+  "acp_tools.command": "Command",
+  "@acp_tools.command": {
+    "description": "Title of a command the agent runs, when it has no name"
+  },
+  "acp_tools.copied": "Copied",
+  "acp_tools.copy_command": "Copy Command",
+  "acp_tools.copy_output": "Copy Output",
+  "acp_tools.edit_rule": "Edit Rule",
+  "acp_tools.ended": "Ended",
+  "@acp_tools.ended": {
+    "description": "A command that stopped"
+  },
+  "acp_tools.exit_code": "Exit {code}",
+  "@acp_tools.exit_code": {
+    "description": "A command that ended with this exit code"
+  },
+  "acp_tools.hide_terminal": "Hide Terminal",
+  "acp_tools.nothing_printed": "Nothing printed",
+  "acp_tools.nothing_printed_yet": "Nothing printed yet",
+  "acp_tools.open_in_terminal_pane": "Open in Terminal Pane",
+  "acp_tools.pending_permission": "Pending permission: {title}",
+  "acp_tools.permission_granted": "Permission granted",
+  "acp_tools.replied_to_agent": "Replied to agent",
+  "acp_tools.review_changes": "Review Changes",
+  "acp_tools.running": "Running",
+  "@acp_tools.running": {
+    "description": "A command that is still going"
+  },
+  "acp_tools.show_output": "Show Output",
+  "acp_tools.show_terminal": "Show Terminal",
+  "acp_tools.writing_to_file": "Writing to file: {title}"
+}

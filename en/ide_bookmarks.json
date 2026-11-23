@@ -1,0 +1,44 @@
+{
+  "ide_bookmarks.add_bookmark": "Add Bookmark",
+  "ide_bookmarks.bookmark": "Bookmark",
+  "@ide_bookmarks.bookmark": {
+    "description": "Noun: tooltip of an unnamed bookmark in the editor gutter"
+  },
+  "ide_bookmarks.cancel": "Cancel",
+  "ide_bookmarks.empty": "No bookmarks yet",
+  "ide_bookmarks.filter_hint": "Filter bookmarks...",
+  "ide_bookmarks.go_to_line": "Go to line {line}",
+  "ide_bookmarks.line": "Line {line}",
+  "@ide_bookmarks.line": {
+    "description": "Title of a bookmark whose line is empty. {line} is the line number"
+  },
+  "ide_bookmarks.name_bookmark": "Name Bookmark…",
+  "ide_bookmarks.name_label": "Name",
+  "@ide_bookmarks.name_label": {
+    "description": "Noun: label of the bookmark name field"
+  },
+  "ide_bookmarks.name_title": "Name Bookmark",
+  "@ide_bookmarks.name_title": {
+    "description": "Dialog title for naming a bookmark"
+  },
+  "ide_bookmarks.no_match": "No bookmarks match",
+  "ide_bookmarks.remove": "Remove",
+  "@ide_bookmarks.remove": {
+    "description": "Context menu item: removes a bookmark"
+  },
+  "ide_bookmarks.remove_all": "Remove All",
+  "ide_bookmarks.remove_all_message": "{count, plural, one {This removes the # bookmark of this workspace.} other {This removes the # bookmarks of this workspace.}}",
+  "ide_bookmarks.remove_all_title": "Remove All Bookmarks?",
+  "ide_bookmarks.remove_bookmark": "Remove Bookmark",
+  "ide_bookmarks.rename": "Rename…",
+  "ide_bookmarks.rename_bookmark": "Rename Bookmark…",
+  "ide_bookmarks.save": "Save",
+  "ide_bookmarks.title": "Bookmarks",
+  "@ide_bookmarks.title": {
+    "description": "Bookmarks pane title, and the editor menu's Bookmarks submenu"
+  },
+  "ide_bookmarks.title_count": "Bookmarks · {count}",
+  "@ide_bookmarks.title_count": {
+    "description": "Bookmarks pane title. {count} is the number of bookmarks"
+  }
+}

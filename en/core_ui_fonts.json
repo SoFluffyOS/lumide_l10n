@@ -1,0 +1,31 @@
+{
+  "core_ui_fonts.default_font": "Default",
+  "@core_ui_fonts.default_font": {
+    "description": "The platform's default font, picked when no font is set"
+  },
+  "core_ui_fonts.monospace_only": "Show only monospace fonts",
+  "core_ui_fonts.no_fonts": "No fonts found",
+  "core_ui_fonts.sample_text": "The quick brown fox 123",
+  "@core_ui_fonts.sample_text": {
+    "description": "Sample text the font picker shows each font in; any short text with letters and digits works"
+  },
+  "core_ui_fonts.search_hint": "Search fonts...",
+  "core_ui_fonts.source": "{source, select, system {System} google {Google} other {Default}}",
+  "@core_ui_fonts.source": {
+    "description": "Where a font comes from: installed on the computer, Google Fonts, or the platform default"
+  },
+  "core_ui_fonts.source_font": "{source, select, system {System font} google {Google font} other {Default font}}",
+  "@core_ui_fonts.source_font": {
+    "description": "Tooltip of the font picker button"
+  },
+  "core_ui_fonts.source_monospace": "{source} / monospace",
+  "@core_ui_fonts.source_monospace": {
+    "description": "Beside a font in the picker. {source} is System, Google or Default"
+  },
+  "core_ui_fonts.system_default": "System default",
+  "core_ui_fonts.title": "Font Family",
+  "@core_ui_fonts.title": {
+    "description": "Title of the font picker"
+  },
+  "core_ui_fonts.use_platform_default": "Use the platform default font"
+}

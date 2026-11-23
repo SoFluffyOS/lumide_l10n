@@ -1,0 +1,13 @@
+{
+  "remote_ssh.cannot_download": "",
+  "remote_ssh.cannot_reach": "",
+  "remote_ssh.damaged": "",
+  "remote_ssh.download_failed": "",
+  "remote_ssh.forward_stopped": "",
+  "remote_ssh.install_failed": "",
+  "remote_ssh.no_local_bundle": "",
+  "remote_ssh.no_release_server": "",
+  "remote_ssh.no_release_server_yet": "",
+  "remote_ssh.unsupported_host": "",
+  "remote_ssh.upload_timeout": ""
+}

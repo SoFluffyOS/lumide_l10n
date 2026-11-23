@@ -1,0 +1,23 @@
+{
+  "ide_editor_core.close": "Close",
+  "ide_editor_core.code_actions": "{count, plural, one {Code actions, # item} other {Code actions, # items}}",
+  "@ide_editor_core.code_actions": {
+    "description": "Screen reader label of the code actions popup"
+  },
+  "ide_editor_core.copy_diagnostics": "Copy Diagnostics",
+  "ide_editor_core.diff_popup": "Diff popup",
+  "ide_editor_core.documentation": "Documentation",
+  "@ide_editor_core.documentation": {
+    "description": "Screen reader label of the hover card"
+  },
+  "ide_editor_core.function_signature": "Function signature: {signature}",
+  "ide_editor_core.go_to_definition": "Go to definition",
+  "ide_editor_core.revert": "Revert",
+  "@ide_editor_core.revert": {
+    "description": "Diff popup button (verb): undoes the change"
+  },
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} of {total}",
+  "@ide_editor_core.type_hierarchy_entry": {
+    "description": "Screen reader label of a type hierarchy entry"
+  }
+}

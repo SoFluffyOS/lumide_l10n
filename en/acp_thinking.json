@@ -1,0 +1,25 @@
+{
+  "acp_thinking.awaiting": "Awaiting the future...",
+  "acp_thinking.building": "Building the tree (and then climbing it)...",
+  "acp_thinking.camouflaging": "Camouflaging the background processes...",
+  "acp_thinking.curling_up": "Curling up with a good script...",
+  "acp_thinking.darting": "Dart-ing through the snowdrift...",
+  "acp_thinking.digging": "Digging a new burrow for these files...",
+  "acp_thinking.hot_reloading": "Hot-reloading the den...",
+  "acp_thinking.lighter": "Keeping things lighter than VS Code...",
+  "acp_thinking.listening": "Listening for syntax errors in the tundra...",
+  "acp_thinking.optimizing": "Optimizing for maximum fluff, minimum bloat...",
+  "acp_thinking.painting": "Painting the widget tree frost-white...",
+  "acp_thinking.pouncing": "Pouncing on bugs under the snow...",
+  "@acp_thinking.pouncing": {
+    "description": "A playful status while the agent thinks; Lumide mascot is a fox in the snow"
+  },
+  "acp_thinking.refusing": "Refusing to load neon gradients...",
+  "acp_thinking.rendering": "Rendering a very fluffy UI...",
+  "acp_thinking.sharpening": "Sharpening the minimalist edges...",
+  "acp_thinking.shedding": "Shedding legacy code...",
+  "acp_thinking.sniffing": "Sniffing out memory leaks...",
+  "acp_thinking.sweeping": "Sweeping the UI clean...",
+  "acp_thinking.thinking": "Thinking...",
+  "acp_thinking.tracking": "Tracking footprints in the codebase..."
+}

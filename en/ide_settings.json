@@ -1,0 +1,356 @@
+{
+  "ide_settings.all_languages": "All Languages",
+  "@ide_settings.all_languages": {
+    "description": "Editor settings for every language, rather than one"
+  },
+  "ide_settings.apply_to_this_window": "Apply to This Window",
+  "ide_settings.auto_update_all": "All Plugins",
+  "@ide_settings.auto_update_all": {
+    "description": "Which plugins update automatically"
+  },
+  "ide_settings.auto_update_official": "Official Plugins Only",
+  "@ide_settings.auto_update_official": {
+    "description": "Which plugins update automatically"
+  },
+  "ide_settings.background_image_hint": "Path to image file...",
+  "ide_settings.browse": "Browse",
+  "@ide_settings.browse": {
+    "description": "Button: pick a file"
+  },
+  "ide_settings.built_in": "Built-in",
+  "@ide_settings.built_in": {
+    "description": "Under the default icon theme"
+  },
+  "ide_settings.cancel": "Cancel",
+  "ide_settings.category_advanced": "Advanced",
+  "ide_settings.category_agents": "Agents",
+  "ide_settings.category_ai": "AI",
+  "ide_settings.category_appearance": "Appearance",
+  "ide_settings.category_collaboration": "Collaboration",
+  "ide_settings.category_editor": "Editor",
+  "ide_settings.category_file_tree": "File Tree",
+  "ide_settings.category_files": "Files",
+  "ide_settings.category_general": "General",
+  "@ide_settings.category_general": {
+    "description": "Settings category in the sidebar"
+  },
+  "ide_settings.category_keymap": "Keymap",
+  "ide_settings.category_languages": "Languages",
+  "ide_settings.category_layout": "Layout",
+  "ide_settings.category_local_history": "Local History",
+  "ide_settings.category_mcp_servers": "MCP Servers",
+  "ide_settings.category_panes": "Panes",
+  "ide_settings.category_path": "{parent} › {category}",
+  "@ide_settings.category_path": {
+    "description": "A settings category under its parent, such as Files › Local History"
+  },
+  "ide_settings.category_plugins": "Plugins",
+  "ide_settings.category_predictions": "Predictions",
+  "ide_settings.category_status_bar": "Status Bar",
+  "ide_settings.category_terminal": "Terminal",
+  "ide_settings.check_for_updates": "Check for Updates",
+  "ide_settings.clear_workspace_settings": "Clear Workspace Settings",
+  "ide_settings.close": "Close",
+  "@ide_settings.close": {
+    "description": "Tooltip on a dialog close button"
+  },
+  "ide_settings.collapse": "Collapse",
+  "@ide_settings.collapse": {
+    "description": "Tooltip on a sidebar category with children"
+  },
+  "ide_settings.color_scheme": "Color Scheme",
+  "ide_settings.color_scheme_description": "The exact theme to use for the IDE.",
+  "ide_settings.connection": "Connection",
+  "@ide_settings.connection": {
+    "description": "Settings section header"
+  },
+  "ide_settings.connection_description": "How guests reach this window from outside your network.",
+  "ide_settings.current_version": "Current: v{version}",
+  "@ide_settings.current_version": {
+    "description": "{version} is the installed version, such as 1.4.0"
+  },
+  "ide_settings.dark_theme": "Dark Theme",
+  "ide_settings.dark_theme_description": "The theme used when the mode is set to dark.",
+  "ide_settings.default_editor": "Default Editor",
+  "ide_settings.default_editor_description": "Open text and code files in Lumide from {fileManager}.",
+  "@ide_settings.default_editor_description": {
+    "description": "{fileManager} is Finder, File Explorer or your file manager"
+  },
+  "ide_settings.done": "Done",
+  "@ide_settings.done": {
+    "description": "Button closing a dialog"
+  },
+  "ide_settings.enable_file_logging": "Enable File Logging",
+  "ide_settings.enable_file_logging_description": "Whether the IDE should save logs to the disk.",
+  "ide_settings.expand": "Expand",
+  "@ide_settings.expand": {
+    "description": "Tooltip on a sidebar category with children"
+  },
+  "ide_settings.field_required": "Required",
+  "@ide_settings.field_required": {
+    "description": "Error under an empty field that needs a value"
+  },
+  "ide_settings.fit_contain": "Contain",
+  "@ide_settings.fit_contain": {
+    "description": "How the background image fits the window"
+  },
+  "ide_settings.fit_cover": "Cover",
+  "@ide_settings.fit_cover": {
+    "description": "How the background image fits the window"
+  },
+  "ide_settings.fit_fill": "Fill",
+  "@ide_settings.fit_fill": {
+    "description": "How the background image fits the window"
+  },
+  "ide_settings.fit_height": "Fit Height",
+  "@ide_settings.fit_height": {
+    "description": "How the background image fits the window"
+  },
+  "ide_settings.fit_scale_down": "Scale Down",
+  "@ide_settings.fit_scale_down": {
+    "description": "How the background image fits the window"
+  },
+  "ide_settings.fit_width": "Fit Width",
+  "@ide_settings.fit_width": {
+    "description": "How the background image fits the window"
+  },
+  "ide_settings.folder_menu_failed": "Could not change \"Open with Lumide\": {error}",
+  "ide_settings.folder_scope_detail": "Folder settings: files in {folder}",
+  "ide_settings.folder_settings_ignored": "This folder's settings.json sets settings that apply to the whole window, which it ignores. Set them in User or Workspace settings: {keys}.",
+  "@ide_settings.folder_settings_ignored": {
+    "description": "{keys} is a comma-separated list of setting keys"
+  },
+  "ide_settings.folder_settings_unreadable": "This folder's settings.json could not be read, so none of it applies: {error}",
+  "ide_settings.folder_tab": "Folder ({folder})",
+  "@ide_settings.folder_tab": {
+    "description": "Settings scope tab. {folder} is the folder name"
+  },
+  "ide_settings.icon_theme": "Icon Theme",
+  "ide_settings.icon_theme_default": "Default (Lucide Icons)",
+  "ide_settings.icon_theme_description": "The theme used for file and folder icons.",
+  "ide_settings.import_settings": "Import Settings…",
+  "ide_settings.install": "Install",
+  "@ide_settings.install": {
+    "description": "Button"
+  },
+  "ide_settings.interface_section": "Interface",
+  "@ide_settings.interface_section": {
+    "description": "Settings section header"
+  },
+  "ide_settings.language_scope_tooltip": "Set these for every language, or override them for one.",
+  "ide_settings.light_theme": "Light Theme",
+  "ide_settings.light_theme_description": "The theme used when the mode is set to light.",
+  "ide_settings.log_actions": "Log Actions",
+  "ide_settings.log_actions_description": "View or manage IDE log files directly.",
+  "ide_settings.log_level_crash": "Crash only",
+  "@ide_settings.log_level_crash": {
+    "description": "Lowest log level written"
+  },
+  "ide_settings.log_level_error": "Error and above",
+  "@ide_settings.log_level_error": {
+    "description": "Lowest log level written"
+  },
+  "ide_settings.log_level_info": "Info and above",
+  "@ide_settings.log_level_info": {
+    "description": "Lowest log level written"
+  },
+  "ide_settings.log_level_warning": "Warning and above",
+  "@ide_settings.log_level_warning": {
+    "description": "Lowest log level written"
+  },
+  "ide_settings.log_max_size": "Max Log Folder Size (MB)",
+  "ide_settings.log_max_size_description": "Maximum permitted size of the logs directory in megabytes.",
+  "ide_settings.log_retention": "Log Retention (Days)",
+  "ide_settings.log_retention_description": "How many days log files should be kept before deletion.",
+  "ide_settings.logs": "Logs",
+  "@ide_settings.logs": {
+    "description": "Settings section header"
+  },
+  "ide_settings.lumide_cli": "Lumide CLI",
+  "ide_settings.lumide_cli_description": "Open files and folders from a terminal with `lumide`. Installs with the Dart SDK.",
+  "ide_settings.make_default": "Make Default…",
+  "@ide_settings.make_default": {
+    "description": "Button"
+  },
+  "ide_settings.moving_panes": "Moving Panes",
+  "@ide_settings.moving_panes": {
+    "description": "Settings section header"
+  },
+  "ide_settings.native_plugins_build": "Build",
+  "@ide_settings.native_plugins_build": {
+    "description": "Raccoon native plugins: build them"
+  },
+  "ide_settings.native_plugins_cached": "Cached Only",
+  "@ide_settings.native_plugins_cached": {
+    "description": "Raccoon native plugins: use only already built ones"
+  },
+  "ide_settings.no_configurable_plugins": "No Configurable Plugins",
+  "ide_settings.no_configurable_plugins_hint": "You haven't installed any plugins that offer configuration options yet. Visit the Plugin Manager to discover more.",
+  "ide_settings.no_log_files": "No log files found.",
+  "ide_settings.no_settings_found": "No settings found",
+  "ide_settings.open_file": "Open {file}",
+  "@ide_settings.open_file": {
+    "description": "Tooltip. {file} is a file name"
+  },
+  "ide_settings.open_folder_settings_json": "Open Folder settings.json",
+  "ide_settings.open_log_folder": "Open Log Folder",
+  "ide_settings.open_plugin_manager": "Open Plugin Manager",
+  "ide_settings.open_settings_json": "Open settings.json",
+  "ide_settings.open_user_settings_json": "Open User settings.json",
+  "ide_settings.open_with_lumide": "Open with Lumide",
+  "@ide_settings.open_with_lumide": {
+    "description": "The context menu item in the file manager"
+  },
+  "ide_settings.open_with_lumide_description": "Show \"Open with Lumide\" when you right-click a folder or file in {fileManager}.",
+  "ide_settings.open_workspace_settings_json": "Open Workspace settings.json",
+  "ide_settings.option_dark": "Dark",
+  "@ide_settings.option_dark": {
+    "description": "Theme mode"
+  },
+  "ide_settings.option_light": "Light",
+  "@ide_settings.option_light": {
+    "description": "Theme mode"
+  },
+  "ide_settings.option_none": "None",
+  "@ide_settings.option_none": {
+    "description": "Option: nothing"
+  },
+  "ide_settings.option_off": "Off",
+  "@ide_settings.option_off": {
+    "description": "Option: turned off"
+  },
+  "ide_settings.option_on": "On",
+  "@ide_settings.option_on": {
+    "description": "Option: turned on"
+  },
+  "ide_settings.option_system": "System",
+  "@ide_settings.option_system": {
+    "description": "Option: follow the operating system"
+  },
+  "ide_settings.overridden_in": "Overridden in:",
+  "@ide_settings.overridden_in": {
+    "description": "Followed by the scopes that override this setting, such as Workspace"
+  },
+  "ide_settings.override_folder": "Folder: {folder}",
+  "@ide_settings.override_folder": {
+    "description": "Badge on a setting a workspace folder overrides. {folder} is its name"
+  },
+  "ide_settings.override_from_host": "From {source}",
+  "@ide_settings.override_from_host": {
+    "description": "Badge on a setting the shared workspace host decides. {source} names the host"
+  },
+  "ide_settings.plugin_configuration": "Plugin Configuration",
+  "@ide_settings.plugin_configuration": {
+    "description": "Settings section header"
+  },
+  "ide_settings.plugin_settings": "Plugin Settings",
+  "ide_settings.plugin_settings_hint": "Select a plugin from the sidebar on the left to customize its behavior and specialized features.",
+  "ide_settings.plugin_system_unavailable": "Plugin system not available",
+  "ide_settings.reduce_motion_description": "Replaces movement, such as sliding, growing and spinning, with gentle fades.",
+  "ide_settings.reduce_motion_system": "As the operating system asks",
+  "ide_settings.reset_setting": "Reset setting",
+  "ide_settings.role_editor": "Editor",
+  "@ide_settings.role_editor": {
+    "description": "Guest role: can edit files"
+  },
+  "ide_settings.role_trusted": "Trusted",
+  "@ide_settings.role_trusted": {
+    "description": "Guest role: can also run commands"
+  },
+  "ide_settings.role_viewer": "Viewer",
+  "@ide_settings.role_viewer": {
+    "description": "Guest role: can only look"
+  },
+  "ide_settings.scope_user": "User",
+  "@ide_settings.scope_user": {
+    "description": "The user settings scope, for every workspace"
+  },
+  "ide_settings.scope_workspace": "Workspace",
+  "@ide_settings.scope_workspace": {
+    "description": "Where a setting is overridden: the workspace settings"
+  },
+  "ide_settings.search_hint": "Search settings...",
+  "ide_settings.select_color_theme": "Select Color Theme",
+  "ide_settings.select_dark_theme": "Select Dark Theme",
+  "ide_settings.select_light_theme": "Select Light Theme",
+  "ide_settings.show_terminal_progress": "Show Terminal Progress",
+  "ide_settings.startup_and_exit": "Startup & Exit",
+  "@ide_settings.startup_and_exit": {
+    "description": "Settings section header"
+  },
+  "ide_settings.startup_restore_session": "Restore Last Session",
+  "@ide_settings.startup_restore_session": {
+    "description": "What Lumide shows on startup"
+  },
+  "ide_settings.startup_welcome_screen": "Welcome Screen",
+  "@ide_settings.startup_welcome_screen": {
+    "description": "What Lumide shows on startup"
+  },
+  "ide_settings.system": "System",
+  "@ide_settings.system": {
+    "description": "Settings section header: the operating system integration"
+  },
+  "ide_settings.theme": "Theme",
+  "@ide_settings.theme": {
+    "description": "Settings section header"
+  },
+  "ide_settings.theme_behavior": "Theme Behavior",
+  "ide_settings.theme_behavior_description": "Whether the IDE automatically changes theme based on the system mode.",
+  "ide_settings.theme_dynamic": "Dynamic",
+  "@ide_settings.theme_dynamic": {
+    "description": "Theme behavior: follows the system mode"
+  },
+  "ide_settings.theme_static": "Static",
+  "@ide_settings.theme_static": {
+    "description": "Theme behavior: always the same theme"
+  },
+  "ide_settings.title": "Settings",
+  "ide_settings.update_channel": "Update Channel",
+  "ide_settings.update_channel_description": "Check for the latest version of Lumide manually.",
+  "ide_settings.updates": "Updates",
+  "@ide_settings.updates": {
+    "description": "Settings section header"
+  },
+  "ide_settings.user_tooltip": "Your settings, for every workspace.",
+  "ide_settings.view_logs_dialog": "View Logs Dialog",
+  "ide_settings.where_panes_open": "Where Panes Open",
+  "@ide_settings.where_panes_open": {
+    "description": "Settings section header"
+  },
+  "ide_settings.window_only_settings": "These settings apply to the whole window. Set them in User or Workspace settings.",
+  "ide_settings.workflow": "Workflow",
+  "@ide_settings.workflow": {
+    "description": "Setting title: how panes are arranged, code-first or agent-first"
+  },
+  "ide_settings.workflow_custom": "Custom",
+  "@ide_settings.workflow_custom": {
+    "description": "Workflow dropdown when the panes match no workflow"
+  },
+  "ide_settings.workflow_description": "Sets where every pane below opens. Code-first keeps Files and the tools on the left and Agent Chat on the right; Agent-first puts Agent Chat in the center with its changes and previews beside it, and Files and the tools on the right. Custom when the panes match neither.",
+  "ide_settings.workspace_background": "Workspace Background",
+  "@ide_settings.workspace_background": {
+    "description": "Settings section header"
+  },
+  "ide_settings.workspace_overrides_banner": "Configuring Workspace overrides. These settings take precedence over your User settings.",
+  "ide_settings.workspace_scope_detail": "Workspace settings: every folder",
+  "ide_settings.workspace_tab": "Workspace ({workspace})",
+  "@ide_settings.workspace_tab": {
+    "description": "Settings scope tab. {workspace} is the workspace name"
+  },
+  "ide_settings.workspace_tooltip": "Settings for every folder of this workspace, saved in {file}.",
+  "@ide_settings.workspace_tooltip": {
+    "description": "{file} is a path, such as my_app/.sofluffy/lumide/settings.json"
+  },
+  "ide_settings.workspace_tooltip_file": "Settings for every folder of this workspace, saved in the \"settings\" section of {file}.",
+  "@ide_settings.workspace_tooltip_file": {
+    "description": "{file} is a .code-workspace file name"
+  },
+  "ide_settings.workspace_tooltip_with_folders": "{workspaceTooltip} Pick a folder for settings of its files only, saved in its {file}.",
+  "@ide_settings.workspace_tooltip_with_folders": {
+    "description": "{workspaceTooltip} is the workspace tab tooltip. {file} is a path, such as .sofluffy/lumide/settings.json"
+  },
+  "ide_settings.your_file_manager": "your file manager",
+  "@ide_settings.your_file_manager": {
+    "description": "Fills {fileManager} on Linux, where Finder or File Explorer would be"
+  }
+}

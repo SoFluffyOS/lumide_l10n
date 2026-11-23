@@ -1,0 +1,272 @@
+{
+  "corgi_conflicts.abort": "Abort",
+  "@corgi_conflicts.abort": {
+    "description": "Button"
+  },
+  "corgi_conflicts.abort_failed": "Abort Failed",
+  "corgi_conflicts.abort_kind": "{kind, select, merge {Abort Merge} rebase {Abort Rebase} cherryPick {Abort Cherry-pick} revert {Abort Revert} other {Abort Merge}}",
+  "@corgi_conflicts.abort_kind": {
+    "description": "Dialog title and button. {kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.abort_message": "{kind, select, merge {Stop merging and put the repository back as it was before? Conflict resolutions made so far are lost.} rebase {Stop rebasing and put the repository back as it was before? Conflict resolutions made so far are lost.} cherryPick {Stop cherry-picking and put the repository back as it was before? Conflict resolutions made so far are lost.} revert {Stop reverting and put the repository back as it was before? Conflict resolutions made so far are lost.} other {Stop merging and put the repository back as it was before? Conflict resolutions made so far are lost.}}",
+  "@corgi_conflicts.abort_message": {
+    "description": "{kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.abort_tooltip": "{kind, select, merge {Stop merging and go back to before it} rebase {Stop rebasing and go back to before it} cherryPick {Stop cherry-picking and go back to before it} revert {Stop reverting and go back to before it} other {Stop merging and go back to before it}}",
+  "@corgi_conflicts.abort_tooltip": {
+    "description": "{kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.added_one_side": "This file was only added on one side.",
+  "corgi_conflicts.all_resolved": "All {count} resolved",
+  "@corgi_conflicts.all_resolved": {
+    "description": "Conflict progress"
+  },
+  "corgi_conflicts.all_resolved_title": "All Conflicts Resolved",
+  "corgi_conflicts.back": "Back",
+  "@corgi_conflicts.back": {
+    "description": "Tooltip"
+  },
+  "corgi_conflicts.back_esc": "Back (Esc)",
+  "@corgi_conflicts.back_esc": {
+    "description": "Tooltip. Keep the key name"
+  },
+  "corgi_conflicts.binary_message": "Both sides changed this file, and it can't be merged as text.",
+  "corgi_conflicts.both_deleted": "Both sides deleted this file.",
+  "corgi_conflicts.changed_outside": "{path} changed outside C.O.R.G.I.; reloaded it",
+  "@corgi_conflicts.changed_outside": {
+    "description": "Notification"
+  },
+  "corgi_conflicts.cherry_picking": "Cherry-picking",
+  "corgi_conflicts.cherry_picking_commit": "Cherry-picking {commit}",
+  "corgi_conflicts.conflict_number": "Conflict {number}",
+  "@corgi_conflicts.conflict_number": {
+    "description": "Tooltip on a conflict in the gutter"
+  },
+  "corgi_conflicts.continue_kind": "{kind, select, merge {Continue Merge} rebase {Continue Rebase} cherryPick {Continue Cherry-pick} revert {Continue Revert} other {Continue Merge}}",
+  "@corgi_conflicts.continue_kind": {
+    "description": "Button. {kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.continue_the": "{kind, select, merge {Continue the merge?} rebase {Continue the rebase?} cherryPick {Continue the cherry-pick?} revert {Continue the revert?} other {Continue the merge?}}",
+  "@corgi_conflicts.continue_the": {
+    "description": "{kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.current": "Current",
+  "@corgi_conflicts.current": {
+    "description": "Pane title: our side of a conflict"
+  },
+  "corgi_conflicts.delete_file_message": "Delete {path} to resolve the conflict?",
+  "@corgi_conflicts.delete_file_message": {
+    "description": "{path} is a file path"
+  },
+  "corgi_conflicts.delete_file_title": "Delete File",
+  "corgi_conflicts.deleted_by_them": "The current side changed this file; the incoming side deleted it.",
+  "corgi_conflicts.deleted_by_us": "The current side deleted this file; the incoming side changed it.",
+  "corgi_conflicts.file_tooltip": "{path}\nConflict: {kind}",
+  "@corgi_conflicts.file_tooltip": {
+    "description": "Tooltip of a conflicted file. {kind} is how it conflicts, such as both modified"
+  },
+  "corgi_conflicts.incoming": "Incoming",
+  "@corgi_conflicts.incoming": {
+    "description": "Pane title: their side of a conflict"
+  },
+  "corgi_conflicts.keep_base": "Keep the text both sides started from",
+  "corgi_conflicts.keep_both": "Keep both, current first",
+  "corgi_conflicts.keep_both_named": "Keep both, {name} first",
+  "@corgi_conflicts.keep_both_named": {
+    "description": "Tooltip. {name} is a branch or commit"
+  },
+  "corgi_conflicts.keep_checked_out": "Keep Checked-Out Commit",
+  "@corgi_conflicts.keep_checked_out": {
+    "description": "Button"
+  },
+  "corgi_conflicts.keep_current_side": "Keep the current side",
+  "corgi_conflicts.keep_current_version": "Keep Current Version",
+  "@corgi_conflicts.keep_current_version": {
+    "description": "Button"
+  },
+  "corgi_conflicts.keep_file": "Keep File",
+  "@corgi_conflicts.keep_file": {
+    "description": "Button"
+  },
+  "corgi_conflicts.keep_incoming_side": "Keep the incoming side",
+  "corgi_conflicts.keep_incoming_version": "Keep Incoming Version",
+  "@corgi_conflicts.keep_incoming_version": {
+    "description": "Button"
+  },
+  "corgi_conflicts.keep_named": "Keep {name}",
+  "@corgi_conflicts.keep_named": {
+    "description": "Tooltip. {name} is a branch or commit"
+  },
+  "corgi_conflicts.kind_added_by_them": "added on the incoming side only",
+  "@corgi_conflicts.kind_added_by_them": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_added_by_us": "added on the current side only",
+  "@corgi_conflicts.kind_added_by_us": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_both_added": "both added",
+  "@corgi_conflicts.kind_both_added": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_both_deleted": "deleted on both sides",
+  "@corgi_conflicts.kind_both_deleted": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_both_modified": "both modified",
+  "@corgi_conflicts.kind_both_modified": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_deleted_by_them": "changed on the current side, deleted on the incoming",
+  "@corgi_conflicts.kind_deleted_by_them": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_deleted_by_us": "deleted on the current side, changed on the incoming",
+  "@corgi_conflicts.kind_deleted_by_us": {
+    "description": "How a file conflicts"
+  },
+  "corgi_conflicts.kind_failed": "{kind, select, merge {Merge Failed} rebase {Rebase Failed} cherryPick {Cherry-pick Failed} revert {Revert Failed} other {Merge Failed}}",
+  "@corgi_conflicts.kind_failed": {
+    "description": "Dialog title. {kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.kind_label": "{kind, select, merge {Merge} rebase {Rebase} cherryPick {Cherry-pick} revert {Revert} other {Merge}}",
+  "@corgi_conflicts.kind_label": {
+    "description": "{kind} is merge, rebase, cherryPick or revert"
+  },
+  "corgi_conflicts.layout_automatic": "Automatic",
+  "@corgi_conflicts.layout_automatic": {
+    "description": "Three-panel layout"
+  },
+  "corgi_conflicts.layout_columns": "Columns",
+  "@corgi_conflicts.layout_columns": {
+    "description": "Three-panel layout"
+  },
+  "corgi_conflicts.layout_result_below": "Result Below",
+  "@corgi_conflicts.layout_result_below": {
+    "description": "Three-panel layout"
+  },
+  "corgi_conflicts.leave_out": "Leave out {commit} and go on",
+  "@corgi_conflicts.leave_out": {
+    "description": "Tooltip of Skip"
+  },
+  "corgi_conflicts.leave_out_this": "Leave out this commit and go on",
+  "@corgi_conflicts.leave_out_this": {
+    "description": "Tooltip of Skip"
+  },
+  "corgi_conflicts.loading": "Loading…",
+  "corgi_conflicts.mark_resolved": "Mark Resolved",
+  "@corgi_conflicts.mark_resolved": {
+    "description": "Button"
+  },
+  "corgi_conflicts.mark_resolved_failed": "Mark Resolved Failed",
+  "corgi_conflicts.mark_resolved_tooltip": "Stage the file as resolved",
+  "corgi_conflicts.menu_three_panels": "Whole-file choices and panel layout",
+  "corgi_conflicts.menu_whole_file": "Use Current or Incoming for the Whole File",
+  "corgi_conflicts.merging": "Merging",
+  "corgi_conflicts.merging_source": "Merging {source}",
+  "corgi_conflicts.mode_linear": "Linear",
+  "@corgi_conflicts.mode_linear": {
+    "description": "Conflict view mode"
+  },
+  "corgi_conflicts.mode_side_by_side": "Side by Side",
+  "@corgi_conflicts.mode_side_by_side": {
+    "description": "Conflict view mode"
+  },
+  "corgi_conflicts.mode_three_panels": "Three Panels",
+  "@corgi_conflicts.mode_three_panels": {
+    "description": "Conflict view mode"
+  },
+  "corgi_conflicts.next": "Next Conflict",
+  "corgi_conflicts.not_now": "Not Now",
+  "@corgi_conflicts.not_now": {
+    "description": "Button"
+  },
+  "corgi_conflicts.not_text": "This file can't be shown as text.",
+  "corgi_conflicts.nothing_left_message": "With the conflicts resolved, this commit makes no changes. Skip it and go on?",
+  "corgi_conflicts.nothing_left_title": "Nothing Left to Commit",
+  "corgi_conflicts.previous": "Previous Conflict",
+  "corgi_conflicts.rebasing": "Rebasing",
+  "@corgi_conflicts.rebasing": {
+    "description": "Paused operation"
+  },
+  "corgi_conflicts.rebasing_branch": "Rebasing {branch}",
+  "corgi_conflicts.rebasing_branch_onto": "Rebasing {branch} onto {onto}",
+  "corgi_conflicts.rebasing_onto": "Rebasing onto {onto}",
+  "corgi_conflicts.resolve_all_first": "Resolve every conflict first",
+  "corgi_conflicts.resolve_conflicts": "{count, plural, one {Resolve # Conflict} other {Resolve # Conflicts}}",
+  "@corgi_conflicts.resolve_conflicts": {
+    "description": "Button"
+  },
+  "corgi_conflicts.resolve_failed": "Resolve Conflict Failed",
+  "corgi_conflicts.resolve_simple": "{count, plural, one {Resolve # simple conflict: both sides changed different parts} other {Resolve # simple conflicts: both sides changed different parts}}",
+  "@corgi_conflicts.resolve_simple": {
+    "description": "Tooltip"
+  },
+  "corgi_conflicts.resolved_of": "{resolved} of {count} resolved",
+  "@corgi_conflicts.resolved_of": {
+    "description": "Conflict progress"
+  },
+  "corgi_conflicts.result": "Result",
+  "@corgi_conflicts.result": {
+    "description": "Pane title: the merged text"
+  },
+  "corgi_conflicts.reverting": "Reverting",
+  "corgi_conflicts.reverting_commit": "Reverting {commit}",
+  "corgi_conflicts.skip": "Skip",
+  "@corgi_conflicts.skip": {
+    "description": "Button: skip the commit"
+  },
+  "corgi_conflicts.skip_commit": "Skip Commit",
+  "@corgi_conflicts.skip_commit": {
+    "description": "Button or dialog title"
+  },
+  "corgi_conflicts.skip_failed": "Skip Failed",
+  "corgi_conflicts.skip_message": "Leave out {commit} and go on? Its changes will not be applied.",
+  "@corgi_conflicts.skip_message": {
+    "description": "{commit} is a commit, such as abc1234 Fix login"
+  },
+  "corgi_conflicts.skip_this_message": "Leave out this commit and go on? Its changes will not be applied.",
+  "corgi_conflicts.staging": "Staging…",
+  "corgi_conflicts.stopped_at": "stopped at {commit}",
+  "@corgi_conflicts.stopped_at": {
+    "description": "After a rebase description, such as Rebasing feature onto main"
+  },
+  "corgi_conflicts.submodule_message": "Each side points this submodule at a different commit. Check out the commit you want inside it, then keep it.",
+  "corgi_conflicts.three_panels_layout": "Three Panels: {layout}",
+  "@corgi_conflicts.three_panels_layout": {
+    "description": "Menu item. {layout} is Automatic, Columns or Result Below"
+  },
+  "corgi_conflicts.unfinished": "Unfinished conflict: add the missing markers or remove this one",
+  "corgi_conflicts.unfinished_markers": "{count, plural, one {# unfinished marker} other {# unfinished markers}}",
+  "corgi_conflicts.use_base": "Use Base",
+  "@corgi_conflicts.use_base": {
+    "description": "Link above a conflict"
+  },
+  "corgi_conflicts.use_both": "Use Both",
+  "@corgi_conflicts.use_both": {
+    "description": "Link above a conflict"
+  },
+  "corgi_conflicts.use_current": "Use Current",
+  "@corgi_conflicts.use_current": {
+    "description": "Link above a conflict"
+  },
+  "corgi_conflicts.use_current_version": "Use Current Version",
+  "@corgi_conflicts.use_current_version": {
+    "description": "Button"
+  },
+  "corgi_conflicts.use_current_whole": "Use Current for Whole File",
+  "corgi_conflicts.use_incoming": "Use Incoming",
+  "@corgi_conflicts.use_incoming": {
+    "description": "Link above a conflict"
+  },
+  "corgi_conflicts.use_incoming_version": "Use Incoming Version",
+  "@corgi_conflicts.use_incoming_version": {
+    "description": "Button"
+  },
+  "corgi_conflicts.use_incoming_whole": "Use Incoming for Whole File",
+  "corgi_conflicts.with_progress": "{description} ({step}/{total})",
+  "@corgi_conflicts.with_progress": {
+    "description": "A rebase and its step, such as Rebasing feature onto main (3/7)"
+  },
+  "corgi_conflicts.working": "Working…"
+}

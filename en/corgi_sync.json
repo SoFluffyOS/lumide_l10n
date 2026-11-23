@@ -1,0 +1,32 @@
+{
+  "corgi_sync.fetch_complete": "Fetch complete",
+  "corgi_sync.fetch_failed": "Fetch Failed",
+  "corgi_sync.fetching": "Fetching…",
+  "@corgi_sync.fetching": {
+    "description": "Notification"
+  },
+  "corgi_sync.force_push_complete": "Force push complete",
+  "corgi_sync.force_push_failed": "Force Push Failed",
+  "corgi_sync.force_push_message": "This will overwrite the remote branch with your local commits using --force-with-lease.\n\nThis is safe only if you are the sole contributor to this branch.",
+  "corgi_sync.force_push_title": "Force Push",
+  "@corgi_sync.force_push_title": {
+    "description": "Dialog title and button"
+  },
+  "corgi_sync.force_pushing": "Force pushing…",
+  "corgi_sync.pull_complete": "Pull complete",
+  "corgi_sync.pull_failed": "Pull Failed",
+  "corgi_sync.pull_rebase": "Pull with Rebase",
+  "@corgi_sync.pull_rebase": {
+    "description": "Button"
+  },
+  "corgi_sync.pull_rebase_complete": "Pull with rebase complete",
+  "corgi_sync.pull_rebase_failed": "Pull Rebase Failed",
+  "corgi_sync.pull_rebase_message": "Plain git pull could not reconcile your local commits with upstream changes.\n\nRun git pull --rebase to replay your local commits on top of the remote branch?",
+  "corgi_sync.pull_rebase_title": "Pull with Rebase?",
+  "corgi_sync.pulling": "Pulling…",
+  "corgi_sync.pulling_rebase": "Pulling with rebase…",
+  "corgi_sync.push_complete": "Push complete",
+  "corgi_sync.push_failed": "Push Failed",
+  "corgi_sync.pushing": "Pushing…",
+  "corgi_sync.refreshing": "Refreshing…"
+}

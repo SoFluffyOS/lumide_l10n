@@ -1,0 +1,72 @@
+{
+  "ide_remote_connect.add": "Add",
+  "@ide_remote_connect.add": {
+    "description": "Button: adds the folder picked to the workspace"
+  },
+  "ide_remote_connect.add_folder_title": "Add Folder to Workspace",
+  "ide_remote_connect.cancel": "Cancel",
+  "ide_remote_connect.cannot_open_folder": "Cannot open {path} on the host.",
+  "ide_remote_connect.connect": "Connect",
+  "@ide_remote_connect.connect": {
+    "description": "Button: connects to the SSH host"
+  },
+  "ide_remote_connect.connect_intro": "Opens a folder on another machine in a new window. Lumide uses your SSH setup and installs its server on the host the first time.",
+  "ide_remote_connect.connect_title": "Connect to SSH Host",
+  "ide_remote_connect.connects_to": "Connects to {host}.",
+  "ide_remote_connect.folder": "Folder",
+  "ide_remote_connect.folders_on": "Folders on {host}.",
+  "ide_remote_connect.forward_failed": "Cannot forward the port: {error}",
+  "ide_remote_connect.forward_hint": "3000, or 8080:3000 to use local port 8080",
+  "ide_remote_connect.forward_title": "Forward a Port from {host}",
+  "@ide_remote_connect.forward_title": {
+    "description": "Input box title. {host} is the SSH host"
+  },
+  "ide_remote_connect.forwarding": "Forwarding {forward}.",
+  "@ide_remote_connect.forwarding": {
+    "description": "{forward} is the forwarded ports, such as localhost:3000 → host:3000"
+  },
+  "ide_remote_connect.guest_folders_message": "{host} chooses the folders of this shared workspace.",
+  "@ide_remote_connect.guest_folders_message": {
+    "description": "Shown to a guest who tries to change the folders of a shared workspace. {host} is the host's name"
+  },
+  "ide_remote_connect.guest_folders_message_unknown_host": "The host chooses the folders of this shared workspace.",
+  "ide_remote_connect.host": "Host",
+  "ide_remote_connect.host_hint": "user@host, user@host:port, or a ~/.ssh/config alias",
+  "ide_remote_connect.invalid_path": "Type an absolute path, or ~ for your home folder.",
+  "ide_remote_connect.listing_folders": "Listing folders…",
+  "ide_remote_connect.no_folders": "No folders here.",
+  "ide_remote_connect.no_forwards": "No ports are forwarded.",
+  "ide_remote_connect.no_hosts": "No hosts in ~/.ssh/config yet. Type one above.",
+  "ide_remote_connect.not_a_port": "\"{value}\" is not a port.",
+  "@ide_remote_connect.not_a_port": {
+    "description": "{value} is what the user typed"
+  },
+  "ide_remote_connect.open_window_failed": "Failed to open a window: {error}",
+  "ide_remote_connect.path_hint": "An absolute path, or ~ for the home folder",
+  "ide_remote_connect.plugin_description": "Open folders on other machines over SSH. Files, terminals, Git and language servers run there.",
+  "@ide_remote_connect.plugin_description": {
+    "description": "The Remote SSH built-in plugin's one-line description, in the Plugins pane"
+  },
+  "ide_remote_connect.plugin_overview": "Work on another machine as if it were this one.\n\n- **Connect**: **Connect to SSH Host…** lists the hosts in your `~/.ssh/config` and your recent folders, and asks for passwords in a dialog.\n- **On the host**: files, search, terminals, Git, language servers and run configurations all run there.\n- **Survives dropouts**: edits, terminals and processes carry on through a dropped connection.\n- **Several folders**: add more of the host's folders to the same window.\n- **Ports**: forward a port to open the host's dev servers locally.\n\nLumide installs its small server on the host for you.\n",
+  "@ide_remote_connect.plugin_overview": {
+    "description": "The Remote SSH plugin's page, in Markdown. Keep the Markdown and `~/.ssh/config` as they are"
+  },
+  "ide_remote_connect.port": "Port",
+  "ide_remote_connect.read_log_failed": "Cannot read the server log: {error}",
+  "ide_remote_connect.status_disconnected": "{host} (disconnected)",
+  "@ide_remote_connect.status_disconnected": {
+    "description": "Status bar item. {host} is the SSH host"
+  },
+  "ide_remote_connect.status_reconnecting": "{host} (reconnecting…)",
+  "@ide_remote_connect.status_reconnecting": {
+    "description": "Status bar item. {host} is the SSH host"
+  },
+  "ide_remote_connect.stop_forwarding_failed": "Cannot stop forwarding {forward}: {error}",
+  "ide_remote_connect.stop_forwarding_placeholder": "Select a port to stop forwarding",
+  "ide_remote_connect.stopped_forwarding": "Stopped forwarding {forward}.",
+  "ide_remote_connect.the_host": "the host",
+  "@ide_remote_connect.the_host": {
+    "description": "Stands for the host's name in 'Folders on {host}.' when it is unknown"
+  },
+  "ide_remote_connect.turn_on_plugin": "Turn on the Remote SSH plugin in Settings to open folders on SSH hosts."
+}

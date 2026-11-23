@@ -1,0 +1,53 @@
+{
+  "corgi_commit.amend_commit": "Amend Commit",
+  "@corgi_commit.amend_commit": {
+    "description": "Button"
+  },
+  "corgi_commit.commit": "Commit",
+  "@corgi_commit.commit": {
+    "description": "Button"
+  },
+  "corgi_commit.commit_changes": "Commit Changes",
+  "@corgi_commit.commit_changes": {
+    "description": "Button"
+  },
+  "corgi_commit.commit_staged": "Commit Staged ({count})",
+  "@corgi_commit.commit_staged": {
+    "description": "Button"
+  },
+  "corgi_commit.commit_to_repositories": "{count, plural, one {Commit to # Repository} other {Commit to # Repositories}}",
+  "@corgi_commit.commit_to_repositories": {
+    "description": "Button"
+  },
+  "corgi_commit.committed": "Committed!",
+  "corgi_commit.extra_lines": "{count, plural, one {+# line} other {+# lines}}",
+  "@corgi_commit.extra_lines": {
+    "description": "How many more lines a recent commit message has"
+  },
+  "corgi_commit.generate": "Generate Commit Message",
+  "corgi_commit.hint": "What changed?",
+  "@corgi_commit.hint": {
+    "description": "Hint of the commit message box"
+  },
+  "corgi_commit.more_options": "More options",
+  "corgi_commit.no_provider_message": "Choose an AI completion provider from the status bar first.",
+  "corgi_commit.no_provider_title": "No AI Provider",
+  "corgi_commit.nothing_staged": "Nothing Staged",
+  "@corgi_commit.nothing_staged": {
+    "description": "Disabled commit button"
+  },
+  "corgi_commit.nothing_suggested": "{provider} suggested no commit message.",
+  "@corgi_commit.nothing_suggested": {
+    "description": "{provider} is an AI provider"
+  },
+  "corgi_commit.nothing_to_commit": "Nothing to Commit",
+  "@corgi_commit.nothing_to_commit": {
+    "description": "Disabled commit button"
+  },
+  "corgi_commit.recent_messages": "Recent Messages",
+  "corgi_commit.stage_to_generate": "Stage changes to generate a message",
+  "corgi_commit.timed_out": "{provider} didn't suggest a commit message in time.",
+  "@corgi_commit.timed_out": {
+    "description": "{provider} is an AI provider"
+  }
+}

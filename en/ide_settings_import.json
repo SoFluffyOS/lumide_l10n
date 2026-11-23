@@ -1,0 +1,73 @@
+{
+  "ide_settings_import.all": "All",
+  "@ide_settings_import.all": {
+    "description": "Checkbox row choosing every setting"
+  },
+  "ide_settings_import.area_appearance": "Appearance",
+  "ide_settings_import.area_editor": "Editor",
+  "ide_settings_import.area_files": "Files",
+  "ide_settings_import.area_keymap": "Keymap",
+  "ide_settings_import.area_terminal": "Terminal",
+  "ide_settings_import.auto_save_after_delay": "After delay",
+  "ide_settings_import.auto_save_off": "Off",
+  "ide_settings_import.auto_save_on_focus_change": "On focus change",
+  "ide_settings_import.auto_save_on_window_change": "On window change",
+  "ide_settings_import.back": "Back",
+  "ide_settings_import.cancel": "Cancel",
+  "ide_settings_import.caption": "Bring your setup from VS Code, Cursor, Zed, or Lumide on another machine.",
+  "ide_settings_import.changed_days": "{days, plural, =0 {Changed today} =1 {Changed yesterday} other {Changed # days ago}}",
+  "@ide_settings_import.changed_days": {
+    "description": "When another editor's settings file last changed"
+  },
+  "ide_settings_import.changed_months": "{months, plural, =1 {Changed a month ago} other {Changed # months ago}}",
+  "ide_settings_import.changed_years": "{years, plural, =1 {Changed a year ago} other {Changed # years ago}}",
+  "ide_settings_import.choose_file": "Choose File…",
+  "ide_settings_import.chosen_of": "{chosen} of {total}",
+  "@ide_settings_import.chosen_of": {
+    "description": "How many settings are ticked, such as 2 of 3"
+  },
+  "ide_settings_import.help_lumide": "Open Settings, then settings.json at the top. Copy it all, then Paste from Clipboard.",
+  "ide_settings_import.help_summary": "Takes settings.json from VS Code, Cursor, Zed or Lumide, or a VS Code profile.",
+  "ide_settings_import.help_vscode": "Run \"Preferences: Open User Settings (JSON)\", copy it all, then Paste from Clipboard. Or run \"Export Profile…\" and choose the file.",
+  "ide_settings_import.help_vscode_title": "VS Code or Cursor",
+  "ide_settings_import.help_way": "{editor}: ",
+  "@ide_settings_import.help_way": {
+    "description": "Bold lead-in before an editor's steps. {editor} is VS Code or Cursor, Zed, or Lumide"
+  },
+  "ide_settings_import.help_where": "Where do I find it?",
+  "ide_settings_import.help_zed": "Run \"zed: open settings file\", copy it all, then Paste from Clipboard.",
+  "ide_settings_import.import_count": "{count, plural, one {Import 1 Setting} other {Import # Settings}}",
+  "@ide_settings_import.import_count": {
+    "description": "Button"
+  },
+  "ide_settings_import.import_from": "Import from {name}",
+  "@ide_settings_import.import_from": {
+    "description": "Title. {name} is an editor such as VS Code, or a file name"
+  },
+  "ide_settings_import.import_from_clipboard": "Import from the clipboard",
+  "ide_settings_import.imported": "{count, plural, one {Imported 1 setting from {name}.} other {Imported # settings from {name}.}}",
+  "@ide_settings_import.imported": {
+    "description": "{name} is an editor such as VS Code, or a file name"
+  },
+  "ide_settings_import.imported_from_clipboard": "{count, plural, one {Imported 1 setting from the clipboard.} other {Imported # settings from the clipboard.}}",
+  "ide_settings_import.paste_from_clipboard": "Paste from Clipboard",
+  "ide_settings_import.problem_clipboard_not_settings": "The clipboard doesn't hold settings Lumide can import. Copy everything in a settings.json, then try again.",
+  "ide_settings_import.problem_clipboard_too_big": "The clipboard holds too much to be settings.",
+  "ide_settings_import.problem_file_not_settings": "{name} isn't settings Lumide can import. Try a settings.json or a .code-profile file.",
+  "ide_settings_import.problem_file_too_big": "{name} is too big to be settings.",
+  "@ide_settings_import.problem_file_too_big": {
+    "description": "{name} is a file name"
+  },
+  "ide_settings_import.problem_file_unreadable": "Couldn't read {name}.",
+  "ide_settings_import.problem_source_empty": "{name} has no settings Lumide can use.",
+  "ide_settings_import.problem_source_too_big": "{name}'s settings file is too big to import.",
+  "@ide_settings_import.problem_source_too_big": {
+    "description": "{name} is an editor such as VS Code"
+  },
+  "ide_settings_import.problem_source_unreadable": "Couldn't read {name}'s settings.",
+  "ide_settings_import.review_caption": "Untick anything you want to keep as it is.",
+  "ide_settings_import.title": "Import Settings",
+  "ide_settings_import.unmatched": "{count, plural, one {1 other setting has no match in Lumide.} other {# other settings have no match in Lumide.}}",
+  "ide_settings_import.value_off": "Off",
+  "ide_settings_import.value_on": "On"
+}

@@ -1,0 +1,15 @@
+{
+  "ide_todos.collapse_all": "Collapse All",
+  "ide_todos.filter_hint": "Filter TODOs...",
+  "ide_todos.go_to_line": "Go to line {line}",
+  "ide_todos.none_in_workspace": "No TODOs in this workspace",
+  "ide_todos.none_match": "No TODOs match",
+  "ide_todos.refresh": "Refresh",
+  "ide_todos.showing_first": "Showing the first {count} TODOs",
+  "ide_todos.tags": "Tags",
+  "@ide_todos.tags": {
+    "description": "Button: which comment tags, such as TODO and FIXME, to list"
+  },
+  "ide_todos.title": "TODOs",
+  "ide_todos.title_count": "TODOs · {count}"
+}

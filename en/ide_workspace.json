@@ -1,0 +1,348 @@
+{
+  "ide_workspace.add": "Add",
+  "@ide_workspace.add": {
+    "description": "Button (verb)"
+  },
+  "ide_workspace.add_anyway": "Add Anyway",
+  "ide_workspace.add_folder_failed": "Failed to add {name}.",
+  "ide_workspace.add_folder_to_workspace": "Add Folder to Workspace",
+  "ide_workspace.add_folders_failed": "Failed to add folders: {error}",
+  "ide_workspace.add_to_workspace": "Add to Workspace",
+  "@ide_workspace.add_to_workspace": {
+    "description": "Button"
+  },
+  "ide_workspace.added_files_message": "{folder} has its own {files}. Lumide reads these from the first folder, {first}, for the whole workspace, so the ones in {folder} are not applied. Its files, search, Git and language servers work as usual.",
+  "@ide_workspace.added_files_message": {
+    "description": "{folder} is the added folder, {first} the workspace's first folder, {files} the kinds of files, such as workspace settings (.lumide/settings.json)"
+  },
+  "ide_workspace.added_files_title": "Some files in {name} are not applied",
+  "@ide_workspace.added_files_title": {
+    "description": "{name} is a workspace folder name"
+  },
+  "ide_workspace.agent_chat_cannot_open": "Cannot open Agent Chat here, so nothing was sent.",
+  "ide_workspace.agent_chat_pick_agent": "Pick an agent in Agent Chat; your message goes once it connects.",
+  "ide_workspace.agent_chat_sign_in": "Sign in to the agent in Agent Chat, then send again.",
+  "ide_workspace.agent_chat_unavailable": "Agent Chat is not available, so nothing was sent.",
+  "ide_workspace.already_added": "{name} is already in the workspace.",
+  "ide_workspace.ask_host_for_trust": "Running programs, tasks, Run and Debug on {host}'s machine needs the Trusted role. Ask {host} for it.",
+  "@ide_workspace.ask_host_for_trust": {
+    "description": "{host} is the name of who shares the workspace. Run and Debug are the names of actions"
+  },
+  "ide_workspace.bottom_panel_placeholder": "Where the bottom panel sits",
+  "@ide_workspace.bottom_panel_placeholder": {
+    "description": "Quick pick placeholder"
+  },
+  "ide_workspace.cancel": "Cancel",
+  "@ide_workspace.cancel": {
+    "description": "Button (verb)"
+  },
+  "ide_workspace.cannot_read": "Cannot read {file}: {reason}",
+  "ide_workspace.cannot_save": "Cannot save {file}: {reason}",
+  "ide_workspace.close_file": "Close File",
+  "ide_workspace.close_project": "Close Project",
+  "ide_workspace.close_save_failed": "{count, plural, one {Failed to save # file. Workspace close aborted.} other {Failed to save # files. Workspace close aborted.}}",
+  "ide_workspace.close_tab": "Close Tab",
+  "ide_workspace.copy_file_path": "Copy File Path",
+  "ide_workspace.copy_project_path": "Copy Project Path",
+  "ide_workspace.cost_holds_first": "holds the workspace's first folder, {name}",
+  "@ide_workspace.cost_holds_first": {
+    "description": "Continues \"{name} …\" in the cost message"
+  },
+  "ide_workspace.cost_home": "is your home folder",
+  "@ide_workspace.cost_home": {
+    "description": "Continues \"{name} …\" in the cost message"
+  },
+  "ide_workspace.cost_large": "holds more than {count} items at its top level",
+  "@ide_workspace.cost_large": {
+    "description": "Continues \"{name} …\" in the cost message"
+  },
+  "ide_workspace.cost_message": "{name} {reason}. Lumide watches and scans every file in a workspace folder, so this can slow it down and, on Linux, use up the system's file watches.",
+  "@ide_workspace.cost_message": {
+    "description": "{name} is a folder name, {reason} why it is large, such as \"is your home folder\""
+  },
+  "ide_workspace.cost_root": "is the root of the file system",
+  "@ide_workspace.cost_root": {
+    "description": "Continues \"{name} …\" in the cost message"
+  },
+  "ide_workspace.cost_slow": "takes long to list, as a large or network folder does",
+  "@ide_workspace.cost_slow": {
+    "description": "Continues \"{name} …\" in the cost message"
+  },
+  "ide_workspace.cost_title": "Add {name} to the workspace?",
+  "ide_workspace.could_not_save": "Couldn't save {name}",
+  "@ide_workspace.could_not_save": {
+    "description": "Notification title. {name} is a file name"
+  },
+  "ide_workspace.current": "Current",
+  "@ide_workspace.current": {
+    "description": "Quick pick: marks the layout in use"
+  },
+  "ide_workspace.current_window": "Current Window",
+  "@ide_workspace.current_window": {
+    "description": "Button: opens the project in this window"
+  },
+  "ide_workspace.default_apps_title": "Open Default Apps?",
+  "ide_workspace.default_editor_done": "Lumide is now the default editor.",
+  "ide_workspace.default_editor_failed": "Could not make Lumide the default editor: {error}",
+  "ide_workspace.default_editor_intro": "Lumide will open these files when you double-click them:",
+  "@ide_workspace.default_editor_intro": {
+    "description": "Followed by a list of file types"
+  },
+  "ide_workspace.default_editor_intro_windows": "Windows lets only you choose default apps. Lumide will open Settings › Default apps, where you can pick it for:",
+  "@ide_workspace.default_editor_intro_windows": {
+    "description": "Followed by a list of file types"
+  },
+  "ide_workspace.default_editor_partial": "Lumide could not become the default for: {types}.",
+  "@ide_workspace.default_editor_partial": {
+    "description": "{types} is a list of file types"
+  },
+  "ide_workspace.default_editor_title": "Make Lumide the Default Editor?",
+  "ide_workspace.default_editor_undo": "To undo, pick another app in your system settings.",
+  "ide_workspace.default_editor_undo_mac": "To undo, pick another app in a file's Get Info › Open with.",
+  "ide_workspace.dont_save": "Don't Save",
+  "ide_workspace.file_changed_message": "This file has been modified externally.\nYou also have unsaved changes.",
+  "ide_workspace.file_changed_title": "File Changed: {name}",
+  "@ide_workspace.file_changed_title": {
+    "description": "{name} is a file name"
+  },
+  "ide_workspace.file_deleted_message": "This file has been deleted externally, but you have unsaved changes.",
+  "ide_workspace.file_deleted_title": "File Deleted: {name}",
+  "@ide_workspace.file_deleted_title": {
+    "description": "{name} is a file name"
+  },
+  "ide_workspace.file_from_newer_version": "{file} was saved by a newer version of Lumide. Update Lumide to change it.",
+  "ide_workspace.file_opens_read_only": "This workspace file was saved by a newer version of Lumide. It opens read-only: update Lumide to change its folders or name.",
+  "ide_workspace.first_folder_local_only": "The first folder names the workspace and stays first: workspace files work in local windows only for now.",
+  "ide_workspace.first_folder_stays": "Without a workspace file, the first folder names the workspace and stays.",
+  "ide_workspace.first_folder_stays_first": "Without a workspace file, the first folder names the workspace and stays first.",
+  "ide_workspace.folder_menu_added": "Right-click a folder in {fileManager} to open it in Lumide.",
+  "ide_workspace.folder_menu_failed": "Could not add \"Open with Lumide\": {error}",
+  "ide_workspace.folder_menu_offer": "Add \"Open with Lumide\" to {fileManager}'s right-click menu, for folders and files? Settings › System can remove it.",
+  "@ide_workspace.folder_menu_offer": {
+    "description": "{fileManager} is Finder, Explorer or Files"
+  },
+  "ide_workspace.folders_open_read_only": "This workspace's folders were saved by a newer version of Lumide. They open read-only: update Lumide to add or remove folders.",
+  "ide_workspace.folders_read_only": "This workspace's folders were saved by a newer version of Lumide. Update Lumide to add or remove folders.",
+  "ide_workspace.hide_bottom_panel": "Hide Bottom Panel",
+  "ide_workspace.hide_left_panel": "Hide Left Panel",
+  "ide_workspace.hide_right_panel": "Hide Right Panel",
+  "ide_workspace.keep_changes": "Keep Changes",
+  "ide_workspace.keep_my_changes": "Keep My Changes",
+  "ide_workspace.keeps_one_folder": "A workspace keeps at least one folder.",
+  "ide_workspace.language_servers": "Language Servers",
+  "ide_workspace.launch_failed": "Launch failed",
+  "@ide_workspace.launch_failed": {
+    "description": "Notification title when a run configuration fails to start"
+  },
+  "ide_workspace.layout_contained": "Between Side Panels",
+  "@ide_workspace.layout_contained": {
+    "description": "Bottom panel layout"
+  },
+  "ide_workspace.layout_extend_left": "Under Left Panel",
+  "@ide_workspace.layout_extend_left": {
+    "description": "Bottom panel layout"
+  },
+  "ide_workspace.layout_extend_right": "Under Right Panel",
+  "@ide_workspace.layout_extend_right": {
+    "description": "Bottom panel layout"
+  },
+  "ide_workspace.layout_full_width": "Full Width",
+  "@ide_workspace.layout_full_width": {
+    "description": "Bottom panel layout"
+  },
+  "ide_workspace.layout_restore_failed": "Failed to restore layout. Your workspace layout has been reset.",
+  "ide_workspace.list_and": "{items} and {last}",
+  "@ide_workspace.list_and": {
+    "description": "Ends a list: {items} is the items before the last, joined with commas"
+  },
+  "ide_workspace.local_only": "Workspace files work in local windows only for now.",
+  "ide_workspace.locate": "Locate",
+  "@ide_workspace.locate": {
+    "description": "Button: picks where a missing folder went (verb)"
+  },
+  "ide_workspace.locate_failed": "Failed to locate {name}.",
+  "ide_workspace.locate_folder": "Locate {name}",
+  "@ide_workspace.locate_folder": {
+    "description": "Title of the folder picker for a missing workspace folder"
+  },
+  "ide_workspace.make_default": "Make Default",
+  "@ide_workspace.make_default": {
+    "description": "Button"
+  },
+  "ide_workspace.menu": "Menu",
+  "@ide_workspace.menu": {
+    "description": "Screen reader label of the app menu button"
+  },
+  "ide_workspace.more": "More",
+  "@ide_workspace.more": {
+    "description": "Tooltip of the title bar menu holding what did not fit"
+  },
+  "ide_workspace.name": "Name",
+  "@ide_workspace.name": {
+    "description": "Field label: the workspace name"
+  },
+  "ide_workspace.name_in_file": "A workspace keeps its name in its workspace file.",
+  "ide_workspace.new_window": "New Window",
+  "@ide_workspace.new_window": {
+    "description": "Button: opens the project in a new window"
+  },
+  "ide_workspace.new_window_failed": "Failed to open new window: {error}",
+  "ide_workspace.new_window_unsupported": "New Window is not supported on this platform.",
+  "ide_workspace.no_changes_to_roll_back": "No changes to roll back",
+  "ide_workspace.no_folder_found": "None of the folders of {file} can be found:\n{folders}",
+  "@ide_workspace.no_folder_found": {
+    "description": "{folders} is a list of paths, one a line"
+  },
+  "ide_workspace.no_folders_listed": "{file} lists no folders. Add one to its \"folders\" list, then open it again.",
+  "@ide_workspace.no_folders_listed": {
+    "description": "\"folders\" is a JSON key: keep it"
+  },
+  "ide_workspace.no_more_folders": "This window cannot hold more folders.",
+  "ide_workspace.no_preview": "Open a file with a live preview, such as an .html file.",
+  "ide_workspace.no_workspace_file": "This window has no workspace file.",
+  "ide_workspace.no_workspace_open": "No workspace open",
+  "ide_workspace.not_now": "Not Now",
+  "ide_workspace.not_trusted": "{name} was not added: it is not trusted.",
+  "ide_workspace.open_default_apps": "Open Default Apps",
+  "@ide_workspace.open_default_apps": {
+    "description": "Button"
+  },
+  "ide_workspace.open_folder_first": "Open a folder first, then save its workspace.",
+  "ide_workspace.open_project_failed": "Failed to open project: {error}",
+  "ide_workspace.open_project_or_add": "Open {name} in the current window or a new window, or add it to this workspace?",
+  "@ide_workspace.open_project_or_add": {
+    "description": "{name} is a project folder name"
+  },
+  "ide_workspace.open_project_title": "Open Project",
+  "@ide_workspace.open_project_title": {
+    "description": "Dialog title"
+  },
+  "ide_workspace.open_project_where": "Open {name} in the current window or a new window?",
+  "ide_workspace.open_window_failed": "Failed to open a window: {error}",
+  "ide_workspace.open_with_lumide": "Open with Lumide",
+  "@ide_workspace.open_with_lumide": {
+    "description": "The name of the item added to the file manager's right-click menu, and a notification title"
+  },
+  "ide_workspace.open_workspace_failed": "Failed to open workspace: {error}",
+  "ide_workspace.open_workspace_from_file_title": "Open Workspace from File",
+  "@ide_workspace.open_workspace_from_file_title": {
+    "description": "Open dialog title"
+  },
+  "ide_workspace.pick_folder_failed": "Failed to pick a folder.",
+  "ide_workspace.pick_workspace_file_failed": "Failed to pick a workspace file.",
+  "ide_workspace.reload_from_disk": "Reload from Disk",
+  "ide_workspace.remote_workspace_file": "Workspace files open in local windows only for now. Open the workspace file in a local window, or open one of its folders here.",
+  "ide_workspace.remove_folder_failed": "Failed to remove {name}.",
+  "ide_workspace.remove_hint": "Right-click a folder in the Files tree to remove it.",
+  "ide_workspace.rename": "Rename",
+  "@ide_workspace.rename": {
+    "description": "Button (verb)"
+  },
+  "ide_workspace.rename_workspace_menu": "Rename Workspace...",
+  "ide_workspace.rename_workspace_title": "Rename Workspace",
+  "@ide_workspace.rename_workspace_title": {
+    "description": "Dialog title"
+  },
+  "ide_workspace.restricted": "Restricted",
+  "@ide_workspace.restricted": {
+    "description": "Title bar badge: the workspace is in Restricted Mode"
+  },
+  "ide_workspace.restricted_by": "Restricted by {host}",
+  "@ide_workspace.restricted_by": {
+    "description": "{host} is the name of who shares the workspace"
+  },
+  "ide_workspace.restricted_mode": "Restricted Mode",
+  "ide_workspace.restricted_tooltip": "Workspace features are limited. Click to review.",
+  "ide_workspace.revoke_trust": "Revoke Trust",
+  "@ide_workspace.revoke_trust": {
+    "description": "Button (verb)"
+  },
+  "ide_workspace.revoke_trust_message": "Language servers, workspace plugins, terminals, and running launch sessions will be stopped.",
+  "ide_workspace.revoke_trust_title": "Revoke Workspace Trust",
+  "ide_workspace.rollback_failed": "Rollback failed: {error}",
+  "ide_workspace.rolled_back": "{count, plural, one {File changes rolled back} other {# files rolled back}}",
+  "ide_workspace.save": "Save",
+  "@ide_workspace.save": {
+    "description": "Button (verb)"
+  },
+  "ide_workspace.save_as_file_first": "Save the workspace as a file first: its name is kept there.",
+  "ide_workspace.save_as_file_message": "{reason} Save the workspace as a .lumide-workspace file to move, remove or rename any of its folders; the file becomes this window's workspace.",
+  "@ide_workspace.save_as_file_message": {
+    "description": "{reason} is a sentence saying why, such as \"A workspace keeps its name in its workspace file.\""
+  },
+  "ide_workspace.save_as_file_title": "Save as a workspace file?",
+  "ide_workspace.save_as_read_only": "This workspace was saved by a newer version of Lumide. Update Lumide to save it as another file.",
+  "ide_workspace.save_as_title": "Save As",
+  "@ide_workspace.save_as_title": {
+    "description": "Save dialog title"
+  },
+  "ide_workspace.save_changes_message": "Your changes will be lost if you don't save them.",
+  "ide_workspace.save_changes_title": "Save changes to \"{name}\"?",
+  "ide_workspace.save_failed": "Failed to save {name}.",
+  "ide_workspace.save_workspace_as": "Save Workspace As…",
+  "ide_workspace.save_workspace_as_menu": "Save Workspace As...",
+  "ide_workspace.save_workspace_as_title": "Save Workspace As",
+  "@ide_workspace.save_workspace_as_title": {
+    "description": "Save dialog title"
+  },
+  "ide_workspace.save_workspace_failed": "Failed to save the workspace.",
+  "ide_workspace.show_bottom_panel": "Show Bottom Panel",
+  "ide_workspace.show_center_as_tiles": "Show the Center as Tiles",
+  "ide_workspace.show_center_in_board": "Show the Center in O.W.L.",
+  "@ide_workspace.show_center_in_board": {
+    "description": "O.W.L. is a brand name: keep it"
+  },
+  "ide_workspace.show_left_panel": "Show Left Panel",
+  "ide_workspace.show_right_panel": "Show Right Panel",
+  "ide_workspace.stay_restricted": "Stay in Restrict Mode",
+  "@ide_workspace.stay_restricted": {
+    "description": "Button"
+  },
+  "ide_workspace.still_missing": "{name} is still missing: {path}",
+  "ide_workspace.switch_save_failed": "{count, plural, one {Failed to save # file. Workspace switch aborted.} other {Failed to save # files. Workspace switch aborted.}}",
+  "ide_workspace.switch_workspace": "Switch Workspace",
+  "@ide_workspace.switch_workspace": {
+    "description": "Menu header above recent workspaces"
+  },
+  "ide_workspace.terminal_pick_folder": "Open a terminal in folder",
+  "@ide_workspace.terminal_pick_folder": {
+    "description": "Quick pick placeholder: choose the workspace folder a new terminal starts in"
+  },
+  "ide_workspace.trust_and_add": "Trust and Add",
+  "ide_workspace.trust_and_continue": "Trust and Continue",
+  "@ide_workspace.trust_and_continue": {
+    "description": "Button"
+  },
+  "ide_workspace.trust_disabled_features": "Restricted Mode keeps these project features disabled:",
+  "ide_workspace.trust_explanation": "This protection prevents an unfamiliar project from automatically running code or loading executable project settings. Only trust projects whose contents you know.",
+  "ide_workspace.trust_feature_list": "• External workspace plugins\n• Language servers\n• Launch configurations",
+  "@ide_workspace.trust_feature_list": {
+    "description": "A bulleted list, one feature a line"
+  },
+  "ide_workspace.trust_folder_message": "Language servers, plugins and run configurations will work in {path}. Add it only if you trust its authors.",
+  "ide_workspace.trust_folder_title": "Trust {name}?",
+  "ide_workspace.trust_parent": "Trust all projects in the {folder} folder",
+  "@ide_workspace.trust_parent": {
+    "description": "{folder} is a folder name"
+  },
+  "ide_workspace.trust_title": "Unrecognized Project",
+  "@ide_workspace.trust_title": {
+    "description": "Workspace trust dialog title"
+  },
+  "ide_workspace.trust_workspace_file": "Workspace file",
+  "@ide_workspace.trust_workspace_file": {
+    "description": "Workspace trust dialog: label above the workspace file path"
+  },
+  "ide_workspace.unreadable_folder": "{name} is not a folder Lumide can read.",
+  "ide_workspace.warming_up": "Warming up...",
+  "@ide_workspace.warming_up": {
+    "description": "Shown while a workspace loads"
+  },
+  "ide_workspace.workspace_file_gone": "The workspace file is gone, so its first folder cannot change. Save the workspace with Save Workspace As… first.",
+  "ide_workspace.workspace_file_gone_message": "{file} was moved, renamed or deleted. The workspace stays open as it is, but changes to its folders, name and settings are no longer saved.",
+  "@ide_workspace.workspace_file_gone_message": {
+    "description": "{file} is the workspace file name"
+  },
+  "ide_workspace.workspace_file_gone_title": "Workspace File Gone",
+  "ide_workspace.workspace_read_only": "This workspace was saved by a newer version of Lumide. Update Lumide to change it."
+}

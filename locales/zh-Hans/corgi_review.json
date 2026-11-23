@@ -1,0 +1,16 @@
+{
+  "corgi_review.back_to_graph": "",
+  "corgi_review.discard": "",
+  "corgi_review.discard_file": "",
+  "corgi_review.discard_message": "",
+  "corgi_review.discard_title": "",
+  "corgi_review.no_uncommitted": "",
+  "corgi_review.partly_staged": "",
+  "corgi_review.stage_file": "",
+  "corgi_review.stage_hunk": "",
+  "corgi_review.staged": "",
+  "corgi_review.uncommitted_title": "",
+  "corgi_review.unstage_file": "",
+  "corgi_review.unstage_hunk": "",
+  "corgi_review.unstaged": ""
+}

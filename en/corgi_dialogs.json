@@ -1,0 +1,153 @@
+{
+  "corgi_dialogs.add": "Add",
+  "@corgi_dialogs.add": {
+    "description": "Button"
+  },
+  "corgi_dialogs.add_remote": "Add Remote",
+  "corgi_dialogs.advanced": "Advanced options",
+  "corgi_dialogs.all_repositories": "All Repositories",
+  "corgi_dialogs.amend_last": "Amend Last Commit",
+  "corgi_dialogs.body": "Body (optional)",
+  "@corgi_dialogs.body": {
+    "description": "Field label: the rest of a commit message"
+  },
+  "corgi_dialogs.close": "Close",
+  "@corgi_dialogs.close": {
+    "description": "Tooltip"
+  },
+  "corgi_dialogs.co_author_hint": "Name <email>",
+  "@corgi_dialogs.co_author_hint": {
+    "description": "Hint of the co-author field: a name, then an email in angle brackets"
+  },
+  "corgi_dialogs.co_authors": "Co-Authors",
+  "corgi_dialogs.edit_remote": "Edit Remote",
+  "corgi_dialogs.enter_branch_name": "Enter branch name",
+  "@corgi_dialogs.enter_branch_name": {
+    "description": "Field hint"
+  },
+  "corgi_dialogs.enter_remote_url": "Enter a remote URL.",
+  "corgi_dialogs.enter_subject": "Enter a subject",
+  "corgi_dialogs.fast_forward": "Fast-forward when possible",
+  "corgi_dialogs.fast_forward_detail": "git's default",
+  "@corgi_dialogs.fast_forward_detail": {
+    "description": "Detail of Fast-forward when possible"
+  },
+  "corgi_dialogs.fast_forward_note": "This will use the default merge behavior.",
+  "corgi_dialogs.fast_forward_only": "Fast-forward only",
+  "corgi_dialogs.fast_forward_only_detail": "--ff-only, fails otherwise",
+  "@corgi_dialogs.fast_forward_only_detail": {
+    "description": "Keep the option name"
+  },
+  "corgi_dialogs.ff_only_note": "This will only succeed if the merge can be fast-forwarded.",
+  "corgi_dialogs.filter_messages": "Filter recent messages",
+  "corgi_dialogs.from": "From",
+  "@corgi_dialogs.from": {
+    "description": "Label: the branch merged"
+  },
+  "corgi_dialogs.into": "Into",
+  "@corgi_dialogs.into": {
+    "description": "Label: the branch merged into"
+  },
+  "corgi_dialogs.invalid_remote_url": "Enter a valid Git remote URL.",
+  "corgi_dialogs.label_colon": "{label}:",
+  "@corgi_dialogs.label_colon": {
+    "description": "A label before its value"
+  },
+  "corgi_dialogs.load_older": "Load older",
+  "@corgi_dialogs.load_older": {
+    "description": "Button: load older commit messages"
+  },
+  "corgi_dialogs.loading_messages": "Loading messages…",
+  "corgi_dialogs.merge": "Merge",
+  "@corgi_dialogs.merge": {
+    "description": "Button"
+  },
+  "corgi_dialogs.merge_commit": "Always create a merge commit",
+  "corgi_dialogs.merge_commit_note": "This will create a merge commit by default.",
+  "corgi_dialogs.merge_title": "Merge Branch",
+  "corgi_dialogs.modified": "modified",
+  "@corgi_dialogs.modified": {
+    "description": "Note on a repository with changes"
+  },
+  "corgi_dialogs.name": "Name",
+  "@corgi_dialogs.name": {
+    "description": "Field label"
+  },
+  "corgi_dialogs.new_tag_title": "New Tag at {target}",
+  "@corgi_dialogs.new_tag_title": {
+    "description": "Dialog title"
+  },
+  "corgi_dialogs.no_messages": "No commit messages yet",
+  "corgi_dialogs.no_messages_match": "No messages match",
+  "corgi_dialogs.not_init": "not init",
+  "@corgi_dialogs.not_init": {
+    "description": "Note on a submodule that is not initialized"
+  },
+  "corgi_dialogs.not_kept_all": "These files can't be got back afterwards: Local History keeps no copy (it is off, or the file is too large or in an ignored folder).",
+  "corgi_dialogs.not_kept_one": "This file can't be got back afterwards: Local History keeps no copy (it is off, or the file is too large or in an ignored folder).",
+  "corgi_dialogs.not_kept_some": "{count, plural, one {# file, marked with a warning sign, can't be got back afterwards: Local History keeps no copy (it is off, or the file is too large or in an ignored folder).} other {# files, marked with a warning sign, can't be got back afterwards: Local History keeps no copy (it is off, or the file is too large or in an ignored folder).}}",
+  "corgi_dialogs.publish_title": "Publish Branch",
+  "corgi_dialogs.push": "Push",
+  "@corgi_dialogs.push": {
+    "description": "Button"
+  },
+  "corgi_dialogs.push_to": "Push to ''{remote}''",
+  "@corgi_dialogs.push_to": {
+    "description": "Checkbox"
+  },
+  "corgi_dialogs.push_url": "Push URL (optional)",
+  "@corgi_dialogs.push_url": {
+    "description": "Field label"
+  },
+  "corgi_dialogs.push_url_hint": "Uses the URL above when empty",
+  "corgi_dialogs.recent_keys": "↑↓ to pick · ↵ to use",
+  "@corgi_dialogs.recent_keys": {
+    "description": "Footer. Keep the keys"
+  },
+  "corgi_dialogs.repositories": "REPOSITORIES",
+  "@corgi_dialogs.repositories": {
+    "description": "Section header, in capitals where the language has them"
+  },
+  "corgi_dialogs.reword": "Reword",
+  "@corgi_dialogs.reword": {
+    "description": "Button"
+  },
+  "corgi_dialogs.reword_title": "Reword {commit}",
+  "@corgi_dialogs.reword_title": {
+    "description": "Dialog title. {commit} is a short hash"
+  },
+  "corgi_dialogs.roll_back": "Roll Back",
+  "@corgi_dialogs.roll_back": {
+    "description": "Button"
+  },
+  "corgi_dialogs.rollback_discarded": "Their uncommitted changes are discarded.",
+  "corgi_dialogs.rollback_kept": "Their uncommitted changes are discarded. Local History keeps a copy of each file, so you can get them back.",
+  "corgi_dialogs.rollback_title": "{count, plural, one {Roll back this file?} other {Roll back # files?}}",
+  "corgi_dialogs.save": "Save",
+  "@corgi_dialogs.save": {
+    "description": "Button"
+  },
+  "corgi_dialogs.select_remote": "Select remote:",
+  "corgi_dialogs.sign_off": "Sign Off",
+  "@corgi_dialogs.sign_off": {
+    "description": "Commit option: add a Signed-off-by line"
+  },
+  "corgi_dialogs.subject": "Subject",
+  "@corgi_dialogs.subject": {
+    "description": "Field label: the first line of a commit message"
+  },
+  "corgi_dialogs.tag_message": "Message (optional)",
+  "@corgi_dialogs.tag_message": {
+    "description": "Field label"
+  },
+  "corgi_dialogs.tag_message_hint": "Makes an annotated tag",
+  "corgi_dialogs.upstream_name": "Upstream branch name",
+  "corgi_dialogs.url": "URL",
+  "@corgi_dialogs.url": {
+    "description": "Field label"
+  },
+  "corgi_dialogs.workspace_folders": "{count} workspace folders",
+  "@corgi_dialogs.workspace_folders": {
+    "description": "Detail of All Repositories in the repository picker"
+  }
+}

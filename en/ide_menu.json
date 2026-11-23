@@ -1,0 +1,234 @@
+{
+  "ide_menu.add_cursor_above": "Add Cursor Above",
+  "ide_menu.add_cursor_below": "Add Cursor Below",
+  "ide_menu.add_folder_to_workspace": "Add Folder to Workspace...",
+  "ide_menu.add_pane": "Add Pane",
+  "ide_menu.alternative": "{action} (Alternative)",
+  "@ide_menu.alternative": {
+    "description": "Help > Alternative Keybindings: an action reached by its second shortcut. {action} is the action's name"
+  },
+  "ide_menu.alternative_keybindings": "Alternative Keybindings",
+  "ide_menu.back_to_parent": "Back to Parent",
+  "ide_menu.bottom": "Bottom",
+  "@ide_menu.bottom": {
+    "description": "View > Add Pane: at the bottom"
+  },
+  "ide_menu.call_hierarchy": "Call Hierarchy",
+  "ide_menu.center": "Center",
+  "@ide_menu.center": {
+    "description": "View > Add Pane: in the center"
+  },
+  "ide_menu.center_focused_frame": "Center Focused Frame",
+  "ide_menu.check_for_updates": "Check for Updates...",
+  "ide_menu.close_branch": "Close Branch",
+  "@ide_menu.close_branch": {
+    "description": "O.W.L. menu: closes a branch of frames on the board (not a Git branch)"
+  },
+  "ide_menu.close_tab": "Close Tab",
+  "ide_menu.code": "Code",
+  "@ide_menu.code": {
+    "description": "Menu bar: the Code menu (verb-less noun, source code)"
+  },
+  "ide_menu.comment_with_block_comment": "Comment with Block Comment",
+  "ide_menu.comment_with_line_comment": "Comment with Line Comment",
+  "ide_menu.commit": "Commit...",
+  "@ide_menu.commit": {
+    "description": "Git menu: commit changes (verb), opens a dialog"
+  },
+  "ide_menu.copy": "Copy",
+  "@ide_menu.copy": {
+    "description": "Menu item: copy the selection (verb)"
+  },
+  "ide_menu.cut": "Cut",
+  "@ide_menu.cut": {
+    "description": "Menu item: cut the selection (verb)"
+  },
+  "ide_menu.debug": "Debug",
+  "@ide_menu.debug": {
+    "description": "Menu item: run the configuration under the debugger (verb)"
+  },
+  "ide_menu.delete_file": "Delete File...",
+  "ide_menu.delete_line": "Delete Line",
+  "ide_menu.documentation": "Documentation",
+  "@ide_menu.documentation": {
+    "description": "Help menu: opens the docs site"
+  },
+  "ide_menu.duplicate_line": "Duplicate Line",
+  "ide_menu.edit": "Edit",
+  "@ide_menu.edit": {
+    "description": "Menu bar: the Edit menu"
+  },
+  "ide_menu.expand_selection": "Expand Selection",
+  "ide_menu.fetch_all": "Fetch All",
+  "ide_menu.fetch_refresh": "Fetch/Refresh",
+  "@ide_menu.fetch_refresh": {
+    "description": "Git menu: fetch from remotes and refresh"
+  },
+  "ide_menu.file": "File",
+  "@ide_menu.file": {
+    "description": "Menu bar: the File menu"
+  },
+  "ide_menu.find": "Find",
+  "@ide_menu.find": {
+    "description": "Menu item: find in the current file (verb)"
+  },
+  "ide_menu.find_in_files": "Find in Files...",
+  "ide_menu.find_usages": "Find Usages",
+  "ide_menu.fit_trail": "Fit Trail",
+  "@ide_menu.fit_trail": {
+    "description": "O.W.L. menu: zoom to fit the trail of recently visited frames"
+  },
+  "ide_menu.focus_frame_above": "Focus Frame Above",
+  "ide_menu.focus_frame_below": "Focus Frame Below",
+  "ide_menu.focus_frame_left": "Focus Frame Left",
+  "ide_menu.focus_frame_right": "Focus Frame Right",
+  "ide_menu.focus_mode": "Focus Mode",
+  "ide_menu.forward_to_child": "Forward to Child",
+  "ide_menu.git": "Git",
+  "@ide_menu.git": {
+    "description": "Menu bar: the Git menu"
+  },
+  "ide_menu.go_to_definition": "Go to Definition",
+  "ide_menu.go_to_implementation": "Go to Implementation",
+  "ide_menu.go_to_super_member": "Go to Super Member",
+  "ide_menu.go_to_type_definition": "Go to Type Definition",
+  "ide_menu.help": "Help",
+  "@ide_menu.help": {
+    "description": "Menu bar: the Help menu"
+  },
+  "ide_menu.indent_selection": "Indent Selection",
+  "ide_menu.install_lumide_cli": "Install Lumide CLI",
+  "ide_menu.join_lines": "Join Lines",
+  "ide_menu.keyboard_shortcuts": "Keyboard Shortcuts",
+  "ide_menu.left": "Left",
+  "@ide_menu.left": {
+    "description": "View > Add Pane: on the left side"
+  },
+  "ide_menu.move_line_down": "Move Line Down",
+  "ide_menu.move_line_up": "Move Line Up",
+  "ide_menu.move_to_matching_bracket": "Move to Matching Bracket",
+  "ide_menu.navigate": "Navigate",
+  "@ide_menu.navigate": {
+    "description": "Menu bar: the Navigate menu"
+  },
+  "ide_menu.new_branch": "New Branch...",
+  "ide_menu.new_file": "New File",
+  "ide_menu.new_project": "New Project...",
+  "ide_menu.new_window": "New Window",
+  "ide_menu.next_sibling": "Next Sibling",
+  "ide_menu.next_usage": "Next Usage",
+  "ide_menu.none": "None",
+  "@ide_menu.none": {
+    "description": "Help > Alternative Keybindings, when no action has a second shortcut"
+  },
+  "ide_menu.open_file": "Open File...",
+  "ide_menu.open_project": "Open Project...",
+  "ide_menu.open_workspace_from_file": "Open Workspace from File...",
+  "ide_menu.paste": "Paste",
+  "@ide_menu.paste": {
+    "description": "Menu item: paste (verb)"
+  },
+  "ide_menu.plugins": "Plugins",
+  "@ide_menu.plugins": {
+    "description": "Context menu submenu holding the actions plugins add"
+  },
+  "ide_menu.previous_sibling": "Previous Sibling",
+  "ide_menu.previous_usage": "Previous Usage",
+  "ide_menu.pull": "Pull",
+  "@ide_menu.pull": {
+    "description": "Git menu: pull (verb)"
+  },
+  "ide_menu.pull_all": "Pull All",
+  "ide_menu.push": "Push",
+  "@ide_menu.push": {
+    "description": "Git menu: push the current branch (verb)"
+  },
+  "ide_menu.push_all": "Push All...",
+  "ide_menu.push_with_dialog": "Push...",
+  "ide_menu.recent_projects": "Recent Projects...",
+  "ide_menu.redo": "Redo",
+  "@ide_menu.redo": {
+    "description": "Menu item (verb)"
+  },
+  "ide_menu.reformat_code": "Reformat Code",
+  "ide_menu.rename_file": "Rename File...",
+  "ide_menu.report_issue": "Report Issue",
+  "ide_menu.rerun_failed_tests": "Rerun Failed Tests",
+  "ide_menu.rerun_last_tests": "Rerun Last Tests",
+  "ide_menu.right": "Right",
+  "@ide_menu.right": {
+    "description": "View > Add Pane: on the right side"
+  },
+  "ide_menu.rollback": "Rollback...",
+  "@ide_menu.rollback": {
+    "description": "Git menu: roll back changes (verb), opens a dialog"
+  },
+  "ide_menu.run": "Run",
+  "@ide_menu.run": {
+    "description": "Menu bar: the Run menu, and its item that runs the selected configuration"
+  },
+  "ide_menu.save": "Save",
+  "@ide_menu.save": {
+    "description": "Menu item: save the current file (verb)"
+  },
+  "ide_menu.save_all": "Save All",
+  "ide_menu.save_workspace_as": "Save Workspace As...",
+  "ide_menu.select_all": "Select All",
+  "ide_menu.select_next_tab": "Select Next Tab",
+  "ide_menu.select_previous_tab": "Select Previous Tab",
+  "ide_menu.select_repository": "Select Repository...",
+  "ide_menu.selection": "Selection",
+  "@ide_menu.selection": {
+    "description": "Menu bar: the Selection menu"
+  },
+  "ide_menu.settings": "Settings...",
+  "ide_menu.show_all": "Show All",
+  "@ide_menu.show_all": {
+    "description": "O.W.L. menu: zoom out to show every frame on the board"
+  },
+  "ide_menu.show_usages": "Show Usages",
+  "ide_menu.shrink_selection": "Shrink Selection",
+  "ide_menu.sort_lines_ascending": "Sort Lines Ascending",
+  "ide_menu.sort_lines_descending": "Sort Lines Descending",
+  "ide_menu.split_down": "Split Down",
+  "ide_menu.split_right": "Split Right",
+  "ide_menu.stash_changes": "Stash Changes",
+  "ide_menu.stop": "Stop",
+  "@ide_menu.stop": {
+    "description": "Menu item: stop the running configuration (verb)"
+  },
+  "ide_menu.structure": "Structure",
+  "@ide_menu.structure": {
+    "description": "Menu item: shows the Structure tool window (noun)"
+  },
+  "ide_menu.surround_with": "Surround With…",
+  "ide_menu.terminal": "Terminal",
+  "@ide_menu.terminal": {
+    "description": "View > Tool Windows: the terminal (noun)"
+  },
+  "ide_menu.toggle_bottom_pane": "Toggle Bottom Pane",
+  "ide_menu.toggle_inlay_hints": "Toggle Inlay Hints",
+  "ide_menu.toggle_left_pane": "Toggle Left Pane",
+  "ide_menu.toggle_o_w_l": "Toggle O.W.L.",
+  "ide_menu.toggle_right_pane": "Toggle Right Pane",
+  "ide_menu.toggle_soft_wrap": "Toggle Soft Wrap",
+  "ide_menu.tool_windows": "Tool Windows",
+  "ide_menu.undo": "Undo",
+  "@ide_menu.undo": {
+    "description": "Menu item (verb)"
+  },
+  "ide_menu.unindent_selection": "Unindent Selection",
+  "ide_menu.unstash_latest": "Unstash Latest",
+  "ide_menu.view": "View",
+  "@ide_menu.view": {
+    "description": "Menu bar: the View menu"
+  },
+  "ide_menu.view_release_notes": "View Release Notes",
+  "ide_menu.window": "Window",
+  "@ide_menu.window": {
+    "description": "Menu bar: the Window menu"
+  },
+  "ide_menu.zoom_in": "Zoom In",
+  "ide_menu.zoom_out": "Zoom Out",
+  "ide_menu.zoom_to_fit": "Zoom to Fit"
+}

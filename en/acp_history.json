@@ -1,0 +1,63 @@
+{
+  "acp_history.active": "Active",
+  "@acp_history.active": {
+    "description": "Badge of a chat that is open"
+  },
+  "acp_history.all_history": "All history",
+  "acp_history.archive": "Archive",
+  "@acp_history.archive": {
+    "description": "Tooltip (verb)"
+  },
+  "acp_history.archive_chat": "Archive Chat",
+  "acp_history.archive_search_hint": "Search threads by title or directory...",
+  "acp_history.archive_title": "Threads Archive & History",
+  "acp_history.clear_all": "Clear All",
+  "acp_history.clear_all_message": "Are you sure you want to delete all chat history for this agent? This action cannot be undone.",
+  "acp_history.clear_all_title": "Clear All History",
+  "acp_history.clear_all_tooltip": "Clear all history",
+  "acp_history.days": "{count}d",
+  "acp_history.delete": "Delete",
+  "@acp_history.delete": {
+    "description": "Tooltip and button (verb)"
+  },
+  "acp_history.delete_chat": "Delete Chat",
+  "acp_history.delete_chat_message": "Are you sure you want to delete \"{title}\"?",
+  "acp_history.global": "Global",
+  "@acp_history.global": {
+    "description": "Filter: chats of every workspace"
+  },
+  "acp_history.history": "History",
+  "acp_history.hours": "{count}h",
+  "acp_history.last_7_days": "Last 7 Days",
+  "acp_history.minutes": "{count}m",
+  "@acp_history.minutes": {
+    "description": "How long ago, in minutes, very short"
+  },
+  "acp_history.new_chat": "New chat",
+  "acp_history.no_history": "No history yet",
+  "acp_history.no_threads": "No threads in this archive",
+  "acp_history.no_threads_matching": "No threads found matching \"{query}\"",
+  "acp_history.now": "now",
+  "@acp_history.now": {
+    "description": "How long ago a chat was active: just now"
+  },
+  "acp_history.older": "Older",
+  "acp_history.rename": "Rename",
+  "acp_history.rename_session": "Rename Session",
+  "acp_history.search_hint": "Search...",
+  "acp_history.session_name": "Session Name",
+  "acp_history.showing_all": "Showing all workspaces",
+  "acp_history.showing_workspace": "Showing current workspace",
+  "acp_history.tab_active": "Active ({count})",
+  "acp_history.tab_all": "All ({count})",
+  "acp_history.tab_archived": "Archived ({count})",
+  "acp_history.today": "Today",
+  "acp_history.unarchive": "Unarchive",
+  "acp_history.unarchive_chat": "Unarchive Chat",
+  "acp_history.workspace": "Workspace",
+  "@acp_history.workspace": {
+    "description": "Filter: chats of this workspace"
+  },
+  "acp_history.workspace_history": "Workspace history",
+  "acp_history.yesterday": "Yesterday"
+}

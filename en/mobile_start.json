@@ -1,0 +1,49 @@
+{
+  "mobile_start.cancel": "Cancel",
+  "mobile_start.clone_repository": "Clone a Repository…",
+  "mobile_start.clone_repository_detail": "Over HTTPS, with a token when it asks",
+  "mobile_start.connect_ssh": "Connect to SSH Host…",
+  "mobile_start.connect_ssh_detail": "Work on any computer you can SSH to",
+  "mobile_start.copy_ssh_key": "{device, select, phone {Copy This Phone's SSH Key} other {Copy This Tablet's SSH Key}}",
+  "@mobile_start.copy_ssh_key": {
+    "description": "Start page row. {device} is phone or tablet"
+  },
+  "mobile_start.copy_ssh_key_detail": "For a host to let it in without a password",
+  "mobile_start.create": "Create",
+  "@mobile_start.create": {
+    "description": "Button that creates the new project"
+  },
+  "mobile_start.join_session": "Join a Session…",
+  "mobile_start.join_session_detail": "Open an invite link, agents and all",
+  "mobile_start.name": "Name",
+  "@mobile_start.name": {
+    "description": "Text field label: the new project's name"
+  },
+  "mobile_start.new_project": "New Project…",
+  "mobile_start.new_project_title": "New Project",
+  "@mobile_start.new_project_title": {
+    "description": "Dialog title for naming a new project"
+  },
+  "mobile_start.on_another_computer": "On another computer",
+  "@mobile_start.on_another_computer": {
+    "description": "Start page section title"
+  },
+  "mobile_start.on_this_device": "{device, select, phone {On this phone} other {On this tablet}}",
+  "@mobile_start.on_this_device": {
+    "description": "Start page section title. {device} is phone or tablet"
+  },
+  "mobile_start.open_folder": "Open a Folder…",
+  "mobile_start.open_folder_detail": "{device, select, phone {Anywhere on this phone} other {Anywhere on this tablet}}",
+  "@mobile_start.open_folder_detail": {
+    "description": "Under Open a Folder. {device} is phone or tablet"
+  },
+  "mobile_start.run_code": "Run code",
+  "@mobile_start.run_code": {
+    "description": "Start page section title holding the Termux row"
+  },
+  "mobile_start.run_code_in_termux": "Run Code in Termux",
+  "@mobile_start.run_code_in_termux": {
+    "description": "Start page row that opens the Termux setup"
+  },
+  "mobile_start.ssh_key_copied": "Copied this phone's SSH key. Add it to ~/.ssh/authorized_keys on the host to sign in without a password."
+}

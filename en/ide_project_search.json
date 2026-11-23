@@ -1,0 +1,75 @@
+{
+  "ide_project_search.all_folders": "All Folders",
+  "ide_project_search.clear": "Clear",
+  "ide_project_search.clear_exclusions": "Clear Exclusions",
+  "ide_project_search.clear_filter": "Clear Filter",
+  "ide_project_search.collapse_all_files": "Collapse All Files",
+  "ide_project_search.copy": "Copy",
+  "ide_project_search.cut": "Cut",
+  "ide_project_search.edited_results_hidden": "Results for the edited file are hidden. Search again to refresh.",
+  "ide_project_search.exclude_hint": "Files to exclude: *.g.dart, build/",
+  "@ide_project_search.exclude_hint": {
+    "description": "Keep the globs"
+  },
+  "ide_project_search.expand_all_files": "Expand All Files",
+  "ide_project_search.folder_count": "{count} Folders",
+  "@ide_project_search.folder_count": {
+    "description": "Folder scope picker, {count} is always 2 or more"
+  },
+  "ide_project_search.folders_to_search": "Folders to Search",
+  "ide_project_search.hide_gitignored": "Hide Gitignored Files",
+  "ide_project_search.hide_preview": "Hide Preview",
+  "ide_project_search.include_hint": "Files to include: *.dart, ./lib/**",
+  "@ide_project_search.include_hint": {
+    "description": "Keep the globs"
+  },
+  "ide_project_search.label_pattern_hint": "./{label}/ names the workspace folder {label}. For a {label} folder at the top of every folder, write /{label}/.",
+  "@ide_project_search.label_pattern_hint": {
+    "description": "{label} is a workspace folder's name. Keep ./{label}/ and /{label}/ as they are: they are globs"
+  },
+  "ide_project_search.limits_reached": "Search limits reached.\nTry narrowing your search.",
+  "ide_project_search.match_case": "Match Case",
+  "ide_project_search.match_summary": "{limited, select, true {{matches}+ matches in {files} files} other {{matches} matches in {files} files}}",
+  "@ide_project_search.match_summary": {
+    "description": "{limited} is true when the search stopped at its limit, so there are more matches than {matches}"
+  },
+  "ide_project_search.no_results": "No results",
+  "ide_project_search.open_in_dialog": "Open in Dialog",
+  "ide_project_search.open_in_left_panel": "Open Search Results in Left Panel",
+  "ide_project_search.paste": "Paste",
+  "ide_project_search.plugin_description": "Find and replace across every file in the workspace.",
+  "ide_project_search.plugin_name": "Project Search",
+  "@ide_project_search.plugin_name": {
+    "description": "Name of the built-in Project Search plugin in the Plugins pane"
+  },
+  "ide_project_search.plugin_overview": "Find and replace across every file in the workspace.\n\n- **Open**: `Cmd + Shift + F` (`Ctrl + Shift + F`), or **Search** in a pane's **`+`** menu.\n- **Options**: match case, whole words or a regular expression.\n- **Files to include and exclude**: globs such as `*.dart, ./lib/**` and `*.g.dart, build/`. Excluded folders aren't searched at all.\n- **Ignored files**: `.gitignore` is respected; the eye button searches ignored files too.\n- **Folders**: in a workspace of several folders, search some of them only.\n- **Preview and replace**: see each match in context, and replace one or all.\n",
+  "@ide_project_search.plugin_overview": {
+    "description": "Markdown shown on the Project Search plugin's page. Keep the Markdown, key names and globs"
+  },
+  "ide_project_search.preserve_case": "Preserve Case",
+  "ide_project_search.regex": "Regex",
+  "ide_project_search.replace": "Replace",
+  "@ide_project_search.replace": {
+    "description": "Button: replace the selected match"
+  },
+  "ide_project_search.replace_all": "Replace All",
+  "ide_project_search.replace_hint": "Replace",
+  "@ide_project_search.replace_hint": {
+    "description": "Hint of the field holding the replacement text"
+  },
+  "ide_project_search.replacing_progress": "Replacing {done} of {total} matches...",
+  "ide_project_search.search_hint": "Search in files...",
+  "ide_project_search.search_in_project": "Search in Project",
+  "ide_project_search.show_gitignored": "Show Gitignored Files",
+  "ide_project_search.show_preview": "Show Preview",
+  "ide_project_search.target_dialog": "Dialog",
+  "@ide_project_search.target_dialog": {
+    "description": "Setting value: Find in Files opens in a dialog"
+  },
+  "ide_project_search.target_pane": "Search Pane",
+  "@ide_project_search.target_pane": {
+    "description": "Setting value: Find in Files opens in the Search pane"
+  },
+  "ide_project_search.toggle_replace": "Toggle Replace",
+  "ide_project_search.whole_word": "Whole Word"
+}

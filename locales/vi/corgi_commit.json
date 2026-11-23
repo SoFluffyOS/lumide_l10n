@@ -1,0 +1,20 @@
+{
+  "corgi_commit.amend_commit": "",
+  "corgi_commit.commit": "",
+  "corgi_commit.commit_changes": "",
+  "corgi_commit.commit_staged": "",
+  "corgi_commit.commit_to_repositories": "",
+  "corgi_commit.committed": "",
+  "corgi_commit.extra_lines": "",
+  "corgi_commit.generate": "",
+  "corgi_commit.hint": "",
+  "corgi_commit.more_options": "",
+  "corgi_commit.no_provider_message": "",
+  "corgi_commit.no_provider_title": "",
+  "corgi_commit.nothing_staged": "",
+  "corgi_commit.nothing_suggested": "",
+  "corgi_commit.nothing_to_commit": "",
+  "corgi_commit.recent_messages": "",
+  "corgi_commit.stage_to_generate": "",
+  "corgi_commit.timed_out": ""
+}

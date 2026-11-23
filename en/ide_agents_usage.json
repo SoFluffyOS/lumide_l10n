@@ -1,0 +1,68 @@
+{
+  "ide_agents_usage.agents_last_30_days": "Agents · Last 30 Days",
+  "ide_agents_usage.as_of_claude": "{age}, as Claude reports it only during a turn",
+  "@ide_agents_usage.as_of_claude": {
+    "description": "{age} is such as: as of 3 h ago"
+  },
+  "ide_agents_usage.as_of_days": "as of {count} d ago",
+  "ide_agents_usage.as_of_hours": "as of {count} h ago",
+  "ide_agents_usage.as_of_minutes": "as of {count} min ago",
+  "ide_agents_usage.cache_read": "Cache read {tokens}",
+  "ide_agents_usage.cache_write": "Cache write {tokens}",
+  "ide_agents_usage.close": "Close",
+  "ide_agents_usage.cost_by_day": "Cost by Day",
+  "ide_agents_usage.costs_note": "Costs are estimates: Agent Chat's from the agent, the terminal's from Claude's prices. Kept for {days} days.",
+  "ide_agents_usage.date": "{weekday} {day} {month}",
+  "@ide_agents_usage.date": {
+    "description": "A short date, such as Fri 14 Mar; {weekday} and {month} are short names"
+  },
+  "ide_agents_usage.input": "Input {tokens}",
+  "ide_agents_usage.just_now": "just now",
+  "ide_agents_usage.last_30_days": "Last 30 Days",
+  "ide_agents_usage.last_7_days": "Last 7 Days",
+  "ide_agents_usage.limit_nearly": "{limit} nearly",
+  "ide_agents_usage.limit_reached": "{limit} reached",
+  "@ide_agents_usage.limit_reached": {
+    "description": "{limit} is a rate limit's short name, such as Week"
+  },
+  "ide_agents_usage.month": "{month, select, jan {Jan} feb {Feb} mar {Mar} apr {Apr} may {May} jun {Jun} jul {Jul} aug {Aug} sep {Sep} oct {Oct} nov {Nov} other {Dec}}",
+  "@ide_agents_usage.month": {
+    "description": "A short month name"
+  },
+  "ide_agents_usage.nearly_reached": "Nearly reached",
+  "ide_agents_usage.no_usage": "No usage yet. Agents report it as they work: Claude Code reports its cost, tokens and rate limits.",
+  "ide_agents_usage.nothing": "Nothing",
+  "@ide_agents_usage.nothing": {
+    "description": "No usage in a period"
+  },
+  "ide_agents_usage.nothing_today": "Nothing today",
+  "ide_agents_usage.output": "Output {tokens}",
+  "ide_agents_usage.rate_limits": "Rate Limits",
+  "ide_agents_usage.reached": "Reached",
+  "ide_agents_usage.removed_chat": "Removed Chat",
+  "@ide_agents_usage.removed_chat": {
+    "description": "A chat in the usage list that no longer exists"
+  },
+  "ide_agents_usage.resets_on": "resets {weekday} {time}",
+  "ide_agents_usage.resets_today": "resets {time}",
+  "ide_agents_usage.title": "Usage",
+  "@ide_agents_usage.title": {
+    "description": "Title of the agents' token and cost usage dialog (noun)"
+  },
+  "ide_agents_usage.today": "Today",
+  "ide_agents_usage.today_cost": "Today {cost}",
+  "ide_agents_usage.today_tokens": "Today {tokens} tokens",
+  "ide_agents_usage.tokens": "{tokens} tokens",
+  "@ide_agents_usage.tokens": {
+    "description": "{tokens} is a short count, such as 1.2M"
+  },
+  "ide_agents_usage.tokens_by_day": "Tokens by Day",
+  "ide_agents_usage.top_chats_last_30_days": "Top Chats · Last 30 Days",
+  "ide_agents_usage.turns": "{count, plural, one {# turn} other {# turns}}",
+  "ide_agents_usage.used": "{percent} used",
+  "ide_agents_usage.weekday": "{day, select, mon {Mon} tue {Tue} wed {Wed} thu {Thu} fri {Fri} sat {Sat} other {Sun}}",
+  "@ide_agents_usage.weekday": {
+    "description": "A short weekday name"
+  },
+  "ide_agents_usage.within_limit": "Within the limit"
+}

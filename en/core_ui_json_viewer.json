@@ -1,0 +1,8 @@
+{
+  "core_ui_json_viewer.copy_json": "Copy JSON",
+  "core_ui_json_viewer.open_in_tab": "Open in Tab",
+  "@core_ui_json_viewer.open_in_tab": {
+    "description": "Opens the JSON in an editor tab"
+  },
+  "core_ui_json_viewer.title": "JSON Viewer"
+}

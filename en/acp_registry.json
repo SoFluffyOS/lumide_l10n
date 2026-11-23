@@ -1,0 +1,94 @@
+{
+  "acp_registry.acp_command": "ACP stdio command",
+  "@acp_registry.acp_command": {
+    "description": "A kind of custom agent: a program speaking the Agent Client Protocol"
+  },
+  "acp_registry.add_agent": "Add Agent",
+  "acp_registry.add_custom_agent": "Add Custom Agent",
+  "acp_registry.added_custom": "Added custom agent.",
+  "acp_registry.api_key": "API Key",
+  "acp_registry.api_url": "API URL",
+  "acp_registry.arguments": "Arguments",
+  "acp_registry.back": "Back",
+  "acp_registry.command": "Command",
+  "@acp_registry.command": {
+    "description": "Field: the program to run"
+  },
+  "acp_registry.command_required": "Command is required.",
+  "acp_registry.connect": "Connect",
+  "@acp_registry.connect": {
+    "description": "Button (verb)"
+  },
+  "acp_registry.connecting": "Connecting...",
+  "acp_registry.custom_agents": "Custom Agents",
+  "acp_registry.delete": "Delete",
+  "@acp_registry.delete": {
+    "description": "Button (verb)"
+  },
+  "acp_registry.delete_agent": "Delete Agent",
+  "acp_registry.delete_agent_message": "Are you sure you want to delete \"{name}\"?",
+  "acp_registry.delete_configuration": "Delete Configuration",
+  "acp_registry.disconnect": "Disconnect",
+  "acp_registry.download_install": "Download and install agent binary",
+  "acp_registry.edit_configuration": "Edit Configuration",
+  "acp_registry.edit_custom_agent": "Edit Custom Agent",
+  "acp_registry.establishing": "Establishing connection...",
+  "acp_registry.failed": "Failed: {error}",
+  "acp_registry.id": "ID: {id}",
+  "acp_registry.install": "Install",
+  "@acp_registry.install": {
+    "description": "Button (verb)"
+  },
+  "acp_registry.loading_key": "Loading key...",
+  "acp_registry.missing_dependency": "Missing dependency: {tool}",
+  "acp_registry.missing_tool": "Missing {tool}",
+  "@acp_registry.missing_tool": {
+    "description": "Button of an agent that needs a tool that is not installed, such as npx"
+  },
+  "acp_registry.missing_tool_tooltip": "Required tool {tool} is not installed. Click to view installation guide.",
+  "acp_registry.model_required": "Model is required.",
+  "acp_registry.models": "Models (comma-separated)",
+  "acp_registry.name": "Name",
+  "@acp_registry.name": {
+    "description": "Field label (noun)"
+  },
+  "acp_registry.name_hint_acp": "My Custom ACP",
+  "@acp_registry.name_hint_acp": {
+    "description": "Example name of a custom agent"
+  },
+  "acp_registry.name_hint_model": "Local Model",
+  "@acp_registry.name_hint_model": {
+    "description": "Example name of a custom agent"
+  },
+  "acp_registry.no_agents": "No agents found in registry",
+  "acp_registry.openai_compatible": "OpenAI-compatible",
+  "@acp_registry.openai_compatible": {
+    "description": "A kind of custom agent: a model server with an OpenAI-compatible API"
+  },
+  "acp_registry.optional": "Optional",
+  "@acp_registry.optional": {
+    "description": "Hint of a field that may stay empty"
+  },
+  "acp_registry.pinned": "Pinned",
+  "@acp_registry.pinned": {
+    "description": "Section of pinned agents"
+  },
+  "acp_registry.refresh": "Refresh Agent Registry",
+  "acp_registry.registry_agents": "Registry Agents",
+  "acp_registry.retry": "Retry",
+  "acp_registry.save_changes": "Save Changes",
+  "acp_registry.save_failed": "Failed to save agent: {error}",
+  "acp_registry.saved_custom": "Saved custom agent.",
+  "acp_registry.search_hint": "Search agents…",
+  "acp_registry.start_session": "Start agent session",
+  "acp_registry.title": "Agent Registry",
+  "acp_registry.unknown_author": "Unknown",
+  "@acp_registry.unknown_author": {
+    "description": "An agent with no author"
+  },
+  "acp_registry.unsupported": "Agent is not supported on this operating system or architecture.",
+  "acp_registry.unsupported_platform": "Agent is not supported on this platform",
+  "acp_registry.url_required": "API URL is required.",
+  "acp_registry.version_author": "v{version} • {author}",
+  "acp_registry.view_source": "View Source Repository"
+}

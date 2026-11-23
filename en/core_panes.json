@@ -1,0 +1,56 @@
+{
+  "core_panes.agent_changes": "Agent Changes",
+  "core_panes.agent_chat": "Agent Chat",
+  "core_panes.agents": "Agents",
+  "core_panes.bookmarks": "Bookmarks",
+  "core_panes.call_hierarchy": "Call Hierarchy",
+  "core_panes.debug": "Debug",
+  "@core_panes.debug": {
+    "description": "The debugger pane (noun)"
+  },
+  "core_panes.files": "Files",
+  "@core_panes.files": {
+    "description": "A kind of pane, as Settings > Panes lists it"
+  },
+  "core_panes.group_agents_and_files": "Agents and Files",
+  "@core_panes.group_agents_and_files": {
+    "description": "A section of Settings > Panes"
+  },
+  "core_panes.group_code": "Code",
+  "core_panes.group_previews": "Previews",
+  "core_panes.group_run_and_debug": "Run and Debug",
+  "core_panes.local_history": "Local History",
+  "core_panes.output": "Output",
+  "core_panes.place_bottom": "Bottom",
+  "core_panes.place_center": "Center",
+  "core_panes.place_dialog": "Dialog",
+  "core_panes.place_in_chat": "In Chat",
+  "@core_panes.place_in_chat": {
+    "description": "Where a pane opens: inside the Agent Chat pane, beside the chat"
+  },
+  "core_panes.place_left": "Left",
+  "@core_panes.place_left": {
+    "description": "Where a pane opens: the window's left side"
+  },
+  "core_panes.place_right": "Right",
+  "core_panes.previews": "Previews",
+  "core_panes.problems": "Problems",
+  "core_panes.search": "Search",
+  "@core_panes.search": {
+    "description": "The project search pane (noun)"
+  },
+  "core_panes.simulators": "Simulators",
+  "core_panes.structure": "Structure",
+  "core_panes.terminal": "Terminal",
+  "core_panes.terminal_agents": "Terminal Agents",
+  "core_panes.tests": "Tests",
+  "core_panes.usages": "Usages",
+  "core_panes.workflow_agent_first": "Agent-first",
+  "@core_panes.workflow_agent_first": {
+    "description": "A pane layout: directing agents, with the chat in the center"
+  },
+  "core_panes.workflow_code_first": "Code-first",
+  "@core_panes.workflow_code_first": {
+    "description": "A pane layout: writing code, with agents beside it"
+  }
+}

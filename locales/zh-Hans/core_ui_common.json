@@ -1,0 +1,23 @@
+{
+  "core_ui_common.cancel": "",
+  "core_ui_common.clear": "",
+  "core_ui_common.click_to_filter": "",
+  "core_ui_common.close": "",
+  "core_ui_common.copy": "",
+  "core_ui_common.cut": "",
+  "core_ui_common.delete": "",
+  "core_ui_common.dismiss": "",
+  "core_ui_common.live_text": "",
+  "core_ui_common.load_failed_try_again": "",
+  "core_ui_common.look_up": "",
+  "core_ui_common.more": "",
+  "core_ui_common.notification_error": "",
+  "core_ui_common.notification_info": "",
+  "core_ui_common.notification_success": "",
+  "core_ui_common.notification_warning": "",
+  "core_ui_common.paste": "",
+  "core_ui_common.search_web": "",
+  "core_ui_common.select_all": "",
+  "core_ui_common.select_an_option": "",
+  "core_ui_common.share": ""
+}

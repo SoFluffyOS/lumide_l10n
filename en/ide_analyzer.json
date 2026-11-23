@@ -1,0 +1,25 @@
+{
+  "ide_analyzer.collapse_all": "Collapse all",
+  "ide_analyzer.collapse_file": "Collapse file",
+  "ide_analyzer.copy": "{scope, select, problem {Copy Problem} file {Copy File Problems} other {Copy All Problems}}",
+  "@ide_analyzer.copy": {
+    "description": "Problems pane context menu: copies one problem, a file's, or all of them"
+  },
+  "ide_analyzer.errors": "Errors",
+  "ide_analyzer.errors_only": "Errors Only",
+  "ide_analyzer.expand_all": "Expand all",
+  "ide_analyzer.expand_file": "Expand file",
+  "ide_analyzer.filter_hint": "Filter problems...",
+  "ide_analyzer.go_to_line": "Go to line {line}",
+  "ide_analyzer.hints": "Hints",
+  "ide_analyzer.info": "Info",
+  "@ide_analyzer.info": {
+    "description": "Problems of the information severity"
+  },
+  "ide_analyzer.no_matching_problems": "No matching problems",
+  "ide_analyzer.no_problems": "No problems",
+  "ide_analyzer.outside_workspace": "Outside the workspace",
+  "ide_analyzer.refresh": "Refresh",
+  "ide_analyzer.show_problems": "Show problems",
+  "ide_analyzer.warnings": "Warnings"
+}

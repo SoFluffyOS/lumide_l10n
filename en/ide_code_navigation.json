@@ -1,0 +1,67 @@
+{
+  "ide_code_navigation.call_hierarchy": "Call Hierarchy",
+  "ide_code_navigation.call_hierarchy_empty": "Put the caret on a function and choose Call Hierarchy",
+  "ide_code_navigation.calls": "{count} calls",
+  "@ide_code_navigation.calls": {
+    "description": "How many times a function calls another; shown only for 2 or more"
+  },
+  "ide_code_navigation.clear": "Clear",
+  "ide_code_navigation.collapse_all": "Collapse All",
+  "ide_code_navigation.direction_of": "{direction, select, callers {Callers of {name}} other {Callees of {name}}}",
+  "@ide_code_navigation.direction_of": {
+    "description": "Call Hierarchy title. {name} is a function"
+  },
+  "ide_code_navigation.expand_all": "Expand All",
+  "ide_code_navigation.filter_symbols": "Filter symbols...",
+  "ide_code_navigation.find_again": "Find Again",
+  "ide_code_navigation.finding_usages": "Finding usages…",
+  "ide_code_navigation.follow_caret": "Follow the Caret",
+  "ide_code_navigation.jump_to": "Jump to",
+  "@ide_code_navigation.jump_to": {
+    "description": "Title of the Go to Line dialog"
+  },
+  "ide_code_navigation.line_column_hint": "line:column",
+  "@ide_code_navigation.line_column_hint": {
+    "description": "Placeholder: the format to type, such as 12:4"
+  },
+  "ide_code_navigation.no_outline_server": "No language server outlines this file",
+  "ide_code_navigation.no_symbols": "No symbols in this file",
+  "ide_code_navigation.no_symbols_match": "No symbols match",
+  "ide_code_navigation.no_usages": "No usages found",
+  "ide_code_navigation.previous_searches": "Previous Searches",
+  "ide_code_navigation.refresh": "Refresh",
+  "ide_code_navigation.remove_from_list": "Remove from the List",
+  "ide_code_navigation.show_callees": "Show Callees",
+  "ide_code_navigation.show_callers": "Show Callers",
+  "ide_code_navigation.sort_by": "Sort by {order}",
+  "@ide_code_navigation.sort_by": {
+    "description": "{order} is a sort order, such as Name"
+  },
+  "ide_code_navigation.sort_by_selected": "✓ Sort by {order}",
+  "@ide_code_navigation.sort_by_selected": {
+    "description": "The current sort order, checked"
+  },
+  "ide_code_navigation.stop_following_caret": "Stop Following the Caret",
+  "ide_code_navigation.structure": "Structure",
+  "@ide_code_navigation.structure": {
+    "description": "Title of the pane listing a file's classes and members"
+  },
+  "ide_code_navigation.structure_open_file": "Open a file to see its classes and members",
+  "ide_code_navigation.usages": "Usages",
+  "@ide_code_navigation.usages": {
+    "description": "Title of the Usages pane"
+  },
+  "ide_code_navigation.usages_empty": "Put the caret on a symbol and choose Find Usages",
+  "ide_code_navigation.usages_of_in": "Usages of {name} · {file}",
+  "@ide_code_navigation.usages_of_in": {
+    "description": "Past search. {name} is a symbol, {file} the file it was searched from"
+  },
+  "ide_code_navigation.usages_of_loading": "Usages of {name}…",
+  "@ide_code_navigation.usages_of_loading": {
+    "description": "{name} is a symbol"
+  },
+  "ide_code_navigation.usages_of_summary": "{fileCount, plural, one {Usages of {name} · {count} in # file} other {Usages of {name} · {count} in # files}}",
+  "@ide_code_navigation.usages_of_summary": {
+    "description": "{name} is a symbol, {count} how many usages"
+  }
+}

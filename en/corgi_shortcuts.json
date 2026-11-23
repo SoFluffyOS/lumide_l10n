@@ -1,0 +1,271 @@
+{
+  "corgi_shortcuts.close": "Close",
+  "@corgi_shortcuts.close": {
+    "description": "Tooltip"
+  },
+  "corgi_shortcuts.open_settings": "Open Settings",
+  "@corgi_shortcuts.open_settings": {
+    "description": "Button"
+  },
+  "corgi_shortcuts.row_amend_last_commit": "Amend last commit",
+  "@corgi_shortcuts.row_amend_last_commit": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_back_to_changes": "Back to changes",
+  "@corgi_shortcuts.row_back_to_changes": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_back_to_graph": "Back to graph",
+  "@corgi_shortcuts.row_back_to_graph": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_check_out": "Check out",
+  "@corgi_shortcuts.row_check_out": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_clear_highlight_filters": "Clear highlight / filters",
+  "@corgi_shortcuts.row_clear_highlight_filters": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_close": "Close",
+  "@corgi_shortcuts.row_close": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_commit": "Commit",
+  "@corgi_shortcuts.row_commit": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_copy_name": "Copy name",
+  "@corgi_shortcuts.row_copy_name": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_delete_a_tag_here_or_on_a_remote": "Delete (a tag: here or on a remote)",
+  "@corgi_shortcuts.row_delete_a_tag_here_or_on_a_remote": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_discard": "Discard",
+  "@corgi_shortcuts.row_discard": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_drop_commits": "Drop commits",
+  "@corgi_shortcuts.row_drop_commits": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_fast_forward_fetch": "Fast-forward / fetch",
+  "@corgi_shortcuts.row_fast_forward_fetch": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_fetch": "Fetch",
+  "@corgi_shortcuts.row_fetch": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_filter": "Filter",
+  "@corgi_shortcuts.row_filter": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_find": "Find",
+  "@corgi_shortcuts.row_find": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_fixup_into_commit_below": "Fixup into commit below",
+  "@corgi_shortcuts.row_fixup_into_commit_below": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_go_to_head": "Go to HEAD",
+  "@corgi_shortcuts.row_go_to_head": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_mark_resolved": "Mark resolved",
+  "@corgi_shortcuts.row_mark_resolved": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_merge_into_current": "Merge into current",
+  "@corgi_shortcuts.row_merge_into_current": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_move": "Move",
+  "@corgi_shortcuts.row_move": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_move_down": "Move down",
+  "@corgi_shortcuts.row_move_down": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_move_up": "Move up",
+  "@corgi_shortcuts.row_move_up": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_new_branch_from_selected": "New branch from selected",
+  "@corgi_shortcuts.row_new_branch_from_selected": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_new_tag_at_commit": "New tag at commit",
+  "@corgi_shortcuts.row_new_tag_at_commit": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_new_tag_at_selected": "New tag at selected",
+  "@corgi_shortcuts.row_new_tag_at_selected": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_next_change": "Next change",
+  "@corgi_shortcuts.row_next_change": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_next_conflict": "Next conflict",
+  "@corgi_shortcuts.row_next_conflict": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_next_file": "Next file",
+  "@corgi_shortcuts.row_next_file": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_open_commit": "Open commit",
+  "@corgi_shortcuts.row_open_commit": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_open_diff": "Open diff",
+  "@corgi_shortcuts.row_open_diff": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_open_pull_request": "Open pull request",
+  "@corgi_shortcuts.row_open_pull_request": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_page": "Page",
+  "@corgi_shortcuts.row_page": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_previous_branch": "Previous branch",
+  "@corgi_shortcuts.row_previous_branch": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_previous_change": "Previous change",
+  "@corgi_shortcuts.row_previous_change": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_previous_conflict": "Previous conflict",
+  "@corgi_shortcuts.row_previous_conflict": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_previous_file": "Previous file",
+  "@corgi_shortcuts.row_previous_file": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_pull": "Pull",
+  "@corgi_shortcuts.row_pull": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_push": "Push",
+  "@corgi_shortcuts.row_push": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_push_tag": "Push tag",
+  "@corgi_shortcuts.row_push_tag": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_refresh": "Refresh",
+  "@corgi_shortcuts.row_refresh": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_rename": "Rename",
+  "@corgi_shortcuts.row_rename": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_reveal_in_graph": "Reveal in graph",
+  "@corgi_shortcuts.row_reveal_in_graph": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_reword_commit": "Reword commit",
+  "@corgi_shortcuts.row_reword_commit": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_show_shortcuts": "Show shortcuts",
+  "@corgi_shortcuts.row_show_shortcuts": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_squash_into_commit_below": "Squash into commit below",
+  "@corgi_shortcuts.row_squash_into_commit_below": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_stage_all_unstage_all": "Stage all / unstage all",
+  "@corgi_shortcuts.row_stage_all_unstage_all": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_stage_unstage": "Stage / unstage",
+  "@corgi_shortcuts.row_stage_unstage": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_staged_unstaged": "Staged / unstaged",
+  "@corgi_shortcuts.row_staged_unstaged": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_stash": "Stash",
+  "@corgi_shortcuts.row_stash": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_undo_last_operation": "Undo last operation",
+  "@corgi_shortcuts.row_undo_last_operation": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_upstream": "Upstream",
+  "@corgi_shortcuts.row_upstream": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_use_base_diff3": "Use base (diff3)",
+  "@corgi_shortcuts.row_use_base_diff3": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_use_both": "Use both",
+  "@corgi_shortcuts.row_use_both": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_use_current": "Use current",
+  "@corgi_shortcuts.row_use_current": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_use_incoming": "Use incoming",
+  "@corgi_shortcuts.row_use_incoming": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.row_write_commit_message": "Write commit message",
+  "@corgi_shortcuts.row_write_commit_message": {
+    "description": "Row in the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_branches": "Branches",
+  "@corgi_shortcuts.section_branches": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_changes": "Changes",
+  "@corgi_shortcuts.section_changes": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_commit_message": "Commit Message",
+  "@corgi_shortcuts.section_commit_message": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_conflicts": "Conflicts",
+  "@corgi_shortcuts.section_conflicts": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_diff": "Diff",
+  "@corgi_shortcuts.section_diff": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_everywhere": "Everywhere",
+  "@corgi_shortcuts.section_everywhere": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_graph": "Graph",
+  "@corgi_shortcuts.section_graph": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.section_review": "Review",
+  "@corgi_shortcuts.section_review": {
+    "description": "Section of the C.O.R.G.I. shortcuts dialog"
+  },
+  "corgi_shortcuts.settings_note": "Change any of these in Settings > Keymap (search for C.O.R.G.I.).",
+  "corgi_shortcuts.title": "C.O.R.G.I. Shortcuts",
+  "@corgi_shortcuts.title": {
+    "description": "Dialog title"
+  }
+}

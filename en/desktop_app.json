@@ -1,0 +1,29 @@
+{
+  "desktop_app.cancel": "Cancel",
+  "desktop_app.closing": "Closing…",
+  "desktop_app.exit": "Exit",
+  "@desktop_app.exit": {
+    "description": "Button: quits the app"
+  },
+  "desktop_app.exit_confirm": "Are you sure you want to exit?",
+  "desktop_app.exit_stops_running": "Exiting stops what is still running:",
+  "@desktop_app.exit_stops_running": {
+    "description": "Followed by a list of running terminals, agents and tasks"
+  },
+  "desktop_app.exit_title": "Exit Lumide?",
+  "desktop_app.exiting_title": "Exiting Lumide",
+  "desktop_app.failed_to_initialize": "Failed to initialize: {error}",
+  "desktop_app.loading_workspace": "Loading workspace",
+  "@desktop_app.loading_workspace": {
+    "description": "Screen reader label of the startup progress bar"
+  },
+  "desktop_app.prepare_exit_failed": "Failed to prepare the workspace for exit. Exit was canceled.",
+  "desktop_app.quit_now": "Quit Now",
+  "desktop_app.quit_now_tooltip": "Stop waiting for plugins and exit",
+  "desktop_app.quitting": "Quitting…",
+  "desktop_app.save_failed": "{count, plural, one {Failed to save # file. Exit was canceled.} other {Failed to save # files. Exit was canceled.}}",
+  "desktop_app.save_state_failed": "Failed to save application state. Exit was canceled.",
+  "desktop_app.skip_and_load_defaults": "Skip and load defaults",
+  "desktop_app.startup_slow": "Startup is taking longer than expected.",
+  "desktop_app.waiting_for_plugins": "Waiting for plugins to finish…"
+}

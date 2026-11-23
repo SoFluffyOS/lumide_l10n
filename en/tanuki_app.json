@@ -1,0 +1,118 @@
+{
+  "tanuki_app.add_view_at": "Add View At",
+  "@tanuki_app.add_view_at": {
+    "description": "Menu: opens a list of device sizes to add a view of the app at"
+  },
+  "tanuki_app.add_view_at_tooltip": "The app at one more size in one run, as many as you like, all hot reloaded together",
+  "tanuki_app.adding_view": "Adding view…",
+  "tanuki_app.another_run": "Another run, on raccoon-{instance}",
+  "@tanuki_app.another_run": {
+    "description": "Pane header status. raccoon-{instance} is a device id, such as raccoon-2"
+  },
+  "tanuki_app.attached": "Attached: {configuration}",
+  "@tanuki_app.attached": {
+    "description": "Pane header status. {configuration} is the run configuration's id"
+  },
+  "tanuki_app.build_them": "Build Them",
+  "@tanuki_app.build_them": {
+    "description": "Notification button: build the native plugins the run skipped"
+  },
+  "tanuki_app.close": "Close",
+  "@tanuki_app.close": {
+    "description": "Button on a view that failed to come: closes its frame"
+  },
+  "tanuki_app.copied": "Copied: {command}",
+  "tanuki_app.copy_command": "Copy Command",
+  "@tanuki_app.copy_command": {
+    "description": "Notification button: copies an install command for a terminal"
+  },
+  "tanuki_app.design_tooltip": "Design: click a widget to add it to Agent Chat",
+  "tanuki_app.dismiss": "Dismiss",
+  "@tanuki_app.dismiss": {
+    "description": "Tooltip on the X of the app's error banner"
+  },
+  "tanuki_app.elapsed_seconds": "{seconds} s",
+  "@tanuki_app.elapsed_seconds": {
+    "description": "How long a view has been on its way, in seconds"
+  },
+  "tanuki_app.gif_not_saved": "GIF not saved: {error}",
+  "tanuki_app.hide_report": "Hide report",
+  "tanuki_app.inspect_tooltip": "Inspect: click a widget to open its source",
+  "tanuki_app.native_plugins_from_next_run": "Native plugins: {choice} from the next run",
+  "@tanuki_app.native_plugins_from_next_run": {
+    "description": "Notification. {choice} is a Native Plugins choice, such as Build or Cached Only"
+  },
+  "tanuki_app.native_plugins_not_saved": "Native plugins not saved: {reason}",
+  "@tanuki_app.native_plugins_not_saved": {
+    "description": "Notification. {reason} is the file system's error"
+  },
+  "tanuki_app.no_frame_to_save": "No frame to save yet",
+  "tanuki_app.no_frames_recorded": "No frames were recorded",
+  "tanuki_app.nothing_answered": "Nothing answered {channels}.",
+  "@tanuki_app.nothing_answered": {
+    "description": "{channels} is a comma-separated list of platform channel names"
+  },
+  "tanuki_app.nothing_caught_it": "Nothing caught it before the first frame. The run's output has the stack.",
+  "tanuki_app.nothing_selected": "Nothing selected: inspect needs a MaterialApp or WidgetsApp, and a widget from the project",
+  "tanuki_app.performance_overlay": "Performance Overlay",
+  "tanuki_app.platform": "Platform",
+  "@tanuki_app.platform": {
+    "description": "Menu: the platform the app renders for (Host, Android, iOS)"
+  },
+  "tanuki_app.platform_host": "Host",
+  "@tanuki_app.platform_host": {
+    "description": "Platform menu: the computer's own platform"
+  },
+  "tanuki_app.plugin_call_no_reply": "A plugin call got no reply, and the app has not drawn since.",
+  "tanuki_app.plugin_report": "Plugin report",
+  "@tanuki_app.plugin_report": {
+    "description": "Button that shows the native plugins report"
+  },
+  "tanuki_app.plugin_without_host": "A plugin with nothing behind it on this host gets no reply, and the app did not catch the error.",
+  "tanuki_app.plugins": "Plugins",
+  "@tanuki_app.plugins": {
+    "description": "Menu: the app's native plugins report"
+  },
+  "tanuki_app.record_gif": "Record GIF",
+  "tanuki_app.record_gif_limit": "up to 10 s",
+  "@tanuki_app.record_gif_limit": {
+    "description": "Beside Record GIF: the longest a recording runs"
+  },
+  "tanuki_app.run_again_at": "Run Again At",
+  "@tanuki_app.run_again_at": {
+    "description": "Menu: opens a list of device sizes to start another run at"
+  },
+  "tanuki_app.run_again_at_tooltip": "One more run of the app on the board, as many as you like, all hot reloaded on save",
+  "tanuki_app.runner_stopped_run": "The runner stopped the run before the app ran.",
+  "tanuki_app.save_screenshot": "Save Screenshot",
+  "tanuki_app.saved": "Saved {path}",
+  "@tanuki_app.saved": {
+    "description": "Notification after a screenshot or GIF is saved. {path} is the file"
+  },
+  "tanuki_app.screenshot_failed": "Screenshot failed: {error}",
+  "tanuki_app.show_apps_in_owl": "Show Apps in O.W.L.",
+  "tanuki_app.show_apps_in_owl_tooltip": "Every running app in a frame of its own on the board",
+  "tanuki_app.starting_views_run": "Starting the views run (the first time builds the app)…",
+  "tanuki_app.stop_extra_runs": "Stop Extra Runs",
+  "tanuki_app.stop_recording_menu": "Stop Recording",
+  "tanuki_app.stop_recording_tooltip": "Stop recording",
+  "tanuki_app.stopped_before_first_frame": "{name} stopped before its first frame",
+  "@tanuki_app.stopped_before_first_frame": {
+    "description": "{name} is the app's name"
+  },
+  "tanuki_app.view_not_added": "The view was not added",
+  "tanuki_app.view_of": "A view of {run}",
+  "@tanuki_app.view_of": {
+    "description": "Pane header status. {run} is the run's name, such as wonders@2"
+  },
+  "tanuki_app.view_refused": "This app can't show in a second view: a global key it holds, such as an app-wide navigator key, is in its first view. {view} closed; the first view goes on. Run Again At runs the app separately.",
+  "@tanuki_app.view_refused": {
+    "description": "Notification. {view} is the closed view's name"
+  },
+  "tanuki_app.views_run_did_not_start": "The views run did not start",
+  "tanuki_app.waiting_for_first_frame": "Waiting for the first frame of {name}…",
+  "@tanuki_app.waiting_for_first_frame": {
+    "description": "{name} is the app's name"
+  },
+  "tanuki_app.waiting_for_views_run": "Waiting for the views run to start…"
+}

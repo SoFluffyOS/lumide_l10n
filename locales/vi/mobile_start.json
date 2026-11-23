@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "",
+  "mobile_start.clone_repository": "",
+  "mobile_start.clone_repository_detail": "",
+  "mobile_start.connect_ssh": "",
+  "mobile_start.connect_ssh_detail": "",
+  "mobile_start.copy_ssh_key": "",
+  "mobile_start.copy_ssh_key_detail": "",
+  "mobile_start.create": "",
+  "mobile_start.join_session": "",
+  "mobile_start.join_session_detail": "",
+  "mobile_start.name": "",
+  "mobile_start.new_project": "",
+  "mobile_start.new_project_title": "",
+  "mobile_start.on_another_computer": "",
+  "mobile_start.on_this_device": "",
+  "mobile_start.open_folder": "",
+  "mobile_start.open_folder_detail": "",
+  "mobile_start.run_code": "",
+  "mobile_start.run_code_in_termux": "",
+  "mobile_start.ssh_key_copied": ""
+}

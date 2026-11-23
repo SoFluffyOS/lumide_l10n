@@ -1,0 +1,94 @@
+{
+  "tanuki_device.appearance": "Appearance",
+  "tanuki_device.appearance_dark": "Dark",
+  "tanuki_device.appearance_host": "Host",
+  "@tanuki_device.appearance_host": {
+    "description": "Appearance: as the computer's light or dark mode"
+  },
+  "tanuki_device.appearance_light": "Light",
+  "tanuki_device.back": "Back",
+  "@tanuki_device.back": {
+    "description": "Menu: presses the system back button"
+  },
+  "tanuki_device.back_tooltip": "The system back button, as on an Android phone",
+  "tanuki_device.cancel": "Cancel",
+  "tanuki_device.in_background": "In Background",
+  "tanuki_device.in_background_tooltip": "Paused, as when another app comes to the front",
+  "tanuki_device.keyboard": "Keyboard",
+  "@tanuki_device.keyboard": {
+    "description": "Menu: when an on-screen keyboard shows"
+  },
+  "tanuki_device.keyboard_always": "Always",
+  "tanuki_device.keyboard_needs_size": "Pick a device size to show a keyboard at",
+  "tanuki_device.keyboard_off": "Off",
+  "tanuki_device.keyboard_tooltip": "An on-screen keyboard covers the bottom of the app",
+  "tanuki_device.keyboard_when_typing": "When Typing",
+  "tanuki_device.landscape": "Landscape",
+  "tanuki_device.landscape_needs_size": "Pick a device size to turn it on its side",
+  "tanuki_device.landscape_tooltip": "The device on its side: width and height swapped",
+  "tanuki_device.language": "Language",
+  "tanuki_device.language_arabic": "Arabic",
+  "tanuki_device.language_english_us": "English (US)",
+  "tanuki_device.language_german": "German",
+  "tanuki_device.language_host": "Host",
+  "@tanuki_device.language_host": {
+    "description": "Language: the computer's languages"
+  },
+  "tanuki_device.language_japanese": "Japanese",
+  "tanuki_device.native_plugins": "Native Plugins",
+  "tanuki_device.native_plugins_build": "Build",
+  "@tanuki_device.native_plugins_build": {
+    "description": "Native plugins choice: build them"
+  },
+  "tanuki_device.native_plugins_build_detail": "builds what isn't cached",
+  "tanuki_device.native_plugins_cached": "Cached Only",
+  "tanuki_device.native_plugins_cached_detail": "compiles nothing",
+  "tanuki_device.native_plugins_off": "Off",
+  "tanuki_device.native_plugins_off_detail": "none",
+  "tanuki_device.native_plugins_tooltip": "What the app's next run does with its native plugins",
+  "tanuki_device.native_plugins_use_default": "Use Default",
+  "tanuki_device.open": "Open",
+  "@tanuki_device.open": {
+    "description": "Button: opens the link in the app"
+  },
+  "tanuki_device.open_link_menu": "Open Link…",
+  "tanuki_device.open_link_message": "A deep link or a route, such as myapp://item/42 or /settings",
+  "tanuki_device.open_link_title": "Open Link",
+  "tanuki_device.open_link_tooltip": "A deep link the app opens, as a tap on it does on a phone",
+  "tanuki_device.permission_denied": "Denied",
+  "tanuki_device.permission_granted": "Granted",
+  "tanuki_device.permission_permanently_denied": "Permanently Denied",
+  "tanuki_device.permissions": "Permissions",
+  "tanuki_device.permissions_tooltip": "What plugins with no implementation on this host answer, such as permission_handler",
+  "tanuki_device.push_body_hint": "Body",
+  "@tanuki_device.push_body_hint": {
+    "description": "Hint in the push notification's body field"
+  },
+  "tanuki_device.push_message": "Reaches FirebaseMessaging.onMessage, or onMessageOpenedApp when tapped. No Firebase project is involved.",
+  "tanuki_device.push_title": "Send Push Notification",
+  "tanuki_device.push_title_hint": "Title",
+  "@tanuki_device.push_title_hint": {
+    "description": "Hint in the push notification's title field"
+  },
+  "tanuki_device.send": "Send",
+  "@tanuki_device.send": {
+    "description": "Button: sends the push notification"
+  },
+  "tanuki_device.send_as_tapped": "Send as Tapped",
+  "tanuki_device.send_push_menu": "Send Push Notification…",
+  "tanuki_device.send_push_tooltip": "What FirebaseMessaging.onMessage gets, with no Firebase project",
+  "tanuki_device.send_push_unavailable": "For an app that uses firebase_messaging",
+  "tanuki_device.shake": "Shake",
+  "@tanuki_device.shake": {
+    "description": "Menu: shakes the device"
+  },
+  "tanuki_device.shake_tooltip": "Half a second of shaking, on the accelerometer",
+  "tanuki_device.shake_unavailable": "For an app that uses sensors_plus",
+  "tanuki_device.text_size": "Text Size",
+  "tanuki_device.text_size_default": "Default",
+  "tanuki_device.text_size_large": "Large",
+  "tanuki_device.text_size_larger": "Larger",
+  "tanuki_device.text_size_largest": "Largest",
+  "tanuki_device.touch_input": "Touch Input",
+  "tanuki_device.touch_input_tooltip": "The mouse as a finger: lists drag and fling as on a phone; Option-drag pinches with two"
+}

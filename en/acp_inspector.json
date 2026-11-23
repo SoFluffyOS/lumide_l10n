@@ -1,0 +1,30 @@
+{
+  "acp_inspector.all": "All",
+  "@acp_inspector.all": {
+    "description": "Filter: every message"
+  },
+  "acp_inspector.auto_scroll_off": "Auto-scroll: OFF",
+  "acp_inspector.auto_scroll_on": "Auto-scroll: ON",
+  "acp_inspector.clear_logs": "Clear logs",
+  "acp_inspector.close": "Close",
+  "acp_inspector.copied": "Copied!",
+  "acp_inspector.copy_json": "Copy JSON",
+  "acp_inspector.copy_payload": "Copy JSON payload",
+  "acp_inspector.filter_hint": "Filter by method or text…",
+  "acp_inspector.message_count": "{count, plural, other {# messages}}",
+  "acp_inspector.no_messages": "No messages found",
+  "acp_inspector.notifications": "Notifications",
+  "@acp_inspector.notifications": {
+    "description": "Filter: JSON-RPC notifications"
+  },
+  "acp_inspector.requests": "Requests",
+  "@acp_inspector.requests": {
+    "description": "Filter: JSON-RPC requests"
+  },
+  "acp_inspector.responses": "Responses",
+  "@acp_inspector.responses": {
+    "description": "Filter: JSON-RPC responses"
+  },
+  "acp_inspector.select_message": "Select a message to inspect JSON-RPC payload",
+  "acp_inspector.title": "ACP Protocol Inspector"
+}

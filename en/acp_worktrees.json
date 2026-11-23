@@ -1,0 +1,55 @@
+{
+  "acp_worktrees.cancelling_after_step": "Cancelling after this step…",
+  "acp_worktrees.carry_message": "This checkout has uncommitted changes. The worktree can start with a copy of them, or clean from the last commit. Either way they stay here too.",
+  "acp_worktrees.carry_title": "Bring your uncommitted changes?",
+  "acp_worktrees.chip_tooltip": "Worktree {branch} · {path}",
+  "acp_worktrees.copy_changes": "Copy Changes",
+  "acp_worktrees.dismiss": "Dismiss",
+  "acp_worktrees.in_checkout": "In your checkout",
+  "acp_worktrees.local": "Local",
+  "@acp_worktrees.local": {
+    "description": "Where an agent works: in this checkout"
+  },
+  "acp_worktrees.made_on_first_message": "A worktree is made when you send your first message",
+  "acp_worktrees.on_branch": "On {branch}, apart from your checkout",
+  "acp_worktrees.on_branch_setup": "On {branch}. Setup runs in the terminal \"{terminal}\".",
+  "acp_worktrees.run": "Run",
+  "@acp_worktrees.run": {
+    "description": "Button (verb)"
+  },
+  "acp_worktrees.script_lines": "{count, plural, one {# line} other {# lines. Scroll to read them all.}}",
+  "acp_worktrees.script_message": "{path} asks to run this in each new worktree, in a terminal. Lumide asks again only when it changes.",
+  "@acp_worktrees.script_message": {
+    "description": "{path} is the setup file in the repository"
+  },
+  "acp_worktrees.script_title": "Run this repository's setup script?",
+  "acp_worktrees.sent_when_ready": "Your message is sent when the worktree is ready.",
+  "acp_worktrees.setting_up": "Setting up a worktree for your message",
+  "acp_worktrees.skip": "Skip",
+  "@acp_worktrees.skip": {
+    "description": "Button (verb)"
+  },
+  "acp_worktrees.start_clean": "Start Clean",
+  "acp_worktrees.step_copy_files": "Copy files",
+  "@acp_worktrees.step_copy_files": {
+    "description": "A step of moving a chat into a worktree"
+  },
+  "acp_worktrees.step_create": "Create the worktree",
+  "@acp_worktrees.step_create": {
+    "description": "A step of moving a chat into a worktree"
+  },
+  "acp_worktrees.step_start_agent": "Start the agent there",
+  "@acp_worktrees.step_start_agent": {
+    "description": "A step of moving a chat into a worktree"
+  },
+  "acp_worktrees.step_submodules": "Check out submodules",
+  "@acp_worktrees.step_submodules": {
+    "description": "A step of moving a chat into a worktree"
+  },
+  "acp_worktrees.work_in_checkout": "Work in This Checkout",
+  "acp_worktrees.work_in_worktree": "Work in a New Worktree",
+  "acp_worktrees.worktree": "Worktree",
+  "@acp_worktrees.worktree": {
+    "description": "Where an agent works: in a new Git worktree"
+  }
+}

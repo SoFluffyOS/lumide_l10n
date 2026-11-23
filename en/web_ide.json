@@ -1,0 +1,23 @@
+{
+  "web_ide.failed_to_initialize": "Failed to initialize: {error}",
+  "web_ide.join_title": "Join {host} — Lumide",
+  "@web_ide.join_title": {
+    "description": "Browser tab title on the join page. {host} is the name of the person sharing"
+  },
+  "web_ide.join_title_no_host": "Join — Lumide",
+  "@web_ide.join_title_no_host": {
+    "description": "Browser tab title on the join page when the invite names nobody"
+  },
+  "web_ide.loading_workspace": "Loading workspace",
+  "@web_ide.loading_workspace": {
+    "description": "Screen reader label of the startup progress bar"
+  },
+  "web_ide.workspace": "Workspace",
+  "@web_ide.workspace": {
+    "description": "Browser tab title when the workspace folder has no name"
+  },
+  "web_ide.you_left": "You left {host}. {reason}",
+  "@web_ide.you_left": {
+    "description": "Shown on the start page after leaving a shared workspace. {reason} is a sentence saying why"
+  }
+}

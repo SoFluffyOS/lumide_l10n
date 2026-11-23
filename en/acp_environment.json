@@ -1,0 +1,35 @@
+{
+  "acp_environment.add_variable": "Add Variable",
+  "acp_environment.command": "Command",
+  "@acp_environment.command": {
+    "description": "An environment variable given by a command output"
+  },
+  "acp_environment.dialog_title": "Environment · {agent}",
+  "acp_environment.invalid_name": "Letters, digits and _",
+  "@acp_environment.invalid_name": {
+    "description": "Error under a variable name that has other characters"
+  },
+  "acp_environment.name_hint": "NAME",
+  "@acp_environment.name_hint": {
+    "description": "Hint of an environment variable name field"
+  },
+  "acp_environment.named_twice": "Named twice",
+  "@acp_environment.named_twice": {
+    "description": "Error under a variable name used twice"
+  },
+  "acp_environment.not_saved": "Environment not saved: {error}",
+  "acp_environment.note": "Added to the agent's environment when it starts. A Value is kept in the system keychain; a Command runs in your shell each time, and its output is the value, so a token can come from where it lives, such as `gh auth token --user work`.",
+  "@acp_environment.note": {
+    "description": "Value and Command are the two kinds of variable the dialog offers"
+  },
+  "acp_environment.remove": "Remove",
+  "@acp_environment.remove": {
+    "description": "Tooltip (verb)"
+  },
+  "acp_environment.saved": "Saved. {agent} starts with it next time.",
+  "acp_environment.title": "Environment Variables",
+  "acp_environment.value": "Value",
+  "@acp_environment.value": {
+    "description": "An environment variable given as plain text"
+  }
+}

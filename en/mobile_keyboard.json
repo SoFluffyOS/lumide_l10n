@@ -1,0 +1,74 @@
+{
+  "mobile_keyboard.call_hierarchy": "Call Hierarchy",
+  "mobile_keyboard.command_palette": "Command Palette",
+  "mobile_keyboard.comment": "Comment",
+  "@mobile_keyboard.comment": {
+    "description": "Pad button (verb): comments the line out or back in"
+  },
+  "mobile_keyboard.copy": "Copy",
+  "mobile_keyboard.cut": "Cut",
+  "mobile_keyboard.delete_line": "Delete Line",
+  "mobile_keyboard.duplicate_line": "Duplicate Line",
+  "mobile_keyboard.expand_selection": "Expand Selection",
+  "mobile_keyboard.find": "Find",
+  "@mobile_keyboard.find": {
+    "description": "Pad button: finds text in the file"
+  },
+  "mobile_keyboard.find_usages": "Find Usages",
+  "mobile_keyboard.format": "Format",
+  "@mobile_keyboard.format": {
+    "description": "Pad button (verb): formats the document"
+  },
+  "mobile_keyboard.go_to_definition": "Go to Definition",
+  "mobile_keyboard.go_to_file": "Go to File",
+  "mobile_keyboard.go_to_implementation": "Go to Implementation",
+  "mobile_keyboard.go_to_line": "Go to Line",
+  "mobile_keyboard.go_to_super": "Go to Super",
+  "mobile_keyboard.go_to_type_definition": "Go to Type Definition",
+  "mobile_keyboard.hide_keyboard": "Hide Keyboard",
+  "mobile_keyboard.indent": "Indent",
+  "mobile_keyboard.letters": "Letters",
+  "@mobile_keyboard.letters": {
+    "description": "Screen reader label of the key that shows the letter keys"
+  },
+  "mobile_keyboard.move_line_down": "Move Line Down",
+  "mobile_keyboard.move_line_up": "Move Line Up",
+  "mobile_keyboard.outdent": "Outdent",
+  "mobile_keyboard.paste": "Paste",
+  "mobile_keyboard.quick_fix": "Quick Fix",
+  "mobile_keyboard.redo": "Redo",
+  "mobile_keyboard.rename": "Rename",
+  "@mobile_keyboard.rename": {
+    "description": "Pad button: renames the symbol"
+  },
+  "mobile_keyboard.replace_with": "Replace With",
+  "@mobile_keyboard.replace_with": {
+    "description": "Pad button's menu: a submenu of actions to put in its place"
+  },
+  "mobile_keyboard.reset_pad": "Reset Pad",
+  "@mobile_keyboard.reset_pad": {
+    "description": "Pad button's menu: puts the pad's default actions back"
+  },
+  "mobile_keyboard.resize": "Resize Keyboard",
+  "@mobile_keyboard.resize": {
+    "description": "Screen reader label of the split keyboard's drag handle"
+  },
+  "mobile_keyboard.save": "Save",
+  "@mobile_keyboard.save": {
+    "description": "Pad button: saves the file"
+  },
+  "mobile_keyboard.select_all": "Select All",
+  "mobile_keyboard.shrink_selection": "Shrink Selection",
+  "mobile_keyboard.split_or_join": "Split or Join Keyboard",
+  "mobile_keyboard.structure": "Structure",
+  "@mobile_keyboard.structure": {
+    "description": "Pad button: the outline of the file's symbols"
+  },
+  "mobile_keyboard.surround_with": "Surround With",
+  "mobile_keyboard.symbols": "Symbols",
+  "@mobile_keyboard.symbols": {
+    "description": "Screen reader label of the key that shows the symbol keys"
+  },
+  "mobile_keyboard.toggle_inlay_hints": "Toggle Inlay Hints",
+  "mobile_keyboard.undo": "Undo"
+}

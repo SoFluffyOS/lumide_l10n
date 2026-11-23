@@ -1,0 +1,81 @@
+{
+  "ide_debug.breakpoints": "Breakpoints",
+  "ide_debug.cancel": "Cancel",
+  "ide_debug.condition_detail": "When: {condition}",
+  "@ide_debug.condition_detail": {
+    "description": "Under a breakpoint: the condition it stops on"
+  },
+  "ide_debug.condition_label": "Stop only when this expression is true",
+  "ide_debug.condition_title": "Breakpoint Condition",
+  "ide_debug.continue_execution": "Continue",
+  "@ide_debug.continue_execution": {
+    "description": "Debugger button: resume the paused app"
+  },
+  "ide_debug.copied": "Copied to clipboard",
+  "ide_debug.copy_stack_trace": "Copy stack trace",
+  "ide_debug.edit_condition": "Edit condition",
+  "ide_debug.edit_log_message": "Edit log message",
+  "ide_debug.enable_all": "Enable all",
+  "@ide_debug.enable_all": {
+    "description": "Tooltip: turn every breakpoint back on"
+  },
+  "ide_debug.exceptions_all": "All Exceptions",
+  "ide_debug.exceptions_ignored": "Ignored",
+  "@ide_debug.exceptions_ignored": {
+    "description": "Pause on Exceptions: never pause"
+  },
+  "ide_debug.exceptions_uncaught": "Uncaught",
+  "@ide_debug.exceptions_uncaught": {
+    "description": "Pause on Exceptions: pause on uncaught exceptions"
+  },
+  "ide_debug.hidden": "Hidden",
+  "ide_debug.idle": "Idle",
+  "@ide_debug.idle": {
+    "description": "Debug panel: no debug session"
+  },
+  "ide_debug.launching": "Launching",
+  "ide_debug.log_detail": "Log: {message}",
+  "@ide_debug.log_detail": {
+    "description": "Under a breakpoint: the message it logs"
+  },
+  "ide_debug.log_message_label": "Log instead of stopping. Use '{'expression'}' for values",
+  "@ide_debug.log_message_label": {
+    "description": "Keep {expression} in braces: it is the syntax of a log message"
+  },
+  "ide_debug.log_message_title": "Log Message",
+  "ide_debug.more_actions": "More Debug Actions",
+  "ide_debug.mute_all": "Mute all",
+  "ide_debug.no_breakpoints": "No breakpoints yet.",
+  "ide_debug.no_scope_variables": "No variables loaded for this scope.",
+  "ide_debug.no_session": "No active debug session.",
+  "ide_debug.pause": "Pause",
+  "@ide_debug.pause": {
+    "description": "Debugger button: pause the running app"
+  },
+  "ide_debug.pause_on_exceptions": "Pause on Exceptions",
+  "ide_debug.paused": "Paused",
+  "ide_debug.remove_all": "Remove all",
+  "ide_debug.running": "Running",
+  "ide_debug.save": "Save",
+  "ide_debug.select_paused_frame": "Select a paused stack frame to inspect variables.",
+  "ide_debug.selected": "Selected",
+  "ide_debug.session_state": "{state, select, launching {Session is launching.} running {Session is running.} paused {Session is paused.} terminated {Session is terminated.} other {Session is {state}.}}",
+  "@ide_debug.session_state": {
+    "description": "Stacktrace section when there are no frames. {state} is the session's state"
+  },
+  "ide_debug.shown": "Shown",
+  "@ide_debug.shown": {
+    "description": "Menu item detail: the section is shown"
+  },
+  "ide_debug.stacktrace": "Stacktrace",
+  "ide_debug.step_into": "Step Into",
+  "ide_debug.step_out": "Step Out",
+  "ide_debug.step_over": "Step Over",
+  "ide_debug.stop": "Stop",
+  "@ide_debug.stop": {
+    "description": "Debugger button: stop the debug session"
+  },
+  "ide_debug.terminated": "Terminated",
+  "ide_debug.variables": "Variables",
+  "ide_debug.waiting_for_frames": "Waiting for stack frames..."
+}
