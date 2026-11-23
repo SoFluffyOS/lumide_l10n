@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:lumide_l10n_tool/src/workspace.dart';
@@ -39,7 +40,9 @@ final class LocaleFiles {
 
   /// Brings every language, or [only], in step with the English: adds new
   /// keys as empty strings, drops keys and files the English no longer has,
-  /// and keeps every translation. Returns the files that changed.
+  /// and keeps every translation. A translation's own `@key` notes stay
+  /// after their key while it exists, and `@@` notes stay at the top.
+  /// Returns the files that changed.
   List<String> sync({String? only}) {
     final english = workspace.english();
     final changed = <String>[];
@@ -55,11 +58,15 @@ final class LocaleFiles {
       for (final MapEntry(key: name, value: source) in english.entries) {
         final existing = current[name] ?? const {};
         final synced = <String, Object?>{
-          for (final key in source.keys)
+          for (final MapEntry(:key, :value) in existing.entries)
+            if (key.startsWith('@@')) key: value,
+          for (final key in source.keys) ...{
             key: switch (existing[key]) {
               final String translation => translation,
               _ => '',
             },
+            if (existing['@$key'] case final Object note) '@$key': note,
+          },
         };
 
         final file = File(p.join(folder, name));
@@ -94,7 +101,8 @@ final class LocaleFiles {
     final bKeys = b.keys.toList();
     for (var index = 0; index < aKeys.length; index++) {
       final key = aKeys[index];
-      if (key != bKeys[index] || a[key] != b[key]) {
+      final isSameValue = jsonEncode(a[key]) == jsonEncode(b[key]);
+      if (key != bKeys[index] || !isSameValue) {
         return false;
       }
     }

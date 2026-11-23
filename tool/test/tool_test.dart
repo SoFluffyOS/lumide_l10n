@@ -89,6 +89,36 @@ void main() {
     });
   });
 
+  test(
+    'sync keeps a translation\'s notes after their key, and drops a gone key\'s',
+    () {
+      write(
+        'locales/vi/locale.yaml',
+        'name: Tiếng Việt\nenglishName: Vietnamese\n',
+      );
+      write('locales/vi/git.json', {
+        '@@x-reviewer': 'Lan',
+        'git.push': 'Đẩy',
+        '@git.push': {'source_text': 'Push', 'x-state': 'draft'},
+        'git.gone': 'Cũ',
+        '@git.gone': {'source_text': 'Gone'},
+      });
+
+      LocaleFiles(workspace).sync();
+
+      final synced = read('locales/vi/git.json');
+      expect(synced.keys, [
+        '@@x-reviewer',
+        'git.push',
+        '@git.push',
+        'git.deleted',
+        'git.from',
+      ]);
+      expect(synced['@git.push'], {'source_text': 'Push', 'x-state': 'draft'});
+      expect(LocaleFiles(workspace).sync(), isEmpty);
+    },
+  );
+
   test('check finds what Lumide would leave out', () {
     write(
       'locales/vi/locale.yaml',
