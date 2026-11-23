@@ -36,6 +36,10 @@
   "@collab_share.copy": {
     "description": "Button: copies an invite link"
   },
+  "collab_share.copy_invite_link": "Copy Invite Link",
+  "@collab_share.copy_invite_link": {
+    "description": "Command"
+  },
   "collab_share.discard_and_stop": "Discard and Stop",
   "collab_share.done": "Done",
   "collab_share.folder_back_message": "It is not shared with guests until you share it again.",
@@ -73,6 +77,10 @@
   "collab_share.local_only": "Only people on your network can join. Set a relay or turn on Share Through Your Own Tunnel in Settings to share over the internet.",
   "collab_share.lumide_link": "Lumide link",
   "collab_share.lumide_link_detail": "Opens straight in Lumide",
+  "collab_share.manage_guests": "Manage Guests…",
+  "@collab_share.manage_guests": {
+    "description": "Command"
+  },
   "collab_share.needs_openssl": "Sharing needs OpenSSL to make this device's certificate the first time. Install openssl and try again.",
   "collab_share.network_only": "Only people on your network can join: {reason}.",
   "@collab_share.network_only": {
@@ -134,6 +142,10 @@
   "collab_share.share_title": "Share {name}",
   "@collab_share.share_title": {
     "description": "Share dialog title. {name} is the workspace's name"
+  },
+  "collab_share.share_workspace_command": "Share Workspace…",
+  "@collab_share.share_workspace_command": {
+    "description": "Command"
   },
   "collab_share.shared_with_parent": "Shared with {parent}, which holds it",
   "@collab_share.shared_with_parent": {

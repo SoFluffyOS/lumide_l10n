@@ -1,9 +1,17 @@
 {
+  "ide_launch.add_configuration": "Add Configuration",
+  "@ide_launch.add_configuration": {
+    "description": "Command"
+  },
   "ide_launch.attach": "Attach",
   "@ide_launch.attach": {
     "description": "Toolbar button: attaches the debugger to a running app"
   },
   "ide_launch.cancel": "Cancel",
+  "ide_launch.command_category": "Launch",
+  "@ide_launch.command_category": {
+    "description": "Command Palette category of run configuration commands"
+  },
   "ide_launch.configuration": "Configuration",
   "@ide_launch.configuration": {
     "description": "Section label above a launch configuration's settings"
@@ -11,6 +19,10 @@
   "ide_launch.create": "Create",
   "@ide_launch.create": {
     "description": "Button: creates the launch configuration"
+  },
+  "ide_launch.create_configuration_file": "Create Configuration File",
+  "@ide_launch.create_configuration_file": {
+    "description": "Command"
   },
   "ide_launch.creating": "Creating…",
   "ide_launch.creation_failed": "Creation failed",
@@ -26,6 +38,10 @@
     "description": "Toolbar button tooltip. {keys} is the shortcut"
   },
   "ide_launch.device": "Device",
+  "ide_launch.import_vscode_configuration": "Import VS Code Configuration",
+  "@ide_launch.import_vscode_configuration": {
+    "description": "Command"
+  },
   "ide_launch.invalid_value": "Invalid value for {option}",
   "@ide_launch.invalid_value": {
     "description": "{option} is the launch option's name"
@@ -55,9 +71,17 @@
   "ide_launch.ok": "OK",
   "ide_launch.one_pair_per_line": "One KEY=VALUE pair per line",
   "ide_launch.one_value_per_line": "One value per line",
+  "ide_launch.open_configuration_file": "Open Configuration File",
+  "@ide_launch.open_configuration_file": {
+    "description": "Command"
+  },
   "ide_launch.provider": "Provider",
   "@ide_launch.provider": {
     "description": "Label: the plugin or kind that runs the configuration (Flutter, Process, …)"
+  },
+  "ide_launch.refresh_configurations": "Refresh Configurations",
+  "@ide_launch.refresh_configurations": {
+    "description": "Command"
   },
   "ide_launch.required_field": "Required",
   "@ide_launch.required_field": {

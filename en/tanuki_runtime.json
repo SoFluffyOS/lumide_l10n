@@ -1,8 +1,16 @@
 {
   "tanuki_runtime.app_count": "{count, plural, =0 {no apps} one {# app} other {# apps}}",
   "tanuki_runtime.apps_header": "Raccoon Apps",
+  "tanuki_runtime.check_plugins_command": "Check Project Plugins",
+  "@tanuki_runtime.check_plugins_command": {
+    "description": "Command"
+  },
   "tanuki_runtime.connecting": "Connecting…",
   "tanuki_runtime.could_not_set_up": "Raccoon could not be set up: {reason}",
+  "tanuki_runtime.devices_tab": "Devices",
+  "@tanuki_runtime.devices_tab": {
+    "description": "Runtime popup tab shared by Raccoon and the iOS simulators"
+  },
   "tanuki_runtime.engine": "engine {revision}",
   "@tanuki_runtime.engine": {
     "description": "Runtime status. {revision} is a short engine commit hash"
@@ -49,12 +57,20 @@
   "@tanuki_runtime.set_up": {
     "description": "Tooltip on the runtime's icon: Raccoon is set up"
   },
+  "tanuki_runtime.set_up_command": "Set Up Raccoon",
+  "@tanuki_runtime.set_up_command": {
+    "description": "Command. Raccoon is a name and stays as it is"
+  },
   "tanuki_runtime.set_up_done": "Raccoon is set up",
   "tanuki_runtime.set_up_pick_device": "Raccoon is set up: pick the Raccoon device to run on it",
   "tanuki_runtime.set_up_restart_needed": "Raccoon is set up. Its device shows once the Flutter plugin restarts, which stops running apps.",
   "tanuki_runtime.set_up_tooltip": "Set up Raccoon: the runner, the engine for this SDK and the Raccoon device",
   "tanuki_runtime.set_up_turn_on_flutter": "Raccoon is set up. Turn on the Flutter plugin to run on the Raccoon device.",
   "tanuki_runtime.setup_failed": "setup failed: {reason}",
+  "tanuki_runtime.show_in_owl_command": "Show Running Apps in O.W.L.",
+  "@tanuki_runtime.show_in_owl_command": {
+    "description": "Command. O.W.L. is a name and stays as it is"
+  },
   "tanuki_runtime.show_output": "Show Output",
   "tanuki_runtime.step_done": "Raccoon is set up",
   "tanuki_runtime.step_downloading_engine": "Downloading the engine for Flutter ({revision})…",

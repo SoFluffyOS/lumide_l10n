@@ -1,5 +1,8 @@
 {
+  "ide_services.bottom_panel_layout": "",
   "ide_services.cancel_task": "Hủy {task}",
+  "ide_services.category_developer": "",
+  "ide_services.category_preferences": "",
   "ide_services.cli_dart_missing": "Không tìm thấy Dart SDK. Vui lòng cấu hình Dart SDK trong Cài đặt trước khi cài CLI.",
   "ide_services.cli_install_error": "Lỗi khi cài Lumide CLI: {error}",
   "ide_services.cli_install_error_title": "Lỗi cài đặt",
@@ -35,6 +38,8 @@
   "ide_services.downloads_sizing": "{count, plural, other {# lượt tải — đang tính dung lượng}}",
   "ide_services.launch_pick_folder": "Chọn một thư mục không gian làm việc",
   "ide_services.launch_pick_import": "Chọn cấu hình chạy VS Code để nhập",
+  "ide_services.make_default_editor": "",
+  "ide_services.open_acp_inspector": "",
   "ide_services.open_file": "Mở tệp",
   "ide_services.snippet_file_ignored": "Đã bỏ qua tệp snippet",
   "ide_services.snippet_file_problem": "{file}: {problem}",

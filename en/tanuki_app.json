@@ -1,4 +1,8 @@
 {
+  "tanuki_app.add_pane_title": "Raccoon App",
+  "@tanuki_app.add_pane_title": {
+    "description": "Add Pane menu: a Flutter app running on Raccoon"
+  },
   "tanuki_app.add_view_at": "Add View At",
   "@tanuki_app.add_view_at": {
     "description": "Menu: opens a list of device sizes to add a view of the app at"
@@ -54,6 +58,10 @@
   },
   "tanuki_app.nothing_caught_it": "Nothing caught it before the first frame. The run's output has the stack.",
   "tanuki_app.nothing_selected": "Nothing selected: inspect needs a MaterialApp or WidgetsApp, and a widget from the project",
+  "tanuki_app.open_running_apps_command": "Open Running Apps",
+  "@tanuki_app.open_running_apps_command": {
+    "description": "Command Palette: opens every running Raccoon app in a tab"
+  },
   "tanuki_app.performance_overlay": "Performance Overlay",
   "tanuki_app.platform": "Platform",
   "@tanuki_app.platform": {

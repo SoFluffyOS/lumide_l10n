@@ -3,6 +3,8 @@
   "ide_themes.apply": "Áp dụng",
   "ide_themes.built_in": "Tích hợp sẵn",
   "ide_themes.cancel": "Hủy",
+  "ide_themes.change_color_theme_command": "",
+  "ide_themes.change_icon_theme_command": "",
   "ide_themes.change_theme_tooltip": "Xem trước và đổi chủ đề",
   "ide_themes.dark_themes": "Chủ đề tối",
   "ide_themes.default_icons": "Mặc định (Lucide Icons)",

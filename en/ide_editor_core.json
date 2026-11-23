@@ -12,10 +12,17 @@
   },
   "ide_editor_core.function_signature": "Function signature: {signature}",
   "ide_editor_core.go_to_definition": "Go to definition",
+  "ide_editor_core.invalid_regular_expression": "Invalid regular expression.",
+  "ide_editor_core.jump_to_line": "Jump to line {line} {arrow}",
+  "@ide_editor_core.jump_to_line": {
+    "description": "Badge on a suggested next edit; {arrow} is ↑ or ↓, pointing to it"
+  },
   "ide_editor_core.revert": "Revert",
   "@ide_editor_core.revert": {
     "description": "Diff popup button (verb): undoes the change"
   },
+  "ide_editor_core.search_failed": "Search failed.",
+  "ide_editor_core.search_timed_out": "Search timed out.",
   "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} of {total}",
   "@ide_editor_core.type_hierarchy_entry": {
     "description": "Screen reader label of a type hierarchy entry"

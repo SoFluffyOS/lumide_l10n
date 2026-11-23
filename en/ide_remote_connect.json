@@ -6,6 +6,10 @@
   "ide_remote_connect.add_folder_title": "Add Folder to Workspace",
   "ide_remote_connect.cancel": "Cancel",
   "ide_remote_connect.cannot_open_folder": "Cannot open {path} on the host.",
+  "ide_remote_connect.command_category": "Remote",
+  "@ide_remote_connect.command_category": {
+    "description": "Command Palette category of remote workspace commands"
+  },
   "ide_remote_connect.connect": "Connect",
   "@ide_remote_connect.connect": {
     "description": "Button: connects to the SSH host"
@@ -17,6 +21,10 @@
   "ide_remote_connect.folders_on": "Folders on {host}.",
   "ide_remote_connect.forward_failed": "Cannot forward the port: {error}",
   "ide_remote_connect.forward_hint": "3000, or 8080:3000 to use local port 8080",
+  "ide_remote_connect.forward_port_command": "Forward a Port…",
+  "@ide_remote_connect.forward_port_command": {
+    "description": "Command"
+  },
   "ide_remote_connect.forward_title": "Forward a Port from {host}",
   "@ide_remote_connect.forward_title": {
     "description": "Input box title. {host} is the SSH host"
@@ -53,6 +61,10 @@
   },
   "ide_remote_connect.port": "Port",
   "ide_remote_connect.read_log_failed": "Cannot read the server log: {error}",
+  "ide_remote_connect.show_log": "Show Log",
+  "@ide_remote_connect.show_log": {
+    "description": "Command: shows the remote server log"
+  },
   "ide_remote_connect.status_disconnected": "{host} (disconnected)",
   "@ide_remote_connect.status_disconnected": {
     "description": "Status bar item. {host} is the SSH host"
@@ -60,6 +72,10 @@
   "ide_remote_connect.status_reconnecting": "{host} (reconnecting…)",
   "@ide_remote_connect.status_reconnecting": {
     "description": "Status bar item. {host} is the SSH host"
+  },
+  "ide_remote_connect.stop_forwarding_command": "Stop Forwarding a Port…",
+  "@ide_remote_connect.stop_forwarding_command": {
+    "description": "Command"
   },
   "ide_remote_connect.stop_forwarding_failed": "Cannot stop forwarding {forward}: {error}",
   "ide_remote_connect.stop_forwarding_placeholder": "Select a port to stop forwarding",

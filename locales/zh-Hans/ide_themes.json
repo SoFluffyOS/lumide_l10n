@@ -3,6 +3,8 @@
   "ide_themes.apply": "应用",
   "ide_themes.built_in": "内置",
   "ide_themes.cancel": "取消",
+  "ide_themes.change_color_theme_command": "",
+  "ide_themes.change_icon_theme_command": "",
   "ide_themes.change_theme_tooltip": "预览并更改主题",
   "ide_themes.dark_themes": "深色主题",
   "ide_themes.default_icons": "默认（Lucide 图标）",

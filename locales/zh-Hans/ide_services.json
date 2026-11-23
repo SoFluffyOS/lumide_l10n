@@ -1,5 +1,8 @@
 {
+  "ide_services.bottom_panel_layout": "",
   "ide_services.cancel_task": "取消 {task}",
+  "ide_services.category_developer": "",
+  "ide_services.category_preferences": "",
   "ide_services.cli_dart_missing": "未找到 Dart SDK。安装 CLI 前请先在“设置”中配置 Dart SDK。",
   "ide_services.cli_install_error": "安装 Lumide CLI 时出错：{error}",
   "ide_services.cli_install_error_title": "安装出错",
@@ -35,6 +38,8 @@
   "ide_services.downloads_sizing": "{count, plural, other {# 个下载 — 正在计算大小}}",
   "ide_services.launch_pick_folder": "选择一个工作区文件夹",
   "ide_services.launch_pick_import": "选择要导入的 VS Code 启动配置",
+  "ide_services.make_default_editor": "",
+  "ide_services.open_acp_inspector": "",
   "ide_services.open_file": "打开文件",
   "ide_services.snippet_file_ignored": "已忽略代码片段文件",
   "ide_services.snippet_file_problem": "{file}：{problem}",

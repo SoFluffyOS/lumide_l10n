@@ -114,6 +114,18 @@
   "ide_editor.select_file_template": "Select a file snippet template",
   "ide_editor.session_ended": "Editor session ended",
   "ide_editor.snippet_open_failed": "Could not open {path}: {error}",
+  "ide_editor.snippets_configure_user": "Configure User Snippets",
+  "@ide_editor.snippets_configure_user": {
+    "description": "Command"
+  },
+  "ide_editor.snippets_configure_workspace": "Configure Workspace Snippets",
+  "@ide_editor.snippets_configure_workspace": {
+    "description": "Command"
+  },
+  "ide_editor.snippets_create_from_template": "Create File from Snippet Template",
+  "@ide_editor.snippets_create_from_template": {
+    "description": "Command"
+  },
   "ide_editor.snippets_title": "Snippets",
   "@ide_editor.snippets_title": {
     "description": "Title of notifications about snippets"

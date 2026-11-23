@@ -1,0 +1,18 @@
+{
+  "ide_language_downloads.download_detail": "{englishName} · Download, {percent}% translated",
+  "@ide_language_downloads.download_detail": {
+    "description": "Language picker: a language not downloaded yet. {percent} is a number"
+  },
+  "ide_language_downloads.download_failed": "Couldn't download {name}. {reason}",
+  "ide_language_downloads.downloading": "Downloading {name}…",
+  "@ide_language_downloads.downloading": {
+    "description": "Notification while a language downloads. {name} is the language in itself, such as 简体中文"
+  },
+  "ide_language_downloads.failed_corrupt": "The downloaded file didn't match. Try again later.",
+  "ide_language_downloads.failed_network": "GitHub couldn't be reached. Check your connection and try again.",
+  "ide_language_downloads.failed_not_listed": "This language isn't available to download right now.",
+  "ide_language_downloads.installed_detail": "{englishName} · {percent}% translated",
+  "@ide_language_downloads.installed_detail": {
+    "description": "Language picker: a downloaded language. {percent} is a number"
+  }
+}

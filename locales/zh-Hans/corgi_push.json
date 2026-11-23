@@ -10,6 +10,7 @@
   "corgi_push.new_branch": "远程分支为新分支，将会被发布。",
   "corgi_push.no_remote": "无远程仓库",
   "corgi_push.no_remotes": "此仓库未配置 Git 远程仓库。",
+  "corgi_push.not_published_yet": "",
   "corgi_push.nothing_to_push": "没有可推送的提交。",
   "corgi_push.outgoing": "{count, plural, other {# 个待推送提交}}",
   "corgi_push.push": "推送",

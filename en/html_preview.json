@@ -9,7 +9,19 @@
   "html_preview.answered_ok": "{message} (answered OK)",
   "html_preview.answered_with": "{message} (answered \"{answer}\")",
   "html_preview.back": "Back",
+  "html_preview.browser_category": "Browser",
+  "@html_preview.browser_category": {
+    "description": "Command Palette category: the built-in browser"
+  },
   "html_preview.browser_off": "The built-in browser is off.",
+  "html_preview.browser_pane_menu": "Browser",
+  "@html_preview.browser_pane_menu": {
+    "description": "Add Pane menu: the built-in browser"
+  },
+  "html_preview.command_category": "Preview",
+  "@html_preview.command_category": {
+    "description": "Command Palette category"
+  },
   "html_preview.copy": "Copy",
   "html_preview.copy_image_address": "Copy Image Address",
   "html_preview.copy_link_address": "Copy Link Address",
@@ -41,12 +53,24 @@
   "html_preview.no_network": "This browser has no network.",
   "html_preview.nothing_answered": "Nothing answered at {host}:{port}. Is the server running?",
   "html_preview.notification_title": "HTML Preview",
+  "html_preview.open_browser_command": "Open Browser",
+  "@html_preview.open_browser_command": {
+    "description": "Command: opens a built-in browser pane"
+  },
+  "html_preview.open_command": "Open HTML Preview",
+  "@html_preview.open_command": {
+    "description": "Command"
+  },
   "html_preview.open_html_file": "Open an .html file to preview it.",
   "html_preview.open_in_browser": "Open in Browser",
   "@html_preview.open_in_browser": {
     "description": "Opens the page in the computer's web browser"
   },
   "html_preview.open_in_own_frame": "This page is open in its own frame.",
+  "html_preview.open_in_pane_command": "Open HTML Preview in Pane",
+  "@html_preview.open_in_pane_command": {
+    "description": "Command"
+  },
   "html_preview.open_link_in_browser": "Open Link in Browser",
   "html_preview.page_alert": "Page alert",
   "@html_preview.page_alert": {
@@ -60,7 +84,15 @@
   "html_preview.plugin_description": "Shows HTML files as live pages beside their code or in place of it, and any page, such as a dev server on localhost, in a browser pane, drawn without a WebView, with an element inspector that jumps to the source.",
   "html_preview.preview_dark": "Preview in Dark Theme",
   "html_preview.preview_light": "Preview in Light Theme",
+  "html_preview.preview_pane_title": "Preview: {name}",
+  "@html_preview.preview_pane_title": {
+    "description": "Tab title of an HTML preview; {name} is the file name"
+  },
   "html_preview.reload": "Reload",
+  "html_preview.reload_command": "Reload HTML Preview",
+  "@html_preview.reload_command": {
+    "description": "Command"
+  },
   "html_preview.reload_preview": "Reload Preview",
   "html_preview.script_errors": "{count, plural, one {# script error. This engine may differ from your browser.} other {# script errors. This engine may differ from your browser.}}",
   "html_preview.select_all": "Select All",

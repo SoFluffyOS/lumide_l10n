@@ -16,6 +16,14 @@
   "dartpad.command_open_package": "Open pub.dev Package…",
   "dartpad.command_rename": "Rename Project…",
   "dartpad.command_start_page": "Go to Start Page",
+  "dartpad.command_title": "DartPad: {name}",
+  "@dartpad.command_title": {
+    "description": "Command Palette title of a project command. {name} is the command, such as Rename Project…"
+  },
+  "dartpad.command_toggle_full_screen": "DartPad: Toggle Full Screen",
+  "@dartpad.command_toggle_full_screen": {
+    "description": "Command"
+  },
   "dartpad.could_not_load": "Could not load {what} (HTTP {status}).",
   "dartpad.could_not_open_title": "Could not open {title}",
   "dartpad.could_not_start_message": "The DartPad SDK failed to load, so analysis and runs are off. Reload the page to try again. ({error})",
@@ -34,6 +42,10 @@
   "dartpad.delete_message": "It goes from this browser, with your edits. Download it as a zip first to keep it.",
   "dartpad.delete_title": "Delete {name}?",
   "dartpad.download_as_zip": "Download as Zip",
+  "dartpad.download_zip_menu": "Download Project as Zip",
+  "@dartpad.download_zip_menu": {
+    "description": "Files pane menu item"
+  },
   "dartpad.download_zip_title": "Download {name}.zip",
   "dartpad.drop_build_hooks": "Packages with build hooks",
   "dartpad.drop_build_tool": "Build tools",

@@ -43,6 +43,10 @@
   "simulators.delete_menu": "Delete…",
   "simulators.delete_message": "The simulator, its apps and their data go for good.",
   "simulators.delete_title": "Delete {device}?",
+  "simulators.devices_tab": "Devices",
+  "@simulators.devices_tab": {
+    "description": "Runtime popup tab shared by Raccoon and the iOS simulators"
+  },
   "simulators.erase": "Erase",
   "simulators.erase_all": "Erase All Content and Settings…",
   "simulators.erase_message": "Its apps, their data and its settings go, and it shuts down.",
@@ -84,8 +88,16 @@
   "@simulators.open": {
     "description": "Menu item: opens a simulator in a frame"
   },
+  "simulators.open_command": "Open iOS Simulator…",
+  "@simulators.open_command": {
+    "description": "Command"
+  },
   "simulators.open_device": "Open {device}",
   "simulators.open_in_simulator": "Open in Simulator",
+  "simulators.pane_title": "Simulators",
+  "@simulators.pane_title": {
+    "description": "The pane listing this Mac's simulators"
+  },
   "simulators.plugin_description": "Shows this Mac's iOS Simulator devices in a frame, with touch and keys, without the Simulator app.",
   "simulators.refresh": "Refresh",
   "simulators.restart": "Restart",
@@ -100,6 +112,10 @@
     "description": "{device} is a kind of device, such as iPhone 17"
   },
   "simulators.select_to_open": "Select a simulator to open",
+  "simulators.show_command": "Show Simulators",
+  "@simulators.show_command": {
+    "description": "Command"
+  },
   "simulators.show_device": "Show {device}",
   "simulators.show_in_finder": "Show in Finder",
   "simulators.show_menu": "Show",

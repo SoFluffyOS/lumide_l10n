@@ -10,6 +10,7 @@
   "corgi_push.new_branch": "Nhánh remote là nhánh mới và sẽ được publish.",
   "corgi_push.no_remote": "Không có remote",
   "corgi_push.no_remotes": "Chưa cấu hình Git remote nào cho kho lưu trữ này.",
+  "corgi_push.not_published_yet": "",
   "corgi_push.nothing_to_push": "Không có commit nào để push.",
   "corgi_push.outgoing": "{count, plural, other {# commit chờ push}}",
   "corgi_push.push": "Push",

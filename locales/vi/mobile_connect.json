@@ -8,6 +8,7 @@
   "mobile_connect.cannot_connect": "Không thể kết nối tới {host}",
   "mobile_connect.connected_to": "Đã kết nối tới {host}",
   "mobile_connect.connecting": "Đang kết nối tới {host}…",
+  "mobile_connect.forget_host_key": "",
   "mobile_connect.forget_host_placeholder": "Máy chủ cần quên khóa",
   "mobile_connect.forgot_host": "Đã quên khóa của {host}. Lần kết nối tiếp theo sẽ hỏi tin cậy lại.",
   "mobile_connect.git_token": "Personal access token",

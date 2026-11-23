@@ -5,6 +5,10 @@
   "browser_guest.cannot_reach": "Cannot reach {host}. They may have stopped sharing, or their connection is down. Try again in a moment.",
   "browser_guest.cannot_sign_in": "Cannot sign in through {relay}: {error}",
   "browser_guest.code_expired": "The code expired. Try again.",
+  "browser_guest.command_category": "Collaboration",
+  "@browser_guest.command_category": {
+    "description": "Command Palette category of the sharing commands"
+  },
   "browser_guest.compare_message": "The first time you join, you and {host} see the same code. Tell them yours, so they know it is really you.",
   "browser_guest.compare_title": "Check the code with {host}",
   "browser_guest.confirm_relay_message": "Only people the host picked may join, so you sign in to GitHub through the relay at {relay}. Only continue if you expected this link from the person sharing.",
@@ -24,6 +28,10 @@
   },
   "browser_guest.failed_fallback": "Something went wrong.",
   "browser_guest.failed_title": "Could not join",
+  "browser_guest.follow": "Follow…",
+  "@browser_guest.follow": {
+    "description": "Command: pick someone in the session to follow"
+  },
   "browser_guest.get_lumide": "Get Lumide",
   "browser_guest.github_refused": "GitHub refused: {answer}",
   "browser_guest.go_back": "Go Back",
@@ -54,6 +62,8 @@
   "browser_guest.not_invite_link": "That is not an invite link. Paste the link the host sent you.",
   "browser_guest.open_github": "Open GitHub",
   "browser_guest.open_in_lumide": "Open in Lumide",
+  "browser_guest.open_shared_agent_chat": "Open Shared Agent Chat…",
+  "browser_guest.open_shared_terminal": "Open Shared Terminal…",
   "browser_guest.relay_answered": "The relay answered {status}.",
   "@browser_guest.relay_answered": {
     "description": "{status} is an HTTP status code, such as 502"
@@ -69,6 +79,7 @@
   },
   "browser_guest.someone_else_answered": "Someone other than {host} answered. Ask for a new invite link.",
   "browser_guest.stay": "Stay",
+  "browser_guest.stop_following": "Stop Following",
   "browser_guest.try_again": "Try Again",
   "browser_guest.waiting": "Waiting for {host} to let you in…",
   "browser_guest.your_name": "Your name"

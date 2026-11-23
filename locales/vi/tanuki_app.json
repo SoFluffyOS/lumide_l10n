@@ -1,4 +1,5 @@
 {
+  "tanuki_app.add_pane_title": "",
   "tanuki_app.add_view_at": "Thêm khung xem ở kích thước",
   "tanuki_app.add_view_at_tooltip": "Mở thêm một kích thước khác của ứng dụng trong cùng lần chạy, bao nhiêu tùy thích, tất cả cùng hot reload",
   "tanuki_app.adding_view": "Đang thêm khung xem…",
@@ -21,6 +22,7 @@
   "tanuki_app.nothing_answered": "Không có phản hồi cho {channels}.",
   "tanuki_app.nothing_caught_it": "Không có gì bắt lỗi này trước khung hình đầu tiên. Xem stack trace trong đầu ra của lần chạy.",
   "tanuki_app.nothing_selected": "Chưa chọn gì: tính năng kiểm tra cần một MaterialApp hoặc WidgetsApp và một widget từ dự án",
+  "tanuki_app.open_running_apps_command": "",
   "tanuki_app.performance_overlay": "Performance Overlay",
   "tanuki_app.platform": "Nền tảng",
   "tanuki_app.platform_host": "Theo máy",

@@ -1,4 +1,5 @@
 {
+  "tanuki_app.add_pane_title": "",
   "tanuki_app.add_view_at": "添加视图尺寸",
   "tanuki_app.add_view_at_tooltip": "在同一次运行中以另一尺寸显示应用，数量不限，全部同步热重载",
   "tanuki_app.adding_view": "正在添加视图…",
@@ -21,6 +22,7 @@
   "tanuki_app.nothing_answered": "没有任何处理程序响应 {channels}。",
   "tanuki_app.nothing_caught_it": "首帧渲染前未被捕获。请查看运行输出中的堆栈信息。",
   "tanuki_app.nothing_selected": "未选中任何内容：检查功能需要 MaterialApp 或 WidgetsApp 以及项目内的 Widget",
+  "tanuki_app.open_running_apps_command": "",
   "tanuki_app.performance_overlay": "性能浮层",
   "tanuki_app.platform": "平台",
   "tanuki_app.platform_host": "宿主机",

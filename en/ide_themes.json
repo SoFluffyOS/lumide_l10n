@@ -9,6 +9,14 @@
   },
   "ide_themes.built_in": "Built-in",
   "ide_themes.cancel": "Cancel",
+  "ide_themes.change_color_theme_command": "Change Color Theme",
+  "@ide_themes.change_color_theme_command": {
+    "description": "Command Palette"
+  },
+  "ide_themes.change_icon_theme_command": "Change Icon Theme",
+  "@ide_themes.change_icon_theme_command": {
+    "description": "Command Palette"
+  },
   "ide_themes.change_theme_tooltip": "Preview and change theme",
   "ide_themes.dark_themes": "Dark Themes",
   "ide_themes.default_icons": "Default (Lucide Icons)",

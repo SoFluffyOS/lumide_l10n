@@ -1,7 +1,19 @@
 {
+  "ide_services.bottom_panel_layout": "Bottom Panel Layout…",
+  "@ide_services.bottom_panel_layout": {
+    "description": "Command: picks where the bottom panel sits"
+  },
   "ide_services.cancel_task": "Cancel {task}",
   "@ide_services.cancel_task": {
     "description": "Tooltip on a background task in the status bar. {task} is its title"
+  },
+  "ide_services.category_developer": "Developer",
+  "@ide_services.category_developer": {
+    "description": "Command Palette category"
+  },
+  "ide_services.category_preferences": "Preferences",
+  "@ide_services.category_preferences": {
+    "description": "Command Palette category"
   },
   "ide_services.cli_dart_missing": "Dart SDK not found. Please configure the Dart SDK in Settings before installing the CLI.",
   "ide_services.cli_install_error": "Error installing Lumide CLI: {error}",
@@ -77,6 +89,14 @@
   },
   "ide_services.launch_pick_folder": "Select a workspace folder",
   "ide_services.launch_pick_import": "Select a VS Code launch configuration to import",
+  "ide_services.make_default_editor": "Make Lumide the Default Editor for Text Files…",
+  "@ide_services.make_default_editor": {
+    "description": "Command"
+  },
+  "ide_services.open_acp_inspector": "Developer: Open ACP Protocol Inspector",
+  "@ide_services.open_acp_inspector": {
+    "description": "Command. ACP is the Agent Client Protocol and stays as it is"
+  },
   "ide_services.open_file": "Open File",
   "@ide_services.open_file": {
     "description": "Notification button (verb)"

@@ -37,7 +37,6 @@
   },
   "ide_plugins.category_frameworks": "Frameworks",
   "ide_plugins.category_icon_themes": "Icon Themes",
-  "ide_plugins.category_language_packs": "Language Packs",
   "ide_plugins.category_languages": "Languages",
   "@ide_plugins.category_languages": {
     "description": "Marketplace category: programming language support"

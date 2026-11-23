@@ -20,6 +20,10 @@
     "description": "Android's ongoing notification while a remote session stays up"
   },
   "mobile_connect.connecting": "Connecting to {host}…",
+  "mobile_connect.forget_host_key": "Forget an SSH Host Key…",
+  "@mobile_connect.forget_host_key": {
+    "description": "Command"
+  },
   "mobile_connect.forget_host_placeholder": "Host whose key to forget",
   "mobile_connect.forgot_host": "Forgot {host}'s key. The next connection asks to trust it again.",
   "mobile_connect.git_token": "Personal access token",

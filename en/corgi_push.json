@@ -13,6 +13,7 @@
   "corgi_push.new_branch": "The remote branch is new and will be published.",
   "corgi_push.no_remote": "No remote",
   "corgi_push.no_remotes": "No Git remotes are configured for this repository.",
+  "corgi_push.not_published_yet": "This branch hasn't been published to a remote yet. Select where to create the upstream branch.",
   "corgi_push.nothing_to_push": "There are no commits to push.",
   "corgi_push.outgoing": "{count, plural, one {# outgoing commit} other {# outgoing commits}}",
   "corgi_push.push": "Push",
