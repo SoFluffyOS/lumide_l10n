@@ -182,7 +182,7 @@ final class Checker {
       return null;
     }
 
-    if (!translation.hasSameArguments(englishMessage)) {
+    if (!translation.fitsArgumentsOf(englishMessage)) {
       return "'$key' uses ${_describe(translation)} where English uses "
           "${_describe(englishMessage)}. Keep every {argument}, and write ''{name}'' "
           'for quotes around one';

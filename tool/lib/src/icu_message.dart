@@ -66,6 +66,25 @@ final class IcuMessage {
       (entry) => other.arguments[entry.key] == entry.value,
     );
   }
+
+  /// Whether this translation can be formatted with [source]'s values: the
+  /// same argument names, each used the same way, except that a plural in
+  /// [source] may be shown as it is here, for a language without plurals.
+  /// The other way round can't be: a value [source] shows is given as text,
+  /// which a plural can't count.
+  bool fitsArgumentsOf(IcuMessage source) {
+    if (source.arguments.length != arguments.length) {
+      return false;
+    }
+
+    return arguments.entries.every((entry) {
+      final sourceKind = source.arguments[entry.key];
+      final isSimplifiedPlural =
+          sourceKind == IcuArgumentKind.plural &&
+          entry.value == IcuArgumentKind.simple;
+      return sourceKind == entry.value || isSimplifiedPlural;
+    });
+  }
 }
 
 final class _IcuScanner {
