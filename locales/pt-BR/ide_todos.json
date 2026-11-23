@@ -1,0 +1,12 @@
+{
+  "ide_todos.collapse_all": "Recolher tudo",
+  "ide_todos.filter_hint": "Filtrar TODOs...",
+  "ide_todos.go_to_line": "Ir para a linha {line}",
+  "ide_todos.none_in_workspace": "Nenhum TODO neste workspace",
+  "ide_todos.none_match": "Nenhum TODO correspondente",
+  "ide_todos.refresh": "Atualizar",
+  "ide_todos.showing_first": "Exibindo os primeiros {count} TODOs",
+  "ide_todos.tags": "Tags",
+  "ide_todos.title": "TODOs",
+  "ide_todos.title_count": "TODOs · {count}"
+}

@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "Fetch concluído",
+  "corgi_sync.fetch_failed": "Falha no fetch",
+  "corgi_sync.fetching": "Fazendo fetch…",
+  "corgi_sync.force_push_complete": "Force push concluído",
+  "corgi_sync.force_push_failed": "Falha no force push",
+  "corgi_sync.force_push_message": "Isso sobrescreverá o branch remoto com seus commits locais usando --force-with-lease.\n\nIsso só é seguro se você for a única pessoa contribuindo neste branch.",
+  "corgi_sync.force_push_title": "Force push",
+  "corgi_sync.force_pushing": "Fazendo force push…",
+  "corgi_sync.pull_complete": "Pull concluído",
+  "corgi_sync.pull_failed": "Falha no pull",
+  "corgi_sync.pull_rebase": "Pull com rebase",
+  "corgi_sync.pull_rebase_complete": "Pull com rebase concluído",
+  "corgi_sync.pull_rebase_failed": "Falha no pull com rebase",
+  "corgi_sync.pull_rebase_message": "O git pull simples não conseguiu conciliar seus commits locais com as alterações do upstream.\n\nExecutar git pull --rebase para reaplicar seus commits locais sobre o branch remoto?",
+  "corgi_sync.pull_rebase_title": "Fazer pull com rebase?",
+  "corgi_sync.pulling": "Fazendo pull…",
+  "corgi_sync.pulling_rebase": "Fazendo pull com rebase…",
+  "corgi_sync.push_complete": "Push concluído",
+  "corgi_sync.push_failed": "Falha no push",
+  "corgi_sync.pushing": "Fazendo push…",
+  "corgi_sync.refreshing": "Atualizando…"
+}

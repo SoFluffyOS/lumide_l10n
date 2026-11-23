@@ -1,0 +1,8 @@
+{
+  "ide_recent_projects.dismiss": "Dispensar",
+  "ide_recent_projects.empty": "Nenhum projeto recente encontrado.",
+  "ide_recent_projects.new_window_failed": "Falha ao abrir nova janela: {error}",
+  "ide_recent_projects.new_window_unsupported": "Nova janela não é suportada nesta plataforma.",
+  "ide_recent_projects.remove": "Remover dos recentes",
+  "ide_recent_projects.search_hint": "Pesquisar projetos recentes..."
+}

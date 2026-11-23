@@ -1,0 +1,10 @@
+{
+  "core_ui_image_preview.copy_file_path": "Copiar caminho do arquivo",
+  "core_ui_image_preview.hide_checkerboard": "Ocultar grade quadriculada",
+  "core_ui_image_preview.load_failed": "Não foi possível carregar a imagem",
+  "core_ui_image_preview.open_in_default_viewer": "Abrir no visualizador padrão",
+  "core_ui_image_preview.reset_zoom": "Redefinir zoom",
+  "core_ui_image_preview.show_checkerboard": "Mostrar grade quadriculada",
+  "core_ui_image_preview.zoom_in": "Ampliar",
+  "core_ui_image_preview.zoom_out": "Reduzir"
+}

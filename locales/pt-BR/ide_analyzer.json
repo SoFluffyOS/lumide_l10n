@@ -1,0 +1,19 @@
+{
+  "ide_analyzer.collapse_all": "Recolher tudo",
+  "ide_analyzer.collapse_file": "Recolher arquivo",
+  "ide_analyzer.copy": "{scope, select, problem {Copiar problema} file {Copiar problemas do arquivo} other {Copiar todos os problemas}}",
+  "ide_analyzer.errors": "Erros",
+  "ide_analyzer.errors_only": "Apenas erros",
+  "ide_analyzer.expand_all": "Expandir tudo",
+  "ide_analyzer.expand_file": "Expandir arquivo",
+  "ide_analyzer.filter_hint": "Filtrar problemas...",
+  "ide_analyzer.go_to_line": "Ir para a linha {line}",
+  "ide_analyzer.hints": "Dicas",
+  "ide_analyzer.info": "Informações",
+  "ide_analyzer.no_matching_problems": "Nenhum problema correspondente",
+  "ide_analyzer.no_problems": "Nenhum problema",
+  "ide_analyzer.outside_workspace": "Fora do workspace",
+  "ide_analyzer.refresh": "Atualizar",
+  "ide_analyzer.show_problems": "Mostrar problemas",
+  "ide_analyzer.warnings": "Avisos"
+}

@@ -1,0 +1,23 @@
+{
+  "core_ui_common.cancel": "Cancelar",
+  "core_ui_common.clear": "Limpar",
+  "core_ui_common.click_to_filter": "Clique para filtrar",
+  "core_ui_common.close": "Fechar",
+  "core_ui_common.copy": "Copiar",
+  "core_ui_common.cut": "Recortar",
+  "core_ui_common.delete": "Excluir",
+  "core_ui_common.dismiss": "Dispensar",
+  "core_ui_common.live_text": "Texto ao Vivo",
+  "core_ui_common.load_failed_try_again": "Não foi possível carregar. Tentar novamente",
+  "core_ui_common.look_up": "Pesquisar definição",
+  "core_ui_common.more": "Mais",
+  "core_ui_common.notification_error": "Erro",
+  "core_ui_common.notification_info": "Informação",
+  "core_ui_common.notification_success": "Sucesso",
+  "core_ui_common.notification_warning": "Aviso",
+  "core_ui_common.paste": "Colar",
+  "core_ui_common.search_web": "Pesquisar na web",
+  "core_ui_common.select_all": "Selecionar tudo",
+  "core_ui_common.select_an_option": "Selecione uma opção",
+  "core_ui_common.share": "Compartilhar"
+}

@@ -1,0 +1,18 @@
+{
+  "corgi_remotes.add_failed": "Falha ao adicionar remoto",
+  "corgi_remotes.add_remote": "Adicionar remoto…",
+  "corgi_remotes.copy_url": "Copiar URL",
+  "corgi_remotes.edit": "Editar…",
+  "corgi_remotes.edit_failed": "Falha ao editar remoto",
+  "corgi_remotes.fetch_all": "Fazer fetch de todos",
+  "corgi_remotes.fetch_failed": "Falha no fetch do remoto",
+  "corgi_remotes.fetch_remote": "Fazer fetch de ''{name}''",
+  "corgi_remotes.fetch_remote_keys": "Fazer fetch de ''{name}'' ({keys})",
+  "corgi_remotes.fetched": "Fetch concluído de {name}",
+  "corgi_remotes.fetching": "Fazendo fetch de {name}…",
+  "corgi_remotes.push_all_tags": "Fazer push de todas as tags para ''{name}''",
+  "corgi_remotes.remove": "Remover…",
+  "corgi_remotes.remove_failed": "Falha ao remover remoto",
+  "corgi_remotes.remove_message": "Remover o remoto ''{name}'' e seus branches de rastreamento remoto?",
+  "corgi_remotes.remove_title": "Remover remoto"
+}

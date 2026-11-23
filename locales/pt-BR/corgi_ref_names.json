@@ -1,0 +1,8 @@
+{
+  "corgi_ref_names.at_sign": "O Git interpreta @ como HEAD. Escolha outro nome.",
+  "corgi_ref_names.characters": "{kind, select, branch {Um nome de branch não pode conter espaços nem ~ ^ : ? * [ \\.} tag {Um nome de tag não pode conter espaços nem ~ ^ : ? * [ \\.} remote {Um nome de remoto não pode conter espaços nem ~ ^ : ? * [ \\.} other {Um nome não pode conter espaços nem ~ ^ : ? * [ \\.}}",
+  "corgi_ref_names.dash": "{kind, select, branch {Um nome de branch não pode começar com -.} tag {Um nome de tag não pode começar com -.} remote {Um nome de remoto não pode começar com -.} other {Um nome não pode começar com -.}}",
+  "corgi_ref_names.ends": "{kind, select, branch {Um nome de branch não pode começar nem terminar com . ou /, nem terminar com .lock.} tag {Um nome de tag não pode começar nem terminar com . ou /, nem terminar com .lock.} remote {Um nome de remoto não pode começar nem terminar com . ou /, nem terminar com .lock.} other {Um nome não pode começar nem terminar com . ou /, nem terminar com .lock.}}",
+  "corgi_ref_names.enter_name": "{kind, select, branch {Digite um nome de branch.} tag {Digite um nome de tag.} remote {Digite um nome de remoto.} other {Digite um nome.}}",
+  "corgi_ref_names.sequences": "{kind, select, branch {Um nome de branch não pode conter .., @'{' ou //.} tag {Um nome de tag não pode conter .., @'{' ou //.} remote {Um nome de remoto não pode conter .., @'{' ou //.} other {Um nome não pode conter .., @'{' ou //.}}"
+}

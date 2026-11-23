@@ -1,0 +1,15 @@
+{
+  "ide_editor_core.close": "Fechar",
+  "ide_editor_core.code_actions": "{count, plural, one {Ações de código, # item} other {Ações de código, # itens}}",
+  "ide_editor_core.copy_diagnostics": "Copiar diagnósticos",
+  "ide_editor_core.diff_popup": "Popup de diff",
+  "ide_editor_core.documentation": "Documentação",
+  "ide_editor_core.function_signature": "Assinatura da função: {signature}",
+  "ide_editor_core.go_to_definition": "Ir para definição",
+  "ide_editor_core.invalid_regular_expression": "Expressão regular inválida.",
+  "ide_editor_core.jump_to_line": "Ir para a linha {line} {arrow}",
+  "ide_editor_core.revert": "Reverter",
+  "ide_editor_core.search_failed": "A pesquisa falhou.",
+  "ide_editor_core.search_timed_out": "Tempo esgotado na pesquisa.",
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} de {total}"
+}

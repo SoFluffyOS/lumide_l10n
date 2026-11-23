@@ -1,0 +1,15 @@
+{
+  "ide_agent_comments.ask_agent": "Perguntar ao agente",
+  "ide_agent_comments.command_category": "Agente",
+  "ide_agent_comments.new_chat": "Novo chat",
+  "ide_agent_comments.next_command": "Próximo comentário para o agente",
+  "ide_agent_comments.no_changes": "Este chat não tem alterações para revisar.",
+  "ide_agent_comments.none": "Nenhum comentário para o agente.",
+  "ide_agent_comments.none_add_one": "Nenhum comentário para o agente. Adicione um em uma linha com Adicionar comentário para o agente.",
+  "ide_agent_comments.open_chat_to_review": "Abra um Chat do agente para revisar suas alterações.",
+  "ide_agent_comments.pending_tooltip": "{count, plural, one {# comentário para o agente ainda não enviado. Clique para revisar e enviar.} other {# comentários para o agente ainda não enviados. Clique para revisar e enviar.}}",
+  "ide_agent_comments.previous_command": "Comentário anterior para o agente",
+  "ide_agent_comments.show_all_command": "Mostrar comentários para o agente…",
+  "ide_agent_comments.waiting_count": "{count} · aguardando",
+  "ide_agent_comments.waiting_tooltip": "{count, plural, one {# comentário para o agente aguardando um agente conectar no Chat do agente. Até lá, você ainda pode editá-lo ou removê-lo. Clique para listar.} other {# comentários para o agente aguardando um agente conectar no Chat do agente. Até lá, você ainda pode editá-los ou removê-los. Clique para listar.}}"
+}

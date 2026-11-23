@@ -1,0 +1,13 @@
+{
+  "core_ui_fonts.default_font": "Padrão",
+  "core_ui_fonts.monospace_only": "Mostrar apenas fontes monoespaçadas",
+  "core_ui_fonts.no_fonts": "Nenhuma fonte encontrada",
+  "core_ui_fonts.sample_text": "A rápida raposa marrom 123",
+  "core_ui_fonts.search_hint": "Pesquisar fontes...",
+  "core_ui_fonts.source": "{source, select, system {Sistema} google {Google} other {Padrão}}",
+  "core_ui_fonts.source_font": "{source, select, system {Fonte do sistema} google {Fonte do Google} other {Fonte padrão}}",
+  "core_ui_fonts.source_monospace": "{source} / monoespaçada",
+  "core_ui_fonts.system_default": "Padrão do sistema",
+  "core_ui_fonts.title": "Família da fonte",
+  "core_ui_fonts.use_platform_default": "Usar a fonte padrão da plataforma"
+}

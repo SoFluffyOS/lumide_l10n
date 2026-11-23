@@ -1,0 +1,19 @@
+{
+  "core_ui_agent_comments.add_comment": "Adicionar comentário para o agente",
+  "core_ui_agent_comments.comment_count": "{count, plural, one {# comentário} other {# comentários}}",
+  "core_ui_agent_comments.delete_comment": "Excluir comentário",
+  "core_ui_agent_comments.edit_comment": "Editar comentário",
+  "core_ui_agent_comments.hide_comments": "Ocultar comentários",
+  "core_ui_agent_comments.hint": "O que o agente deve mudar aqui?",
+  "core_ui_agent_comments.line": "Linha {line}",
+  "core_ui_agent_comments.lines": "Linhas {start}–{end}",
+  "core_ui_agent_comments.open_in": "Abrir em {location}",
+  "core_ui_agent_comments.remove_comment": "Remover comentário",
+  "core_ui_agent_comments.save": "Salvar",
+  "core_ui_agent_comments.save_for_host": "{count, plural, one {Salvar para o anfitrião} other {Salvar # para o anfitrião}}",
+  "core_ui_agent_comments.send": "{count, plural, =0 {Enviar} one {Enviar} other {Enviar #}}",
+  "core_ui_agent_comments.send_to_agent": "{count, plural, =0 {Enviar para o agente} one {Enviar para o agente} other {Enviar # comentários para o agente}}",
+  "core_ui_agent_comments.show_comments": "Mostrar comentários",
+  "core_ui_agent_comments.waiting_for_agent": "· aguardando agente",
+  "core_ui_agent_comments.with_shortcut": "{action} ({shortcut})"
+}

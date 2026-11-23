@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "Os arquivos abrem no editor. Para abrir uma pasta, solte-a na barra superior ou segure {modifier}",
+  "ide_os_drop.add_to_workspace_title": "Adicionar ao workspace",
+  "ide_os_drop.copied": "{count, plural, one {1 arquivo copiado para {folder}.} other {# arquivos copiados para {folder}.}}",
+  "ide_os_drop.copy_failed": "Falha ao copiar arquivos para {folder}: {error}",
+  "ide_os_drop.copy_into_detail": "Os arquivos são copiados aqui; pastas abrem como o workspace",
+  "ide_os_drop.copy_into_title": "Copiar para {folder}",
+  "ide_os_drop.file_outside": "{name} não está {workspace, select, shared {no workspace compartilhado} other {no workspace remoto}}, portanto não pode abrir aqui.",
+  "ide_os_drop.files_outside": "{count} arquivos não estão {workspace, select, shared {no workspace compartilhado} other {no workspace remoto}}, portanto não podem abrir aqui.",
+  "ide_os_drop.guest_folders_refused": "Não é possível adicionar pastas a um workspace compartilhado.",
+  "ide_os_drop.open_detail": "Pastas abrem como o workspace; arquivos abrem no editor",
+  "ide_os_drop.open_folder_detail": "Pastas substituem este workspace; arquivos abrem no editor",
+  "ide_os_drop.open_folder_title": "Abrir pasta",
+  "ide_os_drop.open_in_editor_title": "Abrir no editor",
+  "ide_os_drop.open_title": "Abrir",
+  "ide_os_drop.open_zone": "Solte pastas aqui para abri-las",
+  "ide_os_drop.remote_files_only": "Apenas arquivos dentro das pastas remotas abrem",
+  "ide_os_drop.remote_folders_refused": "Pastas deste computador não podem ser adicionadas ao workspace remoto.",
+  "ide_os_drop.replace": "Substituir",
+  "ide_os_drop.replace_message": "{folder} já contém {names}. Copiar irá substituí-los.",
+  "ide_os_drop.replace_title": "{count, plural, one {Substituir {name}?} other {Substituir # arquivos?}}",
+  "ide_os_drop.shared_files_only": "Apenas arquivos dentro das pastas compartilhadas abrem"
+}

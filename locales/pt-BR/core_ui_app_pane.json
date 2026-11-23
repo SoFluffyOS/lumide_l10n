@@ -1,0 +1,8 @@
+{
+  "core_ui_app_pane.custom": "Personalizado",
+  "core_ui_app_pane.desktop": "Desktop",
+  "core_ui_app_pane.fit": "Ajustar",
+  "core_ui_app_pane.phone": "Celular",
+  "core_ui_app_pane.size": "Tamanho: {size}",
+  "core_ui_app_pane.tablet": "Tablet"
+}

@@ -1,0 +1,22 @@
+{
+  "corgi_stash.apply": "Aplicar",
+  "corgi_stash.apply_stash": "Aplicar stash",
+  "corgi_stash.apply_tooltip": "Aplicar stash selecionado",
+  "corgi_stash.changed_files": "{count, plural, one {# arquivo alterado} other {# arquivos alterados}}",
+  "corgi_stash.collapse": "Recolher {name}",
+  "corgi_stash.drop": "Descartar",
+  "corgi_stash.drop_message": "Excluir permanentemente este stash?\n\n{message}",
+  "corgi_stash.drop_title": "Descartar stash",
+  "corgi_stash.expand": "Expandir {name}",
+  "corgi_stash.filter_hint": "Filtrar stashes…",
+  "corgi_stash.load_files_failed": "Falha ao carregar arquivos do stash: {error}",
+  "corgi_stash.no_file_changes": "Nenhuma alteração de arquivo neste stash",
+  "corgi_stash.no_match": "Nenhum stash correspondente",
+  "corgi_stash.none": "Nenhuma alteração no stash",
+  "corgi_stash.pop": "Aplicar e remover",
+  "corgi_stash.pop_message": "Aplicar este stash e removê-lo permanentemente da lista de stashes?",
+  "corgi_stash.pop_title": "Aplicar e remover stash",
+  "corgi_stash.pop_tooltip": "Aplicar e remover o stash selecionado",
+  "corgi_stash.refresh": "Atualizar stashes",
+  "corgi_stash.select_to_preview": "Selecione um stash para visualizar seus arquivos"
+}

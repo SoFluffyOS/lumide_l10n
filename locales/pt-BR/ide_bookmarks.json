@@ -1,0 +1,23 @@
+{
+  "ide_bookmarks.add_bookmark": "Adicionar marcador",
+  "ide_bookmarks.bookmark": "Marcador",
+  "ide_bookmarks.cancel": "Cancelar",
+  "ide_bookmarks.empty": "Nenhum marcador ainda",
+  "ide_bookmarks.filter_hint": "Filtrar marcadores...",
+  "ide_bookmarks.go_to_line": "Ir para a linha {line}",
+  "ide_bookmarks.line": "Linha {line}",
+  "ide_bookmarks.name_bookmark": "Nomear marcador…",
+  "ide_bookmarks.name_label": "Nome",
+  "ide_bookmarks.name_title": "Nomear marcador",
+  "ide_bookmarks.no_match": "Nenhum marcador correspondente",
+  "ide_bookmarks.remove": "Remover",
+  "ide_bookmarks.remove_all": "Remover todos",
+  "ide_bookmarks.remove_all_message": "{count, plural, one {Isso remove o # marcador deste workspace.} other {Isso remove os # marcadores deste workspace.}}",
+  "ide_bookmarks.remove_all_title": "Remover todos os marcadores?",
+  "ide_bookmarks.remove_bookmark": "Remover marcador",
+  "ide_bookmarks.rename": "Renomear…",
+  "ide_bookmarks.rename_bookmark": "Renomear marcador…",
+  "ide_bookmarks.save": "Salvar",
+  "ide_bookmarks.title": "Marcadores",
+  "ide_bookmarks.title_count": "Marcadores · {count}"
+}

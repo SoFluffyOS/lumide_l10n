@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "Cancelar",
+  "mobile_start.clone_repository": "Clonar um repositório…",
+  "mobile_start.clone_repository_detail": "Por HTTPS, com um token quando solicitado",
+  "mobile_start.connect_ssh": "Conectar a host SSH…",
+  "mobile_start.connect_ssh_detail": "Trabalhe em qualquer computador acessível via SSH",
+  "mobile_start.copy_ssh_key": "{device, select, phone {Copiar chave SSH deste celular} other {Copiar chave SSH deste tablet}}",
+  "mobile_start.copy_ssh_key_detail": "Para um host permitir o acesso sem senha",
+  "mobile_start.create": "Criar",
+  "mobile_start.join_session": "Entrar em uma sessão…",
+  "mobile_start.join_session_detail": "Abra um link de convite, incluindo agentes e tudo mais",
+  "mobile_start.name": "Nome",
+  "mobile_start.new_project": "Novo projeto…",
+  "mobile_start.new_project_title": "Novo projeto",
+  "mobile_start.on_another_computer": "Em outro computador",
+  "mobile_start.on_this_device": "{device, select, phone {Neste celular} other {Neste tablet}}",
+  "mobile_start.open_folder": "Abrir uma pasta…",
+  "mobile_start.open_folder_detail": "{device, select, phone {Em qualquer lugar deste celular} other {Em qualquer lugar deste tablet}}",
+  "mobile_start.run_code": "Executar código",
+  "mobile_start.run_code_in_termux": "Executar código no Termux",
+  "mobile_start.ssh_key_copied": "Chave SSH deste celular copiada. Adicione-a a ~/.ssh/authorized_keys no host para entrar sem senha."
+}

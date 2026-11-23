@@ -1,0 +1,19 @@
+{
+  "ide_themes.active": "Ativo",
+  "ide_themes.apply": "Aplicar",
+  "ide_themes.built_in": "Integrado",
+  "ide_themes.cancel": "Cancelar",
+  "ide_themes.change_color_theme_command": "Alterar tema de cores",
+  "ide_themes.change_icon_theme_command": "Alterar tema de ícones",
+  "ide_themes.change_theme_tooltip": "Visualizar e alterar tema",
+  "ide_themes.dark_themes": "Temas escuros",
+  "ide_themes.default_icons": "Padrão (Lucide Icons)",
+  "ide_themes.default_theme": "Padrão",
+  "ide_themes.light_themes": "Temas claros",
+  "ide_themes.picker_subtitle": "Visualize o destaque de sintaxe e escolha seu tema.",
+  "ide_themes.select_color_theme": "Selecionar tema de cores",
+  "ide_themes.select_icon_theme": "Selecionar tema de ícones",
+  "ide_themes.type_dark": "Escuro",
+  "ide_themes.type_high_contrast": "Alto contraste",
+  "ide_themes.type_light": "Claro"
+}

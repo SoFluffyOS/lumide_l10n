@@ -1,0 +1,12 @@
+{
+  "language.dont_ask_again": "Não perguntar novamente",
+  "language.header": "Idioma",
+  "language.install": "Instalar",
+  "language.install_failed": "Não foi possível instalar o pacote de idioma {name}. {reason}",
+  "language.installed": "O Lumide agora está em {name}.",
+  "language.installing": "Instalando o pacote de idioma {name}…",
+  "language.offer_message": "O Lumide está disponível em {name}. Instalar o pacote de idioma?",
+  "language.offer_title": "Pacote de idioma {name}",
+  "language.system": "Sistema",
+  "language.system_detail": "Segue o idioma do seu computador"
+}

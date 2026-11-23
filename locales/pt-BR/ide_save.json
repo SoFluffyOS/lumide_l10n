@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "O arquivo foi alterado durante o salvamento",
+  "ide_save.created_externally": "O arquivo foi criado externamente. Recarregue antes de salvar.",
+  "ide_save.deleted_externally": "O arquivo foi excluído externamente. Recarregue ou reabra o arquivo antes de salvar.",
+  "ide_save.does_not_exist": "O arquivo não existe: {path}",
+  "ide_save.editor_changed": "O editor foi alterado durante o salvamento.",
+  "ide_save.editor_closed": "O editor foi fechado durante o salvamento",
+  "ide_save.failed": "Falha ao salvar: {reason}",
+  "ide_save.failed_to_prepare": "Falha ao preparar salvamento: {reason}",
+  "ide_save.file_changed_close": "O arquivo foi alterado durante o salvamento. Salve novamente antes de fechar.",
+  "ide_save.modified_externally": "O arquivo foi modificado externamente. Recarregue ou ignore a alteração externa antes de salvar.",
+  "ide_save.not_open_on_host": "O arquivo não está aberto no host.",
+  "ide_save.permission_denied": "Permissão negada: {reason}",
+  "ide_save.read_only": "O arquivo é somente leitura",
+  "ide_save.read_only_path": "O arquivo é somente leitura: {path}",
+  "ide_save.truncated_preview": "Uma visualização truncada não pode ser salva",
+  "ide_save.untitled_before_closing": "Salve o arquivo sem título antes de fechar o workspace."
+}

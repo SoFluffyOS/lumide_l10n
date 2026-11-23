@@ -1,0 +1,19 @@
+{
+  "core_setting_values.ai_completion_eager": "Imediato",
+  "core_setting_values.ai_completion_subtle": "Sutil",
+  "core_setting_values.git_hosting_custom": "Personalizado",
+  "core_setting_values.inlay_hints_off": "Desativado",
+  "core_setting_values.inlay_hints_off_unless_pressed": "Desativado, exceto ao pressionar",
+  "core_setting_values.inlay_hints_on": "Ativado",
+  "core_setting_values.inlay_hints_on_unless_pressed": "Ativado, exceto ao pressionar",
+  "core_setting_values.structure_sort_kind": "Tipo",
+  "core_setting_values.structure_sort_name": "Nome",
+  "core_setting_values.structure_sort_position": "Posição",
+  "core_setting_values.vim_clipboard_internal": "Registradores internos",
+  "core_setting_values.vim_clipboard_primary": "Seleção primária",
+  "core_setting_values.vim_clipboard_system": "Área de transferência do sistema",
+  "core_setting_values.vim_indicator_capsule_chip": "Chip em cápsula",
+  "core_setting_values.vim_indicator_disabled": "Desativado",
+  "core_setting_values.vim_indicator_simple_text": "Texto simples",
+  "core_setting_values.vim_indicator_vim_string": "Texto do Vim"
+}

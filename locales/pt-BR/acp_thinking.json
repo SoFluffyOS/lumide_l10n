@@ -1,0 +1,22 @@
+{
+  "acp_thinking.awaiting": "Dando await no futuro (sem travar a main thread)...",
+  "acp_thinking.building": "Montando a árvore de widgets (e subindo nela)...",
+  "acp_thinking.camouflaging": "Camuflando os processos em segundo plano na neve...",
+  "acp_thinking.curling_up": "Se enrolando com um cafezinho e um bom script...",
+  "acp_thinking.darting": "Deslizando na neve em puro Dart...",
+  "acp_thinking.digging": "Cavando uma toca nova para esses arquivos...",
+  "acp_thinking.hot_reloading": "Dando hot reload na toca...",
+  "acp_thinking.lighter": "Ocupando menos RAM que o VS Code...",
+  "acp_thinking.listening": "Ouvindo erros de sintaxe de orelha em pé na tundra...",
+  "acp_thinking.optimizing": "Otimizando para máxima fofura e zero gambiarra...",
+  "acp_thinking.painting": "Pintando a árvore de widgets de branco-neve...",
+  "acp_thinking.pouncing": "Dando o bote nos bugs debaixo da neve...",
+  "acp_thinking.refusing": "Recusando-se a carregar gradientes neon...",
+  "acp_thinking.rendering": "Renderizando uma interface bem fofinha...",
+  "acp_thinking.sharpening": "Afiando as garras minimalistas...",
+  "acp_thinking.shedding": "Trocando de pelo e largando código legado...",
+  "acp_thinking.sniffing": "Farejando vazamentos de memória na neve...",
+  "acp_thinking.sweeping": "Varrendo a interface com o rabo fofo...",
+  "acp_thinking.thinking": "Pensando...",
+  "acp_thinking.tracking": "Seguindo pegadas de bugs pelo código..."
+}
