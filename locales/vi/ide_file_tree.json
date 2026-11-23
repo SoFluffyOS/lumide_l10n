@@ -25,7 +25,7 @@
   "ide_file_tree.filter_branches": "Lọc nhánh…",
   "ide_file_tree.filter_files": "Lọc tệp...",
   "ide_file_tree.find_in_files": "Tìm trong tệp...",
-  "ide_file_tree.git_console": "Bảng điều khiển Git",
+  "ide_file_tree.git_console": "Git Console",
   "ide_file_tree.git_needs_trusted_role": "Git cần vai trò Tin cậy",
   "ide_file_tree.hide_hidden_files": "Ẩn tệp và thư mục ẩn",
   "ide_file_tree.imports_not_updated": "Không thể cập nhật các lệnh import của {name}, nên tệp chưa được đổi tên",

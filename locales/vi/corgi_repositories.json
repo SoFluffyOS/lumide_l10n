@@ -6,7 +6,7 @@
   "corgi_repositories.commit_includes": "Commit bao gồm {repository}",
   "corgi_repositories.commit_leaves_out": "Commit bỏ qua {repository}",
   "corgi_repositories.committed_to": "Đã commit vào {repositories}",
-  "corgi_repositories.copy_commit_hash": "Sao chép mã băm commit",
+  "corgi_repositories.copy_commit_hash": "Sao chép mã hash commit",
   "corgi_repositories.could_not_read": "Không thể đọc {repository}: {reason}",
   "corgi_repositories.discard": "Hủy bỏ",
   "corgi_repositories.discard_all_message": "Hủy mọi thay đổi của {file} trong {repository}? Thao tác này không thể hoàn tác.",

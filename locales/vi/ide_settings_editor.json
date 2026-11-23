@@ -4,7 +4,7 @@
   "ide_settings_editor.display": "Hiển thị",
   "ide_settings_editor.editing": "Chỉnh sửa",
   "ide_settings_editor.html_preview": "Xem trước HTML",
-  "ide_settings_editor.inlay_hints": "Gợi ý nội tuyến",
+  "ide_settings_editor.inlay_hints": "Inlay hints",
   "ide_settings_editor.inlay_hints_description": "Kiểu dữ liệu và tên tham số mà máy chủ ngôn ngữ hiển thị trong mã. Mặc định tắt cho đến khi bạn giữ Ctrl + Alt (Ctrl + Option ⌥ trên macOS) để xem nhanh mà không rối mắt.",
   "ide_settings_editor.language_overrides_banner": "Đang cấu hình ghi đè cho {language}. Các cài đặt này được ưu tiên hơn Tất cả ngôn ngữ và giá trị mặc định.",
   "ide_settings_editor.language_servers": "Máy chủ ngôn ngữ",

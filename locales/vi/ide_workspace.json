@@ -134,7 +134,7 @@
   "ide_workspace.save_workspace_as_title": "Lưu không gian làm việc thành",
   "ide_workspace.save_workspace_failed": "Không thể lưu không gian làm việc.",
   "ide_workspace.show_bottom_panel": "Hiện bảng dưới",
-  "ide_workspace.show_center_as_tiles": "Hiển thị vùng giữa dạng lát gạch",
+  "ide_workspace.show_center_as_tiles": "Hiển thị vùng giữa dạng chia ô",
   "ide_workspace.show_center_in_board": "Hiển thị vùng giữa trong O.W.L.",
   "ide_workspace.show_left_panel": "Hiện bảng trái",
   "ide_workspace.show_right_panel": "Hiện bảng phải",

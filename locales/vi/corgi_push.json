@@ -7,7 +7,7 @@
   "corgi_push.load_outgoing_failed": "Không thể tải các commit chờ push: {error}",
   "corgi_push.loading": "Đang tải…",
   "corgi_push.loading_branch": "Đang tải nhánh…",
-  "corgi_push.new_branch": "Nhánh remote là nhánh mới và sẽ được xuất bản.",
+  "corgi_push.new_branch": "Nhánh remote là nhánh mới và sẽ được publish.",
   "corgi_push.no_remote": "Không có remote",
   "corgi_push.no_remotes": "Chưa cấu hình Git remote nào cho kho lưu trữ này.",
   "corgi_push.nothing_to_push": "Không có commit nào để push.",

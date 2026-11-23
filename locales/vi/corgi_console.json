@@ -72,5 +72,5 @@
   "corgi_console.unstage_hunk": "Bỏ khối thay đổi khỏi stage",
   "corgi_console.unstaged_changes": "Thay đổi chưa stage",
   "corgi_console.wait_for_git": "Hãy đợi thao tác Git đang chạy hoàn tất.",
-  "corgi_console.working_tree": "Cây làm việc"
+  "corgi_console.working_tree": "Working tree"
 }

@@ -38,7 +38,7 @@
   "corgi_dialogs.not_kept_all": "Không thể lấy lại các tệp này sau đó: Lịch sử cục bộ không giữ bản sao (đang tắt, tệp quá lớn hoặc nằm trong thư mục bị bỏ qua).",
   "corgi_dialogs.not_kept_one": "Không thể lấy lại tệp này sau đó: Lịch sử cục bộ không giữ bản sao (đang tắt, tệp quá lớn hoặc nằm trong thư mục bị bỏ qua).",
   "corgi_dialogs.not_kept_some": "{count, plural, other {# tệp (được đánh dấu cảnh báo) không thể lấy lại sau đó: Lịch sử cục bộ không giữ bản sao (đang tắt, tệp quá lớn hoặc nằm trong thư mục bị bỏ qua).}}",
-  "corgi_dialogs.publish_title": "Xuất bản nhánh",
+  "corgi_dialogs.publish_title": "Publish nhánh",
   "corgi_dialogs.push": "Push",
   "corgi_dialogs.push_to": "Push lên ''{remote}''",
   "corgi_dialogs.push_url": "URL push (tùy chọn)",

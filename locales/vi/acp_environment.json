@@ -6,7 +6,7 @@
   "acp_environment.name_hint": "TÊN_BIẾN",
   "acp_environment.named_twice": "Bị trùng tên",
   "acp_environment.not_saved": "Chưa lưu biến môi trường: {error}",
-  "acp_environment.note": "Được thêm vào môi trường của agent khi khởi chạy. Giá trị được lưu trong chuỗi khóa hệ thống; Lệnh chạy trong shell của bạn mỗi lần khởi động và đầu ra của nó chính là giá trị, giúp lấy token trực tiếp từ nơi lưu trữ như `gh auth token --user work`.",
+  "acp_environment.note": "Được thêm vào môi trường của agent khi khởi chạy. Giá trị được lưu trong keychain hệ thống; Lệnh chạy trong shell của bạn mỗi lần khởi động và đầu ra của nó chính là giá trị, giúp lấy token trực tiếp từ nơi lưu trữ như `gh auth token --user work`.",
   "acp_environment.remove": "Xóa",
   "acp_environment.saved": "Đã lưu. {agent} sẽ dùng trong lần khởi chạy tiếp theo.",
   "acp_environment.title": "Biến môi trường",

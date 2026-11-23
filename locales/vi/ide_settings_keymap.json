@@ -19,7 +19,7 @@
   "ide_settings_keymap.no_keybindings_found": "Không tìm thấy phím tắt nào",
   "ide_settings_keymap.not_set": "Chưa đặt",
   "ide_settings_keymap.press_keys": "Nhấn tổ hợp phím...",
-  "ide_settings_keymap.recording_hint": "Đang ghi phím... Nhấp vào đây để tập trung rồi nhấn phím.",
+  "ide_settings_keymap.recording_hint": "Đang nhận phím... Nhấp vào đây rồi nhấn tổ hợp phím.",
   "ide_settings_keymap.remove_shortcut": "Gỡ phím tắt",
   "ide_settings_keymap.removed_default": "Đã gỡ phím tắt mặc định",
   "ide_settings_keymap.reset": "Đặt lại",

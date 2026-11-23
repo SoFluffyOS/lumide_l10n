@@ -56,7 +56,7 @@
   "ide_git.open_in_new_window": "Mở trong cửa sổ mới",
   "ide_git.open_in_tab": "Mở trong tab",
   "ide_git.open_window_failed": "Không thể mở cửa sổ: {error}",
-  "ide_git.plugin_description": "Dấu thay đổi, blame nội tuyến, màu trạng thái cùng ứng dụng Git C.O.R.G.I.",
+  "ide_git.plugin_description": "Dấu thay đổi, inline blame, màu trạng thái cùng Git client C.O.R.G.I.",
   "ide_git.pull_complete": "{scope, select, several {Pull hoàn tất trong {repository}} other {Pull hoàn tất}}",
   "ide_git.pull_failed": "{scope, select, several {Pull thất bại trong {repository}: {error}} other {Pull thất bại: {error}}}",
   "ide_git.pulling": "{scope, select, several {Đang pull trong {repository}…} other {Đang pull…}}",

@@ -36,9 +36,9 @@
   "ide_services.launch_pick_folder": "Chọn một thư mục không gian làm việc",
   "ide_services.launch_pick_import": "Chọn cấu hình chạy VS Code để nhập",
   "ide_services.open_file": "Mở tệp",
-  "ide_services.snippet_file_ignored": "Đã bỏ qua tệp đoạn mã",
+  "ide_services.snippet_file_ignored": "Đã bỏ qua tệp snippet",
   "ide_services.snippet_file_problem": "{file}: {problem}",
-  "ide_services.snippets_pick_folder": "Cấu hình đoạn mã của thư mục",
+  "ide_services.snippets_pick_folder": "Cấu hình snippet của thư mục",
   "ide_services.watch_limit_message": "Linux từ chối thêm bộ theo dõi tệp, nên các thay đổi ngoài Lumide có thể không hiển thị. Hãy tăng fs.inotify.max_user_watches, ví dụ `{command}` (lưu vĩnh viễn trong /etc/sysctl.d/), rồi mở lại thư mục.",
   "ide_services.watch_limit_title": "Đã đạt giới hạn theo dõi tệp"
 }

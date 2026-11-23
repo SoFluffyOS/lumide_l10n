@@ -2,7 +2,7 @@
   "ide_editor_core.close": "Đóng",
   "ide_editor_core.code_actions": "{count, plural, other {Tác vụ mã, # mục}}",
   "ide_editor_core.copy_diagnostics": "Sao chép chẩn đoán",
-  "ide_editor_core.diff_popup": "Cửa sổ nổi diff",
+  "ide_editor_core.diff_popup": "Popup diff",
   "ide_editor_core.documentation": "Tài liệu",
   "ide_editor_core.function_signature": "Chữ ký hàm: {signature}",
   "ide_editor_core.go_to_definition": "Đi tới định nghĩa",

@@ -1,5 +1,5 @@
 {
-  "ide_launch.attach": "Gắn vào tiến trình",
+  "ide_launch.attach": "Attach vào tiến trình",
   "ide_launch.cancel": "Hủy",
   "ide_launch.configuration": "Cấu hình",
   "ide_launch.create": "Tạo",
@@ -28,7 +28,7 @@
   "ide_launch.run_with_keys": "Chạy ({keys})",
   "ide_launch.select_device": "Chọn thiết bị",
   "ide_launch.select_target": "Chọn đích chạy",
-  "ide_launch.select_target_entry_point": "Chọn điểm vào đích",
+  "ide_launch.select_target_entry_point": "Chọn entry point",
   "ide_launch.stop": "Dừng",
   "ide_launch.stop_with_keys": "Dừng ({keys})",
   "ide_launch.template": "Mẫu",

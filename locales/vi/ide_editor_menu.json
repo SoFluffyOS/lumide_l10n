@@ -1,6 +1,6 @@
 {
-  "ide_editor_menu.add_agent_comment": "Thêm bình luận agent",
-  "ide_editor_menu.add_breakpoint": "Thêm điểm dừng",
+  "ide_editor_menu.add_agent_comment": "Thêm nhận xét agent",
+  "ide_editor_menu.add_breakpoint": "Thêm breakpoint",
   "ide_editor_menu.add_to_agent_chat": "Thêm vào cuộc trò chuyện agent",
   "ide_editor_menu.add_to_user_dictionary": "Thêm ''{word}'' vào từ điển người dùng",
   "ide_editor_menu.add_to_workspace_dictionary": "Thêm ''{word}'' vào từ điển không gian làm việc",
@@ -24,10 +24,10 @@
   "ide_editor_menu.open_in_json_viewer": "Mở trong trình xem JSON",
   "ide_editor_menu.paste": "Dán",
   "ide_editor_menu.reformat_code": "Định dạng lại mã",
-  "ide_editor_menu.remove_breakpoint": "Xóa điểm dừng",
+  "ide_editor_menu.remove_breakpoint": "Xóa breakpoint",
   "ide_editor_menu.rename_symbol": "Đổi tên ký hiệu…",
   "ide_editor_menu.resolve_in_corgi": "Giải quyết trong C.O.R.G.I.",
-  "ide_editor_menu.send_agent_comments": "Gửi bình luận agent",
+  "ide_editor_menu.send_agent_comments": "Gửi nhận xét agent",
   "ide_editor_menu.show_usages": "Hiển thị nơi sử dụng",
   "ide_editor_menu.super_member": "Thành phần lớp cha",
   "ide_editor_menu.type_definition": "Định nghĩa kiểu"
