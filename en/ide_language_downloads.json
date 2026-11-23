@@ -11,6 +11,7 @@
   "ide_language_downloads.failed_corrupt": "The downloaded file didn't match. Try again later.",
   "ide_language_downloads.failed_network": "GitHub couldn't be reached. Check your connection and try again.",
   "ide_language_downloads.failed_not_listed": "This language isn't available to download right now.",
+  "ide_language_downloads.failed_storage": "Lumide couldn't save it on this device. Free up some space and try again.",
   "ide_language_downloads.installed_detail": "{englishName} · {percent}% translated",
   "@ide_language_downloads.installed_detail": {
     "description": "Language picker: a downloaded language. {percent} is a number"

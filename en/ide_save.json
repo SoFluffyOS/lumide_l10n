@@ -1,0 +1,21 @@
+{
+  "ide_save.changed_during_save": "The file changed during save",
+  "ide_save.created_externally": "File was created externally. Reload before saving.",
+  "ide_save.deleted_externally": "File was deleted externally. Reload or reopen the file before saving.",
+  "ide_save.does_not_exist": "File does not exist: {path}",
+  "ide_save.editor_changed": "The editor changed while saving.",
+  "ide_save.editor_closed": "The editor was closed during save",
+  "ide_save.failed": "Failed to save: {reason}",
+  "@ide_save.failed": {
+    "description": "{reason} is the system's own error, which stays as it comes"
+  },
+  "ide_save.failed_to_prepare": "Failed to prepare save: {reason}",
+  "ide_save.file_changed_close": "The file changed while saving. Save again before closing.",
+  "ide_save.modified_externally": "File was modified externally. Reload or ignore the external change before saving.",
+  "ide_save.not_open_on_host": "The file is not open on its host.",
+  "ide_save.permission_denied": "Permission denied: {reason}",
+  "ide_save.read_only": "File is read-only",
+  "ide_save.read_only_path": "File is read-only: {path}",
+  "ide_save.truncated_preview": "A truncated preview cannot be saved",
+  "ide_save.untitled_before_closing": "Save the untitled file before closing the workspace."
+}

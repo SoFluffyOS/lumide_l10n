@@ -19,7 +19,17 @@
     "description": "Disabled button while the project is created"
   },
   "ide_new_project.creating_status": "Creating the project…",
+  "ide_new_project.dart_name_rule": "Use lowercase letters, digits and underscores, starting with a letter, like my_app.",
+  "ide_new_project.get_packages": "Get Packages",
+  "@ide_new_project.get_packages": {
+    "description": "Option: run pub get after creating the project"
+  },
+  "ide_new_project.get_packages_detail": "Run pub get once the project is created.",
   "ide_new_project.git_not_set_up": "Git wasn't set up: {reason}",
+  "ide_new_project.group_general": "General",
+  "@ide_new_project.group_general": {
+    "description": "New Project sidebar: templates that need no language"
+  },
   "ide_new_project.init_git": "Initialize Git Repository",
   "ide_new_project.location": "Location",
   "ide_new_project.more": "More",
@@ -69,6 +79,25 @@
   },
   "ide_new_project.same_as_name": "Same as the name",
   "ide_new_project.search_templates": "Search templates",
+  "ide_new_project.template_dart_cli": "Command-Line Tool",
+  "ide_new_project.template_dart_cli_detail": "A command-line app that parses its arguments",
+  "ide_new_project.template_dart_console": "Console App",
+  "ide_new_project.template_dart_console_detail": "A command-line app",
+  "ide_new_project.template_dart_package": "Package",
+  "@ide_new_project.template_dart_package": {
+    "description": "A Dart package template"
+  },
+  "ide_new_project.template_dart_package_detail": "Dart code to share",
+  "ide_new_project.template_dart_server": "Server",
+  "ide_new_project.template_dart_server_detail": "An HTTP server on package:shelf",
+  "ide_new_project.template_dart_web": "Web App",
+  "ide_new_project.template_dart_web_detail": "A web app on core Dart libraries",
+  "ide_new_project.template_empty": "Empty Project",
+  "ide_new_project.template_empty_detail": "Just a folder, to start from scratch",
+  "ide_new_project.template_lumide_plugin": "Lumide Plugin",
+  "ide_new_project.template_lumide_plugin_detail": "A plugin with a command, on the plugin API",
+  "ide_new_project.template_website": "Static Website",
+  "ide_new_project.template_website_detail": "An HTML page with its stylesheet and script",
   "ide_new_project.this_window": "This Window",
   "ide_new_project.title": "New Project",
   "@ide_new_project.title": {

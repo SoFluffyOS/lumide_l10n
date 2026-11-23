@@ -23,10 +23,15 @@ final class IcuMessage {
 
   /// Parses [pattern], throwing a [FormatException] when `MessageFormat`
   /// would misread it: unbalanced braces, an argument name that isn't an
-  /// identifier, an unknown argument type, or a `plural` or `select` without
-  /// an `other` branch.
+  /// identifier, spaces inside a `{name}`, an unknown argument type, a
+  /// `plural` or `select` without an `other` branch, or an unquoted `#`
+  /// outside a plural in a message with arguments.
   factory IcuMessage.parse(String pattern) {
     final scanner = _IcuScanner(pattern)..parseMessage(depth: 0);
+    if (scanner.bareHashAt case final at? when scanner.arguments.isNotEmpty) {
+      throw FormatException("A # outside a plural; write '#'", pattern, at);
+    }
+
     return IcuMessage._(pattern, Map.unmodifiable(scanner.arguments));
   }
 
@@ -79,6 +84,11 @@ final class _IcuScanner {
   final output = StringBuffer();
   final _text = StringBuffer();
   int _position = 0;
+  int _pluralDepth = 0;
+
+  /// Where the first unquoted `#` outside a plural branch is, which
+  /// `MessageFormat` refuses to format.
+  int? bareHashAt;
 
   bool get _atEnd => _position >= pattern.length;
 
@@ -106,6 +116,10 @@ final class _IcuScanner {
 
         _flushText();
         return;
+      }
+
+      if (char == '#' && _pluralDepth == 0) {
+        bareHashAt ??= _position;
       }
 
       _text.write(char);
@@ -154,12 +168,17 @@ final class _IcuScanner {
     final start = _position;
     _position++;
 
-    final name = _readUntil(const {',', '}'}).trim();
+    final written = _readUntil(const {',', '}'});
+    final name = written.trim();
     if (!_identifier.hasMatch(name)) {
       throw _error("'$name' isn't an argument name", at: start);
     }
 
     if (_current == '}') {
+      if (written != name) {
+        throw _error("Spaces inside '{$name}'", at: start);
+      }
+
       _position++;
       output.write('{$name}');
       arguments.putIfAbsent(name, () => IcuArgumentKind.simple);
@@ -219,7 +238,16 @@ final class _IcuScanner {
 
       _position++;
       output.write(' $selector {');
+      final isPluralBranch = kind == IcuArgumentKind.plural;
+      if (isPluralBranch) {
+        _pluralDepth++;
+      }
+
       parseMessage(depth: 1);
+      if (isPluralBranch) {
+        _pluralDepth--;
+      }
+
       if (_atEnd) {
         throw _error('A { without its }', at: start);
       }

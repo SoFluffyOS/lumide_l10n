@@ -105,6 +105,7 @@
   "ide_sdk_manager.no_usable_dart": "No usable Dart executable is available for this source.",
   "ide_sdk_manager.no_versions_match": "No SDK versions match this filter.",
   "ide_sdk_manager.no_workspace_default": "No workspace default selected (uses global default).",
+  "ide_sdk_manager.open_workspace_first": "Open a workspace to select its SDK",
   "ide_sdk_manager.open_workspace_to_set": "Open a workspace to set workspace SDK",
   "ide_sdk_manager.option_custom_folder": "Custom Folder…",
   "@ide_sdk_manager.option_custom_folder": {
@@ -172,6 +173,7 @@
   },
   "ide_sdk_manager.select_folder": "Select Folder",
   "ide_sdk_manager.selected": "Selected",
+  "ide_sdk_manager.selected_invalid": "The selected SDK is invalid or unavailable.",
   "ide_sdk_manager.selected_sdk_restart": "Selected SDK: {source}. Restart the analyzer to apply it.",
   "@ide_sdk_manager.selected_sdk_restart": {
     "description": "{source} is where the SDK comes from, such as System Dart"
