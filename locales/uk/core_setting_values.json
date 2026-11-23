@@ -1,0 +1,19 @@
+{
+  "core_setting_values.ai_completion_eager": "Миттєво",
+  "core_setting_values.ai_completion_subtle": "Стримано",
+  "core_setting_values.git_hosting_custom": "Власний",
+  "core_setting_values.inlay_hints_off": "Вимкнено",
+  "core_setting_values.inlay_hints_off_unless_pressed": "Вимкнено, доки не натиснуто",
+  "core_setting_values.inlay_hints_on": "Увімкнено",
+  "core_setting_values.inlay_hints_on_unless_pressed": "Увімкнено, доки не натиснуто",
+  "core_setting_values.structure_sort_kind": "За типом",
+  "core_setting_values.structure_sort_name": "За назвою",
+  "core_setting_values.structure_sort_position": "За позицією",
+  "core_setting_values.vim_clipboard_internal": "Внутрішні регістри",
+  "core_setting_values.vim_clipboard_primary": "Первинне виділення",
+  "core_setting_values.vim_clipboard_system": "Системний буфер обміну",
+  "core_setting_values.vim_indicator_capsule_chip": "Капсульна мітка",
+  "core_setting_values.vim_indicator_disabled": "Вимкнено",
+  "core_setting_values.vim_indicator_simple_text": "Простий текст",
+  "core_setting_values.vim_indicator_vim_string": "Рядок Vim"
+}

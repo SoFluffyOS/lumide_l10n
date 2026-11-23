@@ -1,0 +1,10 @@
+{
+  "acp_problems.dismiss": "Приховати",
+  "acp_problems.fix": "Виправити",
+  "acp_problems.fix_tooltip": "Надіслати проблеми агенту для виправлення",
+  "acp_problems.gave_up": " · Залишилися після {count} автоматичних виправлень",
+  "acp_problems.hide_problems": "Сховати проблеми",
+  "acp_problems.show_problems": "Показати проблеми",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, one {Нове # попередження} few {Нові # попередження} many {Нові # попереджень} other {Нове # попередження}}} one {{warnings, plural, =0 {Нова {errors} помилка} one {Нова {errors} помилка, # попередження} few {Нова {errors} помилка, # попередження} many {Нова {errors} помилка, # попереджень} other {Нова {errors} помилка, # попередження}}} few {{warnings, plural, =0 {Нові {errors} помилки} one {Нові {errors} помилки, # попередження} few {Нові {errors} помилки, # попередження} many {Нові {errors} помилки, # попереджень} other {Нові {errors} помилки, # попередження}}} many {{warnings, plural, =0 {Нові {errors} помилок} one {Нові {errors} помилок, # попередження} few {Нові {errors} помилок, # попередження} many {Нові {errors} помилок, # попереджень} other {Нові {errors} помилок, # попередження}}} other {{warnings, plural, =0 {Нові {errors} помилки} one {Нові {errors} помилки, # попередження} few {Нові {errors} помилки, # попередження} many {Нові {errors} помилки, # попереджень} other {Нові {errors} помилки, # попередження}}}}",
+  "acp_problems.tooltip": "Проблеми, які залишив останній крок агента у змінених файлах"
+}

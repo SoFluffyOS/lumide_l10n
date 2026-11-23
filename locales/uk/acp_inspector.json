@@ -1,0 +1,18 @@
+{
+  "acp_inspector.all": "Усі",
+  "acp_inspector.auto_scroll_off": "Автопрокручування: ВИМК.",
+  "acp_inspector.auto_scroll_on": "Автопрокручування: УВІМК.",
+  "acp_inspector.clear_logs": "Очистити журнал",
+  "acp_inspector.close": "Закрити",
+  "acp_inspector.copied": "Скопійовано!",
+  "acp_inspector.copy_json": "Копіювати JSON",
+  "acp_inspector.copy_payload": "Копіювати вміст JSON",
+  "acp_inspector.filter_hint": "Фільтр за методом або текстом…",
+  "acp_inspector.message_count": "{count, plural, one {# повідомлення} few {# повідомлення} many {# повідомлень} other {# повідомлення}}",
+  "acp_inspector.no_messages": "Повідомлень не знайдено",
+  "acp_inspector.notifications": "Сповіщення",
+  "acp_inspector.requests": "Запити",
+  "acp_inspector.responses": "Відповіді",
+  "acp_inspector.select_message": "Оберіть повідомлення для перегляду вмісту JSON-RPC",
+  "acp_inspector.title": "Інспектор протоколу ACP"
+}

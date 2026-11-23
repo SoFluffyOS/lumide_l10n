@@ -1,0 +1,9 @@
+{
+  "corgi_line_history.close": "Закрити",
+  "corgi_line_history.git_failed": "Git не зміг прочитати історію цих рядків: {reason}",
+  "corgi_line_history.no_commits": "Жоден коміт ще не змінював ці рядки.",
+  "corgi_line_history.not_committed": "Ці рядки ще не закомічено, тому Git не має для них історії.",
+  "corgi_line_history.not_in_repository": "Цей файл не знаходиться в Git-репозиторії.",
+  "corgi_line_history.open_commit": "Відкрити коміт",
+  "corgi_line_history.title": "Історія {lines}"
+}

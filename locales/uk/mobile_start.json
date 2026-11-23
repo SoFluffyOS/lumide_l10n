@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "Скасувати",
+  "mobile_start.clone_repository": "Клонувати репозиторій…",
+  "mobile_start.clone_repository_detail": "Через HTTPS, із токеном за запитом",
+  "mobile_start.connect_ssh": "Під'єднатися до SSH-хоста…",
+  "mobile_start.connect_ssh_detail": "Працюйте на будь-якому комп'ютері з SSH",
+  "mobile_start.copy_ssh_key": "{device, select, phone {Копіювати SSH-ключ цього телефону} other {Копіювати SSH-ключ цього планшета}}",
+  "mobile_start.copy_ssh_key_detail": "Щоб хост пускав без пароля",
+  "mobile_start.create": "Створити",
+  "mobile_start.join_session": "Приєднатися до сесії…",
+  "mobile_start.join_session_detail": "Відкрити посилання-запрошення разом з агентами",
+  "mobile_start.name": "Назва",
+  "mobile_start.new_project": "Новий проєкт…",
+  "mobile_start.new_project_title": "Новий проєкт",
+  "mobile_start.on_another_computer": "На іншому комп'ютері",
+  "mobile_start.on_this_device": "{device, select, phone {На цьому телефоні} other {На цьому планшеті}}",
+  "mobile_start.open_folder": "Відкрити теку…",
+  "mobile_start.open_folder_detail": "{device, select, phone {Будь-де на цьому телефоні} other {Будь-де на цьому планшеті}}",
+  "mobile_start.run_code": "Запуск коду",
+  "mobile_start.run_code_in_termux": "Запускати код у Termux",
+  "mobile_start.ssh_key_copied": "SSH-ключ цього телефону скопійовано. Додайте його до ~/.ssh/authorized_keys на хості, щоб входити без пароля."
+}

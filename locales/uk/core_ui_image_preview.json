@@ -1,0 +1,10 @@
+{
+  "core_ui_image_preview.copy_file_path": "Копіювати шлях до файлу",
+  "core_ui_image_preview.hide_checkerboard": "Сховати шахову сітку",
+  "core_ui_image_preview.load_failed": "Не вдалося завантажити зображення",
+  "core_ui_image_preview.open_in_default_viewer": "Відкрити у типовому переглядачі",
+  "core_ui_image_preview.reset_zoom": "Скинути масштаб",
+  "core_ui_image_preview.show_checkerboard": "Показати шахову сітку",
+  "core_ui_image_preview.zoom_in": "Збільшити",
+  "core_ui_image_preview.zoom_out": "Зменшити"
+}

@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "Файл змінився під час збереження",
+  "ide_save.created_externally": "Файл створено ззовні. Перезавантажте його перед збереженням.",
+  "ide_save.deleted_externally": "Файл видалено ззовні. Перезавантажте або відкрийте файл повторно перед збереженням.",
+  "ide_save.does_not_exist": "Файл не існує: {path}",
+  "ide_save.editor_changed": "Редактор змінився під час збереження.",
+  "ide_save.editor_closed": "Редактор було закрито під час збереження",
+  "ide_save.failed": "Не вдалося зберегти: {reason}",
+  "ide_save.failed_to_prepare": "Не вдалося підготувати збереження: {reason}",
+  "ide_save.file_changed_close": "Файл змінився під час збереження. Збережіть ще раз перед закриттям.",
+  "ide_save.modified_externally": "Файл змінено ззовні. Перезавантажте або проігноруйте зовнішні зміни перед збереженням.",
+  "ide_save.not_open_on_host": "Файл не відкритий на своєму хості.",
+  "ide_save.permission_denied": "Доступ заборонено: {reason}",
+  "ide_save.read_only": "Файл лише для читання",
+  "ide_save.read_only_path": "Файл лише для читання: {path}",
+  "ide_save.truncated_preview": "Неповний попередній перегляд не можна зберегти",
+  "ide_save.untitled_before_closing": "Збережіть безіменний файл перед закриттям робочої області."
+}

@@ -1,0 +1,13 @@
+{
+  "core_ui_fonts.default_font": "Типовий",
+  "core_ui_fonts.monospace_only": "Лише моноширинні шрифти",
+  "core_ui_fonts.no_fonts": "Шрифтів не знайдено",
+  "core_ui_fonts.sample_text": "Швидка біла лисиця 123",
+  "core_ui_fonts.search_hint": "Пошук шрифтів…",
+  "core_ui_fonts.source": "{source, select, system {Системний} google {Google} other {Типовий}}",
+  "core_ui_fonts.source_font": "{source, select, system {Системний шрифт} google {Шрифт Google} other {Типовий шрифт}}",
+  "core_ui_fonts.source_monospace": "{source} / моноширинний",
+  "core_ui_fonts.system_default": "Системний типовий",
+  "core_ui_fonts.title": "Сімейство шрифтів",
+  "core_ui_fonts.use_platform_default": "Використовувати типовий шрифт платформи"
+}

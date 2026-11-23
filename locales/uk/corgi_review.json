@@ -1,0 +1,16 @@
+{
+  "corgi_review.back_to_graph": "Назад до графу",
+  "corgi_review.discard": "Відхилити",
+  "corgi_review.discard_file": "Відхилити зміни файлу",
+  "corgi_review.discard_message": "Відновити {path} із HEAD, включно з індексованими змінами?",
+  "corgi_review.discard_title": "Відхилити зміни",
+  "corgi_review.no_uncommitted": "Немає незакомічених змін",
+  "corgi_review.partly_staged": "Частково індексовано",
+  "corgi_review.stage_file": "Індексувати файл",
+  "corgi_review.stage_hunk": "Індексувати блок змін",
+  "corgi_review.staged": "Індексовано",
+  "corgi_review.uncommitted_title": "Незакомічені зміни",
+  "corgi_review.unstage_file": "Прибрати файл з індексу",
+  "corgi_review.unstage_hunk": "Прибрати блок змін з індексу",
+  "corgi_review.unstaged": "Неіндексовано"
+}

@@ -1,0 +1,12 @@
+{
+  "language.dont_ask_again": "Більше не питати",
+  "language.header": "Мова",
+  "language.install": "Встановити",
+  "language.install_failed": "Не вдалося встановити мовний пакет {name}. {reason}",
+  "language.installed": "Інтерфейс Lumide тепер мовою: {name}.",
+  "language.installing": "Встановлення мовного пакета {name}…",
+  "language.offer_message": "Lumide доступний мовою {name}. Встановити мовний пакет?",
+  "language.offer_title": "Мовний пакет {name}",
+  "language.system": "Системна",
+  "language.system_detail": "Використовує мову вашого комп'ютера"
+}

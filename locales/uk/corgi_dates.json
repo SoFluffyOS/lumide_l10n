@@ -1,0 +1,13 @@
+{
+  "corgi_dates.days_ago": "{count, plural, one {# день тому} few {# дні тому} many {# днів тому} other {# дня тому}}",
+  "corgi_dates.hours_ago": "{count, plural, one {# годину тому} few {# години тому} many {# годин тому} other {# години тому}}",
+  "corgi_dates.just_now": "щойно",
+  "corgi_dates.minutes_ago": "{count, plural, one {# хвилину тому} few {# хвилини тому} many {# хвилин тому} other {# хвилини тому}}",
+  "corgi_dates.months_ago": "{count, plural, one {# місяць тому} few {# місяці тому} many {# місяців тому} other {# місяця тому}}",
+  "corgi_dates.short_days_ago": "{count} дн. тому",
+  "corgi_dates.short_hours_ago": "{count} год. тому",
+  "corgi_dates.short_minutes_ago": "{count} хв. тому",
+  "corgi_dates.weeks_ago": "{count, plural, one {# тиждень тому} few {# тижні тому} many {# тижнів тому} other {# тижня тому}}",
+  "corgi_dates.years_ago": "{count, plural, one {# рік тому} few {# роки тому} many {# років тому} other {# року тому}}",
+  "corgi_dates.yesterday": "учора"
+}

@@ -1,0 +1,18 @@
+{
+  "corgi_remotes.add_failed": "Не вдалося додати віддалений репозиторій",
+  "corgi_remotes.add_remote": "Додати віддалений репозиторій…",
+  "corgi_remotes.copy_url": "Копіювати URL",
+  "corgi_remotes.edit": "Редагувати…",
+  "corgi_remotes.edit_failed": "Не вдалося змінити віддалений репозиторій",
+  "corgi_remotes.fetch_all": "Отримати все (Fetch All)",
+  "corgi_remotes.fetch_failed": "Помилка отримання (Fetch)",
+  "corgi_remotes.fetch_remote": "Отримати ''{name}''",
+  "corgi_remotes.fetch_remote_keys": "Отримати ''{name}'' ({keys})",
+  "corgi_remotes.fetched": "Отримано {name}",
+  "corgi_remotes.fetching": "Отримання {name}…",
+  "corgi_remotes.push_all_tags": "Надіслати всі теги до ''{name}''",
+  "corgi_remotes.remove": "Вилучити…",
+  "corgi_remotes.remove_failed": "Не вдалося вилучити віддалений репозиторій",
+  "corgi_remotes.remove_message": "Вилучити віддалений репозиторій ''{name}'' і його відстежувані гілки?",
+  "corgi_remotes.remove_title": "Вилучити віддалений репозиторій"
+}

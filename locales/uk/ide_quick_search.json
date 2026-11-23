@@ -1,0 +1,23 @@
+{
+  "ide_quick_search.commands_hint": "Введіть команду…",
+  "ide_quick_search.dismiss": "Закрити",
+  "ide_quick_search.document_symbols_hint": "Пошук символів документа…",
+  "ide_quick_search.files_hint": "Пошук файлів за назвою…",
+  "ide_quick_search.hide_gitignored": "Сховати файли з .gitignore",
+  "ide_quick_search.mode_commands": ">команди",
+  "ide_quick_search.mode_files": "файли",
+  "ide_quick_search.mode_symbols": "@символи",
+  "ide_quick_search.mode_workspace": "#робоча область",
+  "ide_quick_search.navigate_here": "Перейти сюди (не закривати пошук)",
+  "ide_quick_search.no_file_language_server": "Для цього типу файлів не запущено мовний сервер.",
+  "ide_quick_search.no_results": "Нічого не знайдено",
+  "ide_quick_search.no_workspace_language_server": "У цій робочій області не запущено мовний сервер.",
+  "ide_quick_search.only_files_in": "Лише файли в {folder}",
+  "ide_quick_search.open_file_first": "Спершу відкрийте файл для пошуку символів документа.",
+  "ide_quick_search.open_in_editor": "Відкрити в редакторі (не закривати пошук)",
+  "ide_quick_search.open_without_closing": "відкрити без закриття",
+  "ide_quick_search.recent_files": "Нещодавні файли",
+  "ide_quick_search.show_gitignored": "Показати файли з .gitignore",
+  "ide_quick_search.type_prefix": "Введіть: ",
+  "ide_quick_search.workspace_symbols_hint": "Пошук символів робочої області…"
+}

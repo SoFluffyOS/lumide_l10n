@@ -1,0 +1,19 @@
+{
+  "ide_analyzer.collapse_all": "Згорнути все",
+  "ide_analyzer.collapse_file": "Згорнути файл",
+  "ide_analyzer.copy": "{scope, select, problem {Копіювати проблему} file {Копіювати проблеми файлу} other {Копіювати всі проблеми}}",
+  "ide_analyzer.errors": "Помилки",
+  "ide_analyzer.errors_only": "Лише помилки",
+  "ide_analyzer.expand_all": "Розгорнути все",
+  "ide_analyzer.expand_file": "Розгорнути файл",
+  "ide_analyzer.filter_hint": "Фільтрувати проблеми…",
+  "ide_analyzer.go_to_line": "Перейти до рядка {line}",
+  "ide_analyzer.hints": "Підказки",
+  "ide_analyzer.info": "Інформація",
+  "ide_analyzer.no_matching_problems": "Відповідних проблем не знайдено",
+  "ide_analyzer.no_problems": "Проблем немає",
+  "ide_analyzer.outside_workspace": "Поза робочою областю",
+  "ide_analyzer.refresh": "Оновити",
+  "ide_analyzer.show_problems": "Показати проблеми",
+  "ide_analyzer.warnings": "Попередження"
+}

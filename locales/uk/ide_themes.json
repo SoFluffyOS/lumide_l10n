@@ -1,0 +1,19 @@
+{
+  "ide_themes.active": "Активна",
+  "ide_themes.apply": "Застосувати",
+  "ide_themes.built_in": "Вбудована",
+  "ide_themes.cancel": "Скасувати",
+  "ide_themes.change_color_theme_command": "Змінити кольорову тему",
+  "ide_themes.change_icon_theme_command": "Змінити тему іконок",
+  "ide_themes.change_theme_tooltip": "Переглянути та змінити тему",
+  "ide_themes.dark_themes": "Темні теми",
+  "ide_themes.default_icons": "Типова (Lucide Icons)",
+  "ide_themes.default_theme": "Типова",
+  "ide_themes.light_themes": "Світлі теми",
+  "ide_themes.picker_subtitle": "Перегляньте підсвічування синтаксису та оберіть тему.",
+  "ide_themes.select_color_theme": "Обрати кольорову тему",
+  "ide_themes.select_icon_theme": "Обрати тему іконок",
+  "ide_themes.type_dark": "Темна",
+  "ide_themes.type_high_contrast": "Висококонтрастна",
+  "ide_themes.type_light": "Світла"
+}

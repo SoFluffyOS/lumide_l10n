@@ -1,0 +1,20 @@
+{
+  "corgi_commit.amend_commit": "Доповнити коміт",
+  "corgi_commit.commit": "Коміт",
+  "corgi_commit.commit_changes": "Закомітити зміни",
+  "corgi_commit.commit_staged": "Закомітити індексовані ({count})",
+  "corgi_commit.commit_to_repositories": "{count, plural, one {Закомітити в # репозиторій} few {Закомітити в # репозиторії} many {Закомітити в # репозиторіїв} other {Закомітити в # репозиторію}}",
+  "corgi_commit.committed": "Закомічено!",
+  "corgi_commit.extra_lines": "{count, plural, one {+# рядок} few {+# рядки} many {+# рядків} other {+# рядка}}",
+  "corgi_commit.generate": "Згенерувати повідомлення коміту",
+  "corgi_commit.hint": "Що змінилося?",
+  "corgi_commit.more_options": "Більше параметрів",
+  "corgi_commit.no_provider_message": "Спершу оберіть провайдера ШІ-доповнення в рядку стану.",
+  "corgi_commit.no_provider_title": "Немає провайдера ШІ",
+  "corgi_commit.nothing_staged": "Нічого не індексовано",
+  "corgi_commit.nothing_suggested": "{provider} не запропонував повідомлення коміту.",
+  "corgi_commit.nothing_to_commit": "Немає чого комітити",
+  "corgi_commit.recent_messages": "Нещодавні повідомлення",
+  "corgi_commit.stage_to_generate": "Індексуйте зміни, щоб згенерувати повідомлення",
+  "corgi_commit.timed_out": "{provider} не встиг запропонувати повідомлення коміту."
+}

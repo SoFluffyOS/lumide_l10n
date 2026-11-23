@@ -1,0 +1,23 @@
+{
+  "core_ui_common.cancel": "Скасувати",
+  "core_ui_common.clear": "Очистити",
+  "core_ui_common.click_to_filter": "Натисніть для фільтрації",
+  "core_ui_common.close": "Закрити",
+  "core_ui_common.copy": "Копіювати",
+  "core_ui_common.cut": "Вирізати",
+  "core_ui_common.delete": "Видалити",
+  "core_ui_common.dismiss": "Закрити",
+  "core_ui_common.live_text": "Онлайн-текст",
+  "core_ui_common.load_failed_try_again": "Не вдалося завантажити. Спробувати знову",
+  "core_ui_common.look_up": "Знайти визначення",
+  "core_ui_common.more": "Ще",
+  "core_ui_common.notification_error": "Помилка",
+  "core_ui_common.notification_info": "Інформація",
+  "core_ui_common.notification_success": "Успішно",
+  "core_ui_common.notification_warning": "Попередження",
+  "core_ui_common.paste": "Вставити",
+  "core_ui_common.search_web": "Шукати в інтернеті",
+  "core_ui_common.select_all": "Виділити все",
+  "core_ui_common.select_an_option": "Оберіть варіант",
+  "core_ui_common.share": "Поділитися"
+}

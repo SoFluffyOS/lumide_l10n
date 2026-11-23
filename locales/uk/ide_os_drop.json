@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "Файли відкриваються в редакторі. Щоб натомість відкрити теку, перетягніть її на верхню панель або утримуйте {modifier}",
+  "ide_os_drop.add_to_workspace_title": "Додати до робочої області",
+  "ide_os_drop.copied": "{count, plural, one {Скопійовано 1 файл у {folder}.} few {Скопійовано # файли в {folder}.} many {Скопійовано # файлів у {folder}.} other {Скопійовано # файла в {folder}.}}",
+  "ide_os_drop.copy_failed": "Не вдалося скопіювати файли в {folder}: {error}",
+  "ide_os_drop.copy_into_detail": "Файли копіюються сюди; теки відкриваються як робоча область",
+  "ide_os_drop.copy_into_title": "Копіювати в {folder}",
+  "ide_os_drop.file_outside": "{name} не входить до {workspace, select, shared {спільної робочої області} other {віддаленої робочої області}}, тому його не можна відкрити тут.",
+  "ide_os_drop.files_outside": "{count} файлів не входять до {workspace, select, shared {спільної робочої області} other {віддаленої робочої області}}, тому їх не можна відкрити тут.",
+  "ide_os_drop.guest_folders_refused": "Не можна додавати теки до спільної робочої області.",
+  "ide_os_drop.open_detail": "Теки відкриваються як робоча область; файли — у редакторі",
+  "ide_os_drop.open_folder_detail": "Теки замінюють цю робочу область; файли відкриваються в редакторі",
+  "ide_os_drop.open_folder_title": "Відкрити теку",
+  "ide_os_drop.open_in_editor_title": "Відкрити в редакторі",
+  "ide_os_drop.open_title": "Відкрити",
+  "ide_os_drop.open_zone": "Перетягніть теки сюди, щоб відкрити їх",
+  "ide_os_drop.remote_files_only": "Відкриваються лише файли у віддалених теках",
+  "ide_os_drop.remote_folders_refused": "Теки з цього комп'ютера не можна додати до віддаленої робочої області.",
+  "ide_os_drop.replace": "Замінити",
+  "ide_os_drop.replace_message": "У {folder} вже є {names}. Копіювання замінить їх.",
+  "ide_os_drop.replace_title": "{count, plural, one {Замінити {name}?} few {Замінити # файли?} many {Замінити # файлів?} other {Замінити # файла?}}",
+  "ide_os_drop.shared_files_only": "Відкриваються лише файли у спільних теках"
+}

@@ -1,0 +1,15 @@
+{
+  "ide_editor_core.close": "Закрити",
+  "ide_editor_core.code_actions": "{count, plural, one {Дії з кодом, # елемент} few {Дії з кодом, # елементи} many {Дії з кодом, # елементів} other {Дії з кодом, # елемента}}",
+  "ide_editor_core.copy_diagnostics": "Копіювати діагностику",
+  "ide_editor_core.diff_popup": "Спливне вікно різниці",
+  "ide_editor_core.documentation": "Документація",
+  "ide_editor_core.function_signature": "Сигнатура функції: {signature}",
+  "ide_editor_core.go_to_definition": "Перейти до визначення",
+  "ide_editor_core.invalid_regular_expression": "Некоректний регулярний вираз.",
+  "ide_editor_core.jump_to_line": "Перейти до рядка {line} {arrow}",
+  "ide_editor_core.revert": "Відкотити",
+  "ide_editor_core.search_failed": "Помилка пошуку.",
+  "ide_editor_core.search_timed_out": "Час очікування пошуку вичерпано.",
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {position} із {total}"
+}

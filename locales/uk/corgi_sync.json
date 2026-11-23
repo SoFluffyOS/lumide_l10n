@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "Fetch завершено",
+  "corgi_sync.fetch_failed": "Помилка Fetch",
+  "corgi_sync.fetching": "Виконання Fetch…",
+  "corgi_sync.force_push_complete": "Примусовий Push завершено",
+  "corgi_sync.force_push_failed": "Помилка примусового Push",
+  "corgi_sync.force_push_message": "Це перезапише віддалену гілку вашими локальними комітами за допомогою --force-with-lease.\n\nЦе безпечно, лише якщо ви єдиний працюєте в цій гілці.",
+  "corgi_sync.force_push_title": "Примусовий Push",
+  "corgi_sync.force_pushing": "Примусове надсилання…",
+  "corgi_sync.pull_complete": "Pull завершено",
+  "corgi_sync.pull_failed": "Помилка Pull",
+  "corgi_sync.pull_rebase": "Pull із перебазуванням",
+  "corgi_sync.pull_rebase_complete": "Pull із перебазуванням завершено",
+  "corgi_sync.pull_rebase_failed": "Помилка Pull із перебазуванням",
+  "corgi_sync.pull_rebase_message": "Звичайний git pull не зміг узгодити ваші локальні коміти зі змінами в upstream.\n\nВиконати git pull --rebase, щоб застосувати ваші локальні коміти поверх віддаленої гілки?",
+  "corgi_sync.pull_rebase_title": "Виконати Pull із перебазуванням?",
+  "corgi_sync.pulling": "Виконання Pull…",
+  "corgi_sync.pulling_rebase": "Виконання Pull із перебазуванням…",
+  "corgi_sync.push_complete": "Push завершено",
+  "corgi_sync.push_failed": "Помилка Push",
+  "corgi_sync.pushing": "Виконання Push…",
+  "corgi_sync.refreshing": "Оновлення…"
+}

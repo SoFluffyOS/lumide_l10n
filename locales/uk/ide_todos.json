@@ -1,0 +1,12 @@
+{
+  "ide_todos.collapse_all": "Згорнути все",
+  "ide_todos.filter_hint": "Фільтрувати TODO…",
+  "ide_todos.go_to_line": "Перейти до рядка {line}",
+  "ide_todos.none_in_workspace": "У цій робочій області немає TODO",
+  "ide_todos.none_match": "Немає відповідних TODO",
+  "ide_todos.refresh": "Оновити",
+  "ide_todos.showing_first": "Показано перші {count} TODO",
+  "ide_todos.tags": "Теги",
+  "ide_todos.title": "TODO",
+  "ide_todos.title_count": "TODO · {count}"
+}

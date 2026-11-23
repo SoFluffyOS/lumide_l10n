@@ -1,0 +1,13 @@
+{
+  "remote_ssh.cannot_download": "Не вдалося завантажити сервер для хостів {platform}: {error}",
+  "remote_ssh.cannot_reach": "Не вдалося зв'язатися з {host}: {error}",
+  "remote_ssh.damaged": "Завантажений сервер для хостів {platform} пошкоджено. Спробуйте знову.",
+  "remote_ssh.download_failed": "Помилка завантаження {asset}: HTTP {status}.",
+  "remote_ssh.forward_stopped": "Переадресацію {forward} зупинено після перепід'єднання: {reason}",
+  "remote_ssh.install_failed": "Не вдалося встановити сервер на {host}: {error}",
+  "remote_ssh.no_local_bundle": "Ця збірка Lumide не містить сервера для хостів {platform} ({path}). Вкажіть у LUMIDE_SERVER_BUNDLES теку з пакетами серверів, щоб використати інші.",
+  "remote_ssh.no_release_server": "Lumide {version} не має сервера для хостів {platform}.",
+  "remote_ssh.no_release_server_yet": "Lumide {version} ще не має сервера для хостів {platform} ({uri}).",
+  "remote_ssh.unsupported_host": "Хости {system} не підтримуються.",
+  "remote_ssh.upload_timeout": "{minutes, plural, one {Вивантаження сервера на {host} тривало довше ніж # хвилину. Перевірте з'єднання та спробуйте знову.} few {Вивантаження сервера на {host} тривало довше ніж # хвилини. Перевірте з'єднання та спробуйте знову.} many {Вивантаження сервера на {host} тривало довше ніж # хвилин. Перевірте з'єднання та спробуйте знову.} other {Вивантаження сервера на {host} тривало довше ніж # хвилини. Перевірте з'єднання та спробуйте знову.}}"
+}

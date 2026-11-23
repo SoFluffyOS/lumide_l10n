@@ -1,0 +1,8 @@
+{
+  "core_ui_app_pane.custom": "Власний",
+  "core_ui_app_pane.desktop": "Комп'ютер",
+  "core_ui_app_pane.fit": "За розміром",
+  "core_ui_app_pane.phone": "Телефон",
+  "core_ui_app_pane.size": "Розмір: {size}",
+  "core_ui_app_pane.tablet": "Планшет"
+}

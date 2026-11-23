@@ -1,0 +1,14 @@
+{
+  "acp_environment.add_variable": "Додати змінну",
+  "acp_environment.command": "Команда",
+  "acp_environment.dialog_title": "Середовище · {agent}",
+  "acp_environment.invalid_name": "Літери, цифри та _",
+  "acp_environment.name_hint": "НАЗВА",
+  "acp_environment.named_twice": "Повторювана назва",
+  "acp_environment.not_saved": "Середовище не збережено: {error}",
+  "acp_environment.note": "Додається до середовища агента під час запуску. «Значення» зберігається в системній зв'язці ключів, а «Команда» щоразу виконується у вашій оболонці, і її вивід стає значенням — так токен можна брати з його сховища, наприклад `gh auth token --user work`.",
+  "acp_environment.remove": "Вилучити",
+  "acp_environment.saved": "Збережено. {agent} запуститься з цими змінними наступного разу.",
+  "acp_environment.title": "Змінні середовища",
+  "acp_environment.value": "Значення"
+}

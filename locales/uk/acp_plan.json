@@ -1,0 +1,13 @@
+{
+  "acp_plan.copy_plan": "Копіювати план",
+  "acp_plan.done_count": "Виконано {done} із {total}",
+  "acp_plan.high_priority": "Високий",
+  "acp_plan.kept_planning": "Планування продовжено",
+  "acp_plan.open_plan": "Відкрити план",
+  "acp_plan.plan": "План",
+  "acp_plan.reply_or_comment": "Відповідайте нижче, щоб змінити план, або відкрийте його для коментування.",
+  "acp_plan.reply_to_change": "Відповідайте нижче, щоб змінити план.",
+  "acp_plan.show_all": "Показати все",
+  "acp_plan.show_less": "Згорнути",
+  "acp_plan.work_plan": "План роботи"
+}

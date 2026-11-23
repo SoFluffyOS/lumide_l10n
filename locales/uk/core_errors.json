@@ -1,0 +1,12 @@
+{
+  "core_errors.compress_failed": "Помилка стиснення",
+  "core_errors.directory_already_exists": "Каталог уже існує",
+  "core_errors.directory_not_found": "Каталог не знайдено",
+  "core_errors.file_already_exists": "Файл уже існує",
+  "core_errors.file_not_found": "Файл не знайдено",
+  "core_errors.no_app_for_url": "Немає застосунку для відкриття URL",
+  "core_errors.not_a_directory": "Не є каталогом",
+  "core_errors.not_supported": "Не підтримується",
+  "core_errors.open_failed": "Не вдалося відкрити",
+  "core_errors.unsupported_file": "Непідтримуваний файл"
+}

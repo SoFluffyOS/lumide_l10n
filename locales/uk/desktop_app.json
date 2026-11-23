@@ -1,0 +1,20 @@
+{
+  "desktop_app.cancel": "Скасувати",
+  "desktop_app.closing": "Закриття…",
+  "desktop_app.exit": "Вийти",
+  "desktop_app.exit_confirm": "Ви впевнені, що хочете вийти?",
+  "desktop_app.exit_stops_running": "Вихід зупинить запущені процеси:",
+  "desktop_app.exit_title": "Вийти з Lumide?",
+  "desktop_app.exiting_title": "Вихід із Lumide",
+  "desktop_app.failed_to_initialize": "Помилка ініціалізації: {error}",
+  "desktop_app.loading_workspace": "Завантаження робочої області",
+  "desktop_app.prepare_exit_failed": "Не вдалося підготувати робочу область до виходу. Вихід скасовано.",
+  "desktop_app.quit_now": "Вийти зараз",
+  "desktop_app.quit_now_tooltip": "Не чекати на плагіни та вийти",
+  "desktop_app.quitting": "Завершення роботи…",
+  "desktop_app.save_failed": "{count, plural, one {Не вдалося зберегти # файл. Вихід скасовано.} few {Не вдалося зберегти # файли. Вихід скасовано.} many {Не вдалося зберегти # файлів. Вихід скасовано.} other {Не вдалося зберегти # файла. Вихід скасовано.}}",
+  "desktop_app.save_state_failed": "Не вдалося зберегти стан застосунку. Вихід скасовано.",
+  "desktop_app.skip_and_load_defaults": "Пропустити й завантажити типові налаштування",
+  "desktop_app.startup_slow": "Запуск триває довше, ніж очікувалося.",
+  "desktop_app.waiting_for_plugins": "Очікування завершення плагінів…"
+}

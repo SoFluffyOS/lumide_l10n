@@ -1,0 +1,19 @@
+{
+  "core_ui_agent_comments.add_comment": "Додати коментар агенту",
+  "core_ui_agent_comments.comment_count": "{count, plural, one {# коментар} few {# коментарі} many {# коментарів} other {# коментаря}}",
+  "core_ui_agent_comments.delete_comment": "Видалити коментар",
+  "core_ui_agent_comments.edit_comment": "Редагувати коментар",
+  "core_ui_agent_comments.hide_comments": "Сховати коментарі",
+  "core_ui_agent_comments.hint": "Що агент має змінити тут?",
+  "core_ui_agent_comments.line": "Рядок {line}",
+  "core_ui_agent_comments.lines": "Рядки {start}–{end}",
+  "core_ui_agent_comments.open_in": "Відкрити в {location}",
+  "core_ui_agent_comments.remove_comment": "Вилучити коментар",
+  "core_ui_agent_comments.save": "Зберегти",
+  "core_ui_agent_comments.save_for_host": "{count, plural, one {Зберегти для хоста} few {Зберегти # для хоста} many {Зберегти # для хоста} other {Зберегти # для хоста}}",
+  "core_ui_agent_comments.send": "{count, plural, =0 {Надіслати} one {Надіслати} few {Надіслати #} many {Надіслати #} other {Надіслати #}}",
+  "core_ui_agent_comments.send_to_agent": "{count, plural, =0 {Надіслати агенту} one {Надіслати агенту} few {Надіслати # коментарі агенту} many {Надіслати # коментарів агенту} other {Надіслати # коментаря агенту}}",
+  "core_ui_agent_comments.show_comments": "Показати коментарі",
+  "core_ui_agent_comments.waiting_for_agent": "· очікування агента",
+  "core_ui_agent_comments.with_shortcut": "{action} ({shortcut})"
+}

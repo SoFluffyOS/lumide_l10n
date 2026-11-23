@@ -1,0 +1,17 @@
+{
+  "corgi_common.cancel": "Скасувати",
+  "corgi_common.checkout": "Перемкнутися",
+  "corgi_common.collapse": "Згорнути {name}",
+  "corgi_common.copy_name": "Копіювати назву",
+  "corgi_common.copy_names": "Копіювати назви",
+  "corgi_common.create": "Створити",
+  "corgi_common.delete": "Видалити",
+  "corgi_common.expand": "Розгорнути {name}",
+  "corgi_common.list_view": "Список",
+  "corgi_common.no_files": "Немає файлів",
+  "corgi_common.ok": "OK",
+  "corgi_common.refresh": "Оновити",
+  "corgi_common.remove": "Вилучити",
+  "corgi_common.rename": "Перейменувати",
+  "corgi_common.tree_view": "Дерево"
+}

@@ -1,0 +1,23 @@
+{
+  "ide_bookmarks.add_bookmark": "Додати закладку",
+  "ide_bookmarks.bookmark": "Закладка",
+  "ide_bookmarks.cancel": "Скасувати",
+  "ide_bookmarks.empty": "Закладок ще немає",
+  "ide_bookmarks.filter_hint": "Фільтрувати закладки…",
+  "ide_bookmarks.go_to_line": "Перейти до рядка {line}",
+  "ide_bookmarks.line": "Рядок {line}",
+  "ide_bookmarks.name_bookmark": "Назвати закладку…",
+  "ide_bookmarks.name_label": "Назва",
+  "ide_bookmarks.name_title": "Назва закладки",
+  "ide_bookmarks.no_match": "Закладок не знайдено",
+  "ide_bookmarks.remove": "Видалити",
+  "ide_bookmarks.remove_all": "Видалити все",
+  "ide_bookmarks.remove_all_message": "{count, plural, one {Буде видалено # закладку цієї робочої області.} few {Буде видалено # закладки цієї робочої області.} many {Буде видалено # закладок цієї робочої області.} other {Буде видалено # закладки цієї робочої області.}}",
+  "ide_bookmarks.remove_all_title": "Видалити всі закладки?",
+  "ide_bookmarks.remove_bookmark": "Видалити закладку",
+  "ide_bookmarks.rename": "Перейменувати…",
+  "ide_bookmarks.rename_bookmark": "Перейменувати закладку…",
+  "ide_bookmarks.save": "Зберегти",
+  "ide_bookmarks.title": "Закладки",
+  "ide_bookmarks.title_count": "Закладки · {count}"
+}

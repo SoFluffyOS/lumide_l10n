@@ -1,0 +1,8 @@
+{
+  "ide_recent_projects.dismiss": "Закрити",
+  "ide_recent_projects.empty": "Нещодавніх проєктів не знайдено.",
+  "ide_recent_projects.new_window_failed": "Не вдалося відкрити нове вікно: {error}",
+  "ide_recent_projects.new_window_unsupported": "Нові вікна не підтримуються на цій платформі.",
+  "ide_recent_projects.remove": "Вилучити з нещодавніх",
+  "ide_recent_projects.search_hint": "Пошук нещодавніх проєктів…"
+}

@@ -1,0 +1,17 @@
+{
+  "cat_import.choose_files": "Обрати файли тем",
+  "cat_import.conversion_notes": "ПРИМІТКИ КОНВЕРТАЦІЇ",
+  "cat_import.empty_clipboard": "У буфері обміну немає тексту теми.",
+  "cat_import.from_clipboard": "Імпортувати з буфера обміну",
+  "cat_import.headline": "Перенесіть улюблені кольори",
+  "cat_import.imported": "Імпортовано {name}.",
+  "cat_import.imported_from_clipboard": "Імпортовано {name} із буфера обміну.",
+  "cat_import.jetbrains_hint": "Оберіть файл .theme.json, .icls або XML схеми редактора. Разом із темою інтерфейсу оберіть пов'язаний XML editorScheme.",
+  "cat_import.lumide_hint": "Оберіть JSON-файл теми Lumide.",
+  "cat_import.main_theme_header": "ІМПОРТ ОСНОВНОЇ ТЕМИ",
+  "cat_import.privacy": "Файли залишаються на вашому пристрої. Імпорт замінює поточну палітру; команда «Скасувати» повертає її назад.",
+  "cat_import.select_main_theme": "Оберіть основну тему нижче. Інші файли використовуються для розв'язання її посилань.",
+  "cat_import.title": "Імпорт теми",
+  "cat_import.vscode_hint": "Оберіть файл теми VS Code у форматі JSON або JSONC, а також усі JSON-файли, на які посилається include.",
+  "cat_import.zed_hint": "Оберіть JSON-файл теми Zed (наприклад, з ресурсів або тем Zed)."
+}

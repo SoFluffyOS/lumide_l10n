@@ -1,0 +1,8 @@
+{
+  "web_ide.failed_to_initialize": "Помилка ініціалізації: {error}",
+  "web_ide.join_title": "Приєднатися до {host} — Lumide",
+  "web_ide.join_title_no_host": "Приєднатися — Lumide",
+  "web_ide.loading_workspace": "Завантаження робочої області",
+  "web_ide.workspace": "Робоча область",
+  "web_ide.you_left": "Ви залишили {host}. {reason}"
+}

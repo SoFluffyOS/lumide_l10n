@@ -1,0 +1,22 @@
+{
+  "corgi_stash.apply": "Застосувати",
+  "corgi_stash.apply_stash": "Застосувати сховок",
+  "corgi_stash.apply_tooltip": "Застосувати обраний сховок",
+  "corgi_stash.changed_files": "{count, plural, one {# змінений файл} few {# змінені файли} many {# змінених файлів} other {# зміненого файлу}}",
+  "corgi_stash.collapse": "Згорнути {name}",
+  "corgi_stash.drop": "Видалити",
+  "corgi_stash.drop_message": "Назавжди видалити цей сховок?\n\n{message}",
+  "corgi_stash.drop_title": "Видалити сховок",
+  "corgi_stash.expand": "Розгорнути {name}",
+  "corgi_stash.filter_hint": "Фільтрувати сховки…",
+  "corgi_stash.load_files_failed": "Не вдалося завантажити файли сховку: {error}",
+  "corgi_stash.no_file_changes": "У цьому сховку немає змін у файлах",
+  "corgi_stash.no_match": "Сховків не знайдено",
+  "corgi_stash.none": "Немає відкладених змін",
+  "corgi_stash.pop": "Застосувати й видалити",
+  "corgi_stash.pop_message": "Застосувати цей сховок і назавжди видалити його зі списку?",
+  "corgi_stash.pop_title": "Застосувати й видалити сховок",
+  "corgi_stash.pop_tooltip": "Застосувати та видалити обраний сховок",
+  "corgi_stash.refresh": "Оновити сховки",
+  "corgi_stash.select_to_preview": "Оберіть сховок для перегляду його файлів"
+}

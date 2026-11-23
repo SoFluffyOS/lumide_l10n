@@ -1,0 +1,12 @@
+{
+  "ide_ai_exclusion.add": "Додати",
+  "ide_ai_exclusion.always_kept": "Завжди приховано від ШІ: {patterns}",
+  "ide_ai_exclusion.done": "Готово",
+  "ide_ai_exclusion.explanation": "У налаштуваннях ({scope}) у форматі gitignore; !pattern дозволяє доступ до файлу. Файл .aiignore у теці робочої області додає власні правила. Агентам, які читають файли власними інструментами, також потрібні їхні власні правила.",
+  "ide_ai_exclusion.kept": "Приховано від ШІ",
+  "ide_ai_exclusion.may_read": "ШІ може читати",
+  "ide_ai_exclusion.no_patterns": "Ваших шаблонів ще немає.",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  або  !.env.example",
+  "ide_ai_exclusion.test_hint": "Перевірити шлях: config/prod/.env",
+  "ide_ai_exclusion.title": "Файли, приховані від ШІ"
+}
