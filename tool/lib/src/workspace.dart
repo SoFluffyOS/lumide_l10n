@@ -20,13 +20,6 @@ final class LocaleInfo {
 
   /// The language's name in English, such as `Chinese (Simplified)`.
   final String englishName;
-
-  /// The pub package the language ships as: `lumide_l10n_zh_hans`.
-  String get packageName =>
-      'lumide_l10n_${tag.toLowerCase().replaceAll('-', '_')}';
-
-  /// The prefix of the tags that publish this language: `zh_hans-v`.
-  String get tagPrefix => '${tag.toLowerCase().replaceAll('-', '_')}-v';
 }
 
 /// The repository: English in `en/`, each language in `locales/<tag>/`.

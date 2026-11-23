@@ -1,0 +1,59 @@
+name: Packs
+
+# Bundles every language as Lumide downloads it and force-pushes the result
+# to the packs branch: index.json, with each file's SHA-256, and one
+# <locale>.json per language. Lumide reads them from
+# https://raw.githubusercontent.com/SoFluffyOS/lumide_l10n/packs/
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'en/**'
+      - 'locales/**'
+      - 'tool/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: packs
+  cancel-in-progress: true
+
+jobs:
+  packs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dart-lang/setup-dart@v1
+
+      - name: Get the tool's packages
+        run: dart pub get
+        working-directory: tool
+
+      - name: Check every translation
+        run: dart run tool/bin/l10n.dart check
+
+      - name: Bundle the languages
+        run: dart run tool/bin/l10n.dart bundle "$RUNNER_TEMP/packs"
+
+      - name: Publish the packs branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/packs"
+          git init -q -b packs
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A
+          git commit -q -m "Packs from $GITHUB_SHA"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" packs
+          {
+            echo '### 📦 Packs'
+            echo
+            echo '```json'
+            cat index.json
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -33,17 +33,6 @@ void main() {
       'git.from': "From ''{name}''",
     });
     write('en/setting.json', {'setting.general.language.title': 'Language'});
-    Directory(
-      p.join(Directory.current.path, '..', 'template'),
-    ).listSync(recursive: true).whereType<File>().forEach((file) {
-      final relative = p.relative(
-        file.path,
-        from: p.join(Directory.current.path, '..', 'template'),
-      );
-      final target = File(p.join(root.path, 'template', relative))
-        ..createSync(recursive: true);
-      file.copySync(target.path);
-    });
   });
 
   tearDown(() => root.deleteSync(recursive: true));
@@ -59,7 +48,6 @@ void main() {
       'git.from': '',
     });
     expect(workspace.info('vi').name, 'Tiếng Việt');
-    expect(workspace.info('vi').packageName, 'lumide_l10n_vi');
     expect(Checker(workspace).check(), isEmpty);
   });
 
@@ -153,49 +141,39 @@ void main() {
     );
   });
 
-  test('build makes a pack from the template with only translations', () {
+  test('bundle writes each language with its hash, and an index', () {
     write(
       'locales/zh-Hans/locale.yaml',
       'name: 简体中文\nenglishName: Chinese (Simplified)\n',
     );
     write('locales/zh-Hans/git.json', {'git.push': '推送', 'git.deleted': ''});
     write('locales/zh-Hans/setting.json', {
-      'setting.general.language.title': '',
+      'setting.general.language.title': '语言',
     });
-
-    final out = p.join(root.path, 'build', 'pack');
-    final count = PackBuilder(
-      workspace,
-    ).build('zh-Hans', version: '1.0.3', out: out);
-
-    expect(count, 1);
-    final pubspec = File(p.join(out, 'pubspec.yaml')).readAsStringSync();
-    expect(pubspec, contains('name: lumide_l10n_zh_hans'));
-    expect(pubspec, contains('version: 1.0.3'));
-    final plugin = File(p.join(out, 'plugin.yaml')).readAsStringSync();
-    expect(plugin, contains('locale: zh-Hans'));
-    expect(plugin, contains('englishName: "Chinese (Simplified)"'));
-    expect(
-      File(p.join(out, 'lib', 'lumide_l10n_zh_hans.dart')).existsSync(),
-      isTrue,
-    );
-    expect(File(p.join(out, 'LICENSE')).existsSync(), isTrue);
-    expect(read('build/pack/l10n/git.json'), {'git.push': '推送'});
-    expect(File(p.join(out, 'l10n', 'setting.json')).existsSync(), isFalse);
-    expect(File(p.join(out, 'pubspec.yaml.tmpl')).existsSync(), isFalse);
-  });
-
-  test('build refuses a version that is not x.y.z', () {
     write(
       'locales/vi/locale.yaml',
       'name: Tiếng Việt\nenglishName: Vietnamese\n',
     );
+    write('locales/vi/git.json', {'git.push': ''});
 
-    expect(
-      () => PackBuilder(
-        workspace,
-      ).build('vi', version: 'v1', out: p.join(root.path, 'out')),
-      throwsFormatException,
-    );
+    final out = p.join(root.path, 'packs');
+    final languages = Bundler(workspace).bundle(out);
+
+    expect(languages, ['zh-Hans']);
+    final file = File(p.join(out, 'zh-Hans.json'));
+    expect(jsonDecode(file.readAsStringSync()), {
+      'git.push': '推送',
+      'setting.general.language.title': '语言',
+    });
+    final index = read('packs/index.json');
+    expect(index['format'], 1);
+    final entry = (index['languages'] as List).single as Map;
+    expect(entry['locale'], 'zh-Hans');
+    expect(entry['name'], '简体中文');
+    expect(entry['file'], 'zh-Hans.json');
+    expect(entry['bytes'], file.lengthSync());
+    expect(entry['sha256'], hasLength(64));
+    expect(entry['translated'], 2);
+    expect(entry['total'], 4);
   });
 }

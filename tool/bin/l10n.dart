@@ -12,10 +12,8 @@ Usage: dart run tool/bin/l10n.dart <command>
   coverage [--markdown]             How much of each language is translated.
   new <tag> <name> <englishName>    Start a language: new vi "Tiếng Việt" Vietnamese
   sync                              Bring every language in step with en/.
-  info <tag>                        The language's package name and tag prefix.
-  build <tag> <version> <out> [notes]
-                                    Build the language's pack into <out>, with
-                                    the changelog lines in the notes file.
+  bundle <out>                      Write index.json and each language's file,
+                                    as Lumide downloads them, into <out>.
 ''';
 
 void main(List<String> arguments) {
@@ -46,32 +44,11 @@ void main(List<String> arguments) {
         for (final file in changed) {
           stdout.writeln('synced $file');
         }
-      case ['info', final tag]:
-        if (!L10nWorkspace.isValidTag(tag)) {
-          throw FormatException("'$tag' isn't a tag like vi, zh-Hans or pt-BR");
-        }
-
-        final info = workspace.info(tag);
-        stdout
-          ..writeln('package=${info.packageName}')
-          ..writeln('tag_prefix=${info.tagPrefix}');
-      case ['build', final tag, final version, final out, ...final rest]
-          when rest.length <= 1:
-        final notes = switch (rest) {
-          [final notesFile] =>
-            File(notesFile)
-                .readAsLinesSync()
-                .map((line) => line.trim())
-                .where((line) => line.isNotEmpty)
-                .toList(),
-          _ => const <String>[],
-        };
-        final count = PackBuilder(
-          workspace,
-        ).build(tag, version: version, out: out, notes: notes);
+      case ['bundle', final out]:
+        final languages = Bundler(workspace).bundle(out);
         stdout.writeln(
-          'Built ${workspace.info(tag).packageName} $version '
-          'with $count translations in $out.',
+          'Bundled ${languages.length} languages into $out: '
+          '${languages.join(', ')}.',
         );
       default:
         stdout.write(_usage);

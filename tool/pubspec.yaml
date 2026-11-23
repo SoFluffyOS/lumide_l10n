@@ -1,11 +1,12 @@
 name: lumide_l10n_tool
-description: Checks Lumide's translations, reports coverage and builds each language's pack.
+description: Checks Lumide's translations, reports coverage and bundles them for Lumide to download.
 publish_to: none
 
 environment:
   sdk: ^3.10.0
 
 dependencies:
+  crypto: ^3.0.6
   path: ^1.9.0
   yaml: ^3.1.0
 

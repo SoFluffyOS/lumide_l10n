@@ -3,7 +3,7 @@
 > **TL;DR**
 > 1. Edit the files in `locales/<language>/`, filling in the empty strings.
 > 2. Run `dart run tool/bin/l10n.dart check`.
-> 3. Open a pull request. Once it merges, the pack updates on its own.
+> 3. Open a pull request. Once it merges, Lumide picks it up within a day.
 
 ## ✍️ Translate
 
@@ -54,14 +54,6 @@ Each Lumide release exports its English to `en/`, then runs `sync`: new keys app
 
 ## 🚀 For maintainers
 
-- **Releases** are automatic. A merge to `main` that changes `locales/<language>/` tags the language's next version (`zh_hans-v1.0.4`), and the tag publishes it to pub.dev.
-- **`RELEASE_TOKEN`** is a repository secret: a token with `contents: write`, so the tag it pushes starts the Publish workflow. `GITHUB_TOKEN`'s tags don't.
-- **A new language's first version** is published by hand, since pub.dev only allows automated publishing for a package that exists:
-
-  ```bash
-  dart run tool/bin/l10n.dart build pt-BR 1.0.0 /tmp/pack
-  cd /tmp/pack && dart pub publish
-  ```
-
-  Then, on pub.dev, move the package to the SoFluffy publisher, and under **Admin → Automated publishing** allow GitHub Actions from `SoFluffyOS/lumide_l10n` with the tag pattern `pt_br-v{{version}}`, in the `pub.dev` environment.
-- **Lumide's list of official packs** (`officialLanguagePacks` in Lumide) decides which pack Lumide offers when the computer's language matches. Add the new language there once it's on pub.dev.
+- **Publishing** is automatic. Every merge to `main` that touches `en/`, `locales/` or `tool/` runs the Packs workflow: it checks every language, bundles them with `dart run tool/bin/l10n.dart bundle`, and force-pushes the `packs` branch.
+- **Lumide reads** `https://raw.githubusercontent.com/SoFluffyOS/lumide_l10n/packs/index.json`, downloads a language's file when someone picks it, checks its SHA-256, and looks for a newer one once a day.
+- **A new language** shows in Lumide's language list as soon as it has one translated string. Text not translated yet shows in English.
