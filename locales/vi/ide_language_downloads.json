@@ -5,5 +5,6 @@
   "ide_language_downloads.failed_corrupt": "Tệp tải về không khớp. Hãy thử lại sau.",
   "ide_language_downloads.failed_network": "Không thể kết nối tới GitHub. Hãy kiểm tra mạng và thử lại.",
   "ide_language_downloads.failed_not_listed": "Ngôn ngữ này hiện chưa có sẵn để tải xuống.",
+  "ide_language_downloads.failed_storage": "Lumide không thể lưu trên thiết bị này. Hãy giải phóng thêm dung lượng rồi thử lại.",
   "ide_language_downloads.installed_detail": "{englishName} · Đã dịch {percent}%"
 }

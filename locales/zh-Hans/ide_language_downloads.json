@@ -5,5 +5,6 @@
   "ide_language_downloads.failed_corrupt": "下载的文件校验不匹配，请稍后重试。",
   "ide_language_downloads.failed_network": "无法连接到 GitHub。请检查网络连接后重试。",
   "ide_language_downloads.failed_not_listed": "此语言目前暂不可下载。",
+  "ide_language_downloads.failed_storage": "Lumide 无法保存到此设备。请释放一些空间后重试。",
   "ide_language_downloads.installed_detail": "{englishName} · 已翻译 {percent}%"
 }

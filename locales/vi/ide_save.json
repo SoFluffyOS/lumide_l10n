@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "Tệp đã thay đổi trong khi lưu",
+  "ide_save.created_externally": "Tệp đã được tạo từ bên ngoài. Hãy tải lại trước khi lưu.",
+  "ide_save.deleted_externally": "Tệp đã bị xóa từ bên ngoài. Hãy tải lại hoặc mở lại tệp trước khi lưu.",
+  "ide_save.does_not_exist": "Tệp không tồn tại: {path}",
+  "ide_save.editor_changed": "Trình soạn thảo đã thay đổi trong khi lưu.",
+  "ide_save.editor_closed": "Trình soạn thảo đã đóng trong khi lưu",
+  "ide_save.failed": "Không thể lưu: {reason}",
+  "ide_save.failed_to_prepare": "Không thể chuẩn bị lưu: {reason}",
+  "ide_save.file_changed_close": "Tệp đã thay đổi trong khi lưu. Hãy lưu lại trước khi đóng.",
+  "ide_save.modified_externally": "Tệp đã được sửa đổi từ bên ngoài. Hãy tải lại hoặc bỏ qua thay đổi bên ngoài trước khi lưu.",
+  "ide_save.not_open_on_host": "Tệp chưa được mở trên máy chủ phiên.",
+  "ide_save.permission_denied": "Không có quyền truy cập: {reason}",
+  "ide_save.read_only": "Tệp ở chế độ chỉ đọc",
+  "ide_save.read_only_path": "Tệp ở chế độ chỉ đọc: {path}",
+  "ide_save.truncated_preview": "Không thể lưu bản xem trước bị cắt bớt",
+  "ide_save.untitled_before_closing": "Hãy lưu tệp chưa đặt tên trước khi đóng không gian làm việc."
+}

@@ -1,0 +1,18 @@
+{
+  "ide_save.changed_during_save": "文件在保存期间已更改",
+  "ide_save.created_externally": "文件已在外部创建。保存前请先重新加载。",
+  "ide_save.deleted_externally": "文件已在外部删除。保存前请先重新加载或重新打开文件。",
+  "ide_save.does_not_exist": "文件不存在：{path}",
+  "ide_save.editor_changed": "编辑器在保存期间已更改。",
+  "ide_save.editor_closed": "编辑器在保存期间已关闭",
+  "ide_save.failed": "保存失败：{reason}",
+  "ide_save.failed_to_prepare": "准备保存失败：{reason}",
+  "ide_save.file_changed_close": "文件在保存期间已更改。关闭前请再次保存。",
+  "ide_save.modified_externally": "文件已在外部修改。保存前请先重新加载或忽略外部更改。",
+  "ide_save.not_open_on_host": "主持人那边尚未打开此文件。",
+  "ide_save.permission_denied": "权限不足：{reason}",
+  "ide_save.read_only": "文件为只读",
+  "ide_save.read_only_path": "文件为只读：{path}",
+  "ide_save.truncated_preview": "无法保存已截断的预览",
+  "ide_save.untitled_before_closing": "关闭工作区前请保存未命名文件。"
+}
