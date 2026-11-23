@@ -94,6 +94,7 @@ final class _IcuScanner {
   static final _identifier = RegExp(r'^[A-Za-z_][A-Za-z0-9_]*$');
   static final _offset = RegExp(r'^offset:\d+$');
   static final _explicitValue = RegExp(r'^=\d+$');
+  static final _selectBranch = RegExp(r'^[A-Za-z0-9_]+$');
   static const _pluralKeywords = {'zero', 'one', 'two', 'few', 'many', 'other'};
   static const _quotable = {'{', '}', '#'};
 
@@ -295,7 +296,7 @@ final class _IcuScanner {
       throw _error("'$selector' isn't a plural form", at: start);
     }
 
-    if (kind == IcuArgumentKind.select && !_identifier.hasMatch(selector)) {
+    if (kind == IcuArgumentKind.select && !_selectBranch.hasMatch(selector)) {
       throw _error("'$selector' isn't a branch name", at: start);
     }
   }
