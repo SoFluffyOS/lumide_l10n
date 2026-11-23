@@ -1,7 +1,7 @@
 {
   "corgi_shortcuts.close": "关闭",
   "corgi_shortcuts.open_settings": "打开设置",
-  "corgi_shortcuts.row_amend_last_commit": "修补上次提交",
+  "corgi_shortcuts.row_amend_last_commit": "修订上次提交",
   "corgi_shortcuts.row_back_to_changes": "返回更改",
   "corgi_shortcuts.row_back_to_graph": "返回提交图",
   "corgi_shortcuts.row_check_out": "检出",
@@ -10,7 +10,7 @@
   "corgi_shortcuts.row_commit": "提交",
   "corgi_shortcuts.row_copy_name": "复制名称",
   "corgi_shortcuts.row_delete_a_tag_here_or_on_a_remote": "删除（标签：本地或远程）",
-  "corgi_shortcuts.row_discard": "丢弃",
+  "corgi_shortcuts.row_discard": "放弃",
   "corgi_shortcuts.row_drop_commits": "丢弃提交",
   "corgi_shortcuts.row_fast_forward_fetch": "快进 / 获取",
   "corgi_shortcuts.row_fetch": "获取",

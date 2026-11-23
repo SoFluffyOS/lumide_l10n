@@ -35,5 +35,5 @@
   "ide_terminal.stop_sharing": "停止共享终端",
   "ide_terminal.unknown_error": "未知错误",
   "ide_terminal.use_regex": "使用正则表达式",
-  "ide_terminal.watching_read_only": "[正在观看 {owner} 的终端（只读）]"
+  "ide_terminal.watching_read_only": "[正在查看 {owner} 的终端（只读）]"
 }

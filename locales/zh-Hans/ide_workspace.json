@@ -25,7 +25,7 @@
   "ide_workspace.copy_project_path": "复制项目路径",
   "ide_workspace.cost_holds_first": "包含工作区的第一个文件夹 {name}",
   "ide_workspace.cost_home": "是你的主文件夹",
-  "ide_workspace.cost_large": "顶层包含超过 {count} 个项目",
+  "ide_workspace.cost_large": "顶层包含超过 {count} 项",
   "ide_workspace.cost_message": "{name}{reason}。Lumide 会监视并扫描工作区文件夹中的所有文件，这可能会拖慢运行速度，并在 Linux 上耗尽系统的文件监视配额。",
   "ide_workspace.cost_root": "是文件系统根目录",
   "ide_workspace.cost_slow": "列出目录耗时较长（如大型或网络文件夹）",

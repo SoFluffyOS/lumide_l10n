@@ -8,7 +8,7 @@
   "acp_agent_states.hide_work": "隐藏其工作过程",
   "acp_agent_states.it_failed": "执行失败。",
   "acp_agent_states.live_chats": "{count, plural, other {+# 个对话}}",
-  "acp_agent_states.lost_contact": "失去联系",
+  "acp_agent_states.lost_contact": "失去连接",
   "acp_agent_states.needs_you": "需要你处理",
   "acp_agent_states.needs_you_detail": "需要你处理",
   "acp_agent_states.needs_you_title": "需要你处理",
@@ -22,7 +22,7 @@
   "acp_agent_states.reports_when_turn_ends": "将在本轮结束时汇报",
   "acp_agent_states.running": "运行中",
   "acp_agent_states.show_work": "显示其工作过程",
-  "acp_agent_states.started_from": "（来自“{chat}”，标识为 {id}）",
+  "acp_agent_states.started_from": " 来自“{chat}”（{id}）",
   "acp_agent_states.started_this_chat": "{agent} 启动了此对话",
   "acp_agent_states.starting": "启动中",
   "acp_agent_states.starts_once": "就绪后启动：{reason}。",
@@ -32,7 +32,7 @@
   "acp_agent_states.stopping": "正在停止…",
   "acp_agent_states.subagent_count": "{count, plural, other {# 个子智能体}}",
   "acp_agent_states.subagent_gone": "此子智能体已不在此对话中。",
-  "acp_agent_states.subagent_status_count": "{state, select, needsYou {{count} 个需要处理} failed {{count} 个失败} running {{count} 个运行中} done {{count} 个已完成} stopped {{count} 个已停止} ended {{count} 个已结束} other {{count} 个失去联系}}",
+  "acp_agent_states.subagent_status_count": "{state, select, needsYou {{count} 个需要处理} failed {{count} 个失败} running {{count} 个运行中} done {{count} 个已完成} stopped {{count} 个已停止} ended {{count} 个已结束} other {{count} 个失去连接}}",
   "acp_agent_states.waiting": "等待中",
   "acp_agent_states.waits_for_you": "正在等待你回复：打开以回应。"
 }

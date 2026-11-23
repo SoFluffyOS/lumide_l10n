@@ -34,8 +34,8 @@
   "mobile_keyboard.shrink_selection": "缩小选区",
   "mobile_keyboard.split_or_join": "拆分或合并键盘",
   "mobile_keyboard.structure": "结构",
-  "mobile_keyboard.surround_with": "环绕代码",
+  "mobile_keyboard.surround_with": "环绕方式",
   "mobile_keyboard.symbols": "符号",
-  "mobile_keyboard.toggle_inlay_hints": "切换内联提示",
+  "mobile_keyboard.toggle_inlay_hints": "切换内嵌提示",
   "mobile_keyboard.undo": "撤销"
 }

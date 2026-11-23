@@ -6,7 +6,7 @@
   "collab_join.close": "关闭",
   "collab_join.close_window": "关闭窗口",
   "collab_join.failed": "加入失败。",
-  "collab_join.host_mismatch": "在 {address} 应答的并非邀请你的主持人。请索要新的邀请链接。",
+  "collab_join.host_mismatch": "在 {address} 响应的并非邀请你的主持人。请索要新的邀请链接。",
   "collab_join.intro": "粘贴别人发给你的邀请链接，或在局域网中选择正在共享的主持人，等待主持人批准加入。",
   "collab_join.join": "加入",
   "collab_join.join_hover": "加入",

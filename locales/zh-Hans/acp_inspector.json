@@ -6,13 +6,13 @@
   "acp_inspector.close": "关闭",
   "acp_inspector.copied": "已复制！",
   "acp_inspector.copy_json": "复制 JSON",
-  "acp_inspector.copy_payload": "复制 JSON 载荷",
+  "acp_inspector.copy_payload": "复制 JSON 数据",
   "acp_inspector.filter_hint": "按方法或文本筛选…",
   "acp_inspector.message_count": "{count, plural, other {# 条消息}}",
   "acp_inspector.no_messages": "未找到消息",
   "acp_inspector.notifications": "通知",
   "acp_inspector.requests": "请求",
   "acp_inspector.responses": "响应",
-  "acp_inspector.select_message": "选择一条消息以检查 JSON-RPC 载荷",
+  "acp_inspector.select_message": "选择一条消息以查看 JSON-RPC 报文",
   "acp_inspector.title": "ACP 协议检查器"
 }

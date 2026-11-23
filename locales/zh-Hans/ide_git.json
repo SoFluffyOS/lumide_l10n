@@ -56,7 +56,7 @@
   "ide_git.open_in_new_window": "在新窗口中打开",
   "ide_git.open_in_tab": "在标签页中打开",
   "ide_git.open_window_failed": "打开窗口失败：{error}",
-  "ide_git.plugin_description": "变更标记、行内追溯与状态着色，以及 Git 客户端 C.O.R.G.I.。",
+  "ide_git.plugin_description": "变更标记、行内 Git Blame 与状态着色，以及 Git 客户端 C.O.R.G.I.。",
   "ide_git.pull_complete": "{scope, select, several {{repository} 拉取完成} other {拉取完成}}",
   "ide_git.pull_failed": "{scope, select, several {在 {repository} 中拉取失败：{error}} other {拉取失败：{error}}}",
   "ide_git.pulling": "{scope, select, several {正在拉取 {repository}…} other {正在拉取…}}",

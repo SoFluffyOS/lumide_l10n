@@ -1,6 +1,6 @@
 {
   "collab_guests.allow_as": "允许以{role}身份加入",
-  "collab_guests.compare_code": "放行前，请确认 {name} 看到的也是此配对码。",
+  "collab_guests.compare_code": "批准加入前，请确认 {name} 看到的也是此配对码。",
   "collab_guests.decline": "拒绝",
   "collab_guests.from": "来自 {from}。",
   "collab_guests.from_address": "{address}，未登录 GitHub",
@@ -12,8 +12,8 @@
   "collab_guests.remove_guest": "移除 {name}",
   "collab_guests.request_ended": "{guest} 的请求已结束；{server} 未重启。",
   "collab_guests.restart": "重启",
-  "collab_guests.restart_dialog_message": "它将在本机停止并重新启动，影响你和所有访客。就绪后访客会自动重连。",
-  "collab_guests.restart_notice_message": "它将为所有人（包括你）重启。未经你同意不会重启。",
+  "collab_guests.restart_dialog_message": "该服务将在本机停止并重启，影响你和所有访客。就绪后访客会自动重连。",
+  "collab_guests.restart_notice_message": "这会为所有人（包括你）重启该服务。未经你同意不会重启。",
   "collab_guests.restart_title": "{guest} 请求重启 {server}",
   "collab_guests.review": "查看…",
   "collab_guests.role": "角色",

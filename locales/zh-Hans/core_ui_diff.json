@@ -21,7 +21,7 @@
   "core_ui_diff.refresh": "刷新",
   "core_ui_diff.removed_after_line": "在第 {line} 行后删除",
   "core_ui_diff.show_files": "显示文件列表",
-  "core_ui_diff.show_hidden_lines": "{count, plural, other {显示全部 # 个隐藏行}}",
+  "core_ui_diff.show_hidden_lines": "{count, plural, other {显示全部 # 行}}",
   "core_ui_diff.show_more_lines": "再显示 {count} 行",
   "core_ui_diff.side_by_side": "并排视图",
   "core_ui_diff.unsaved_changes": "有未保存的更改",

@@ -1,5 +1,5 @@
 {
-  "corgi_commit.amend_commit": "修补提交",
+  "corgi_commit.amend_commit": "修订提交",
   "corgi_commit.commit": "提交",
   "corgi_commit.commit_changes": "提交更改",
   "corgi_commit.commit_staged": "提交已暂存 ({count})",

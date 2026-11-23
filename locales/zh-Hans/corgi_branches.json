@@ -91,7 +91,7 @@
   "corgi_branches.switcher_no_match": "没有匹配的分支",
   "corgi_branches.track": "跟踪“{name}”",
   "corgi_branches.tracking": "{counts}  {upstream}",
-  "corgi_branches.up_to_date_with": "与 {upstream} 保持最新",
+  "corgi_branches.up_to_date_with": "已与 {upstream} 同步",
   "corgi_branches.updated": "已更新 {names}",
   "corgi_branches.upstream": "上游分支",
   "corgi_branches.upstream_deleted": "上游分支 {upstream} 已删除",

@@ -51,7 +51,7 @@
   "ide_sdk_manager.no_global_default": "未选择全局默认版本，请在下方选择一个已安装版本。",
   "ide_sdk_manager.no_installations": "未找到任何已安装版本。",
   "ide_sdk_manager.no_installed_match": "没有匹配此筛选条件的已安装 SDK。",
-  "ide_sdk_manager.no_managed_dart": "尚未安装托管 Dart，请安装最新稳定版。",
+  "ide_sdk_manager.no_managed_dart": "尚未安装 Lumide 管理的 Dart，请安装最新稳定版。",
   "ide_sdk_manager.no_providers": "没有可用的 SDK 提供方。",
   "ide_sdk_manager.no_releases": "没有可用版本，请在联网后刷新。",
   "ide_sdk_manager.no_usable_dart": "此来源没有可用的 Dart 可执行文件。",

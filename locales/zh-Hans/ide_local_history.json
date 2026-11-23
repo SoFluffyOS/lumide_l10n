@@ -59,7 +59,7 @@
   "ide_local_history.show_older": "显示更早的更改",
   "ide_local_history.source_agent": "智能体",
   "ide_local_history.source_code_action": "代码操作",
-  "ide_local_history.source_discard": "在 C.O.R.G.I. 中丢弃",
+  "ide_local_history.source_discard": "在 C.O.R.G.I. 中放弃",
   "ide_local_history.source_draft": "未保存的编辑",
   "ide_local_history.source_legacy": "保存前保留",
   "ide_local_history.source_outside": "在 Lumide 外部修改",

@@ -126,7 +126,7 @@
   "acp_chat.thought_for": "思考了 {seconds} 秒",
   "acp_chat.threads_archive": "对话归档",
   "acp_chat.try_again": "重试",
-  "acp_chat.undo_countdown": "撤销 ({seconds}s)",
+  "acp_chat.undo_countdown": "撤销 ({seconds} 秒)",
   "acp_chat.unpin": "取消置顶",
   "acp_chat.untitled_chat": "未命名对话",
   "acp_chat.untitled_session": "未命名会话",

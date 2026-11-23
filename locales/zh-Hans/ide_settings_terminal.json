@@ -10,7 +10,7 @@
   "ide_settings_terminal.close_busy_stop": "停止并直接关闭",
   "ide_settings_terminal.closing": "关闭",
   "ide_settings_terminal.configure_in_user_settings": "在用户设置中配置",
-  "ide_settings_terminal.configure_profiles": "配置终端配置文件",
+  "ide_settings_terminal.configure_profiles": "管理终端配置文件",
   "ide_settings_terminal.custom_profile": "自定义配置文件",
   "ide_settings_terminal.env_duplicate": "第 {line} 行：重复的变量“{name}”",
   "ide_settings_terminal.env_format": "第 {line} 行：请使用 NAME=value 格式",

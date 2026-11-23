@@ -1,8 +1,8 @@
 {
-  "ide_agents_worktree.applied": "{branch} 的更改已应用到你的当前检出目录（未提交）。",
+  "ide_agents_worktree.applied": "{branch} 的更改已应用到你的当前工作目录（未提交）。",
   "ide_agents_worktree.applied_conflict": "已应用，但 {file} 中有冲突需要解决。",
   "ide_agents_worktree.applied_conflicts": "已应用，但 {count} 个文件中有冲突需要解决。",
-  "ide_agents_worktree.apply_to_main": "应用到主检出目录",
+  "ide_agents_worktree.apply_to_main": "应用到主工作目录",
   "ide_agents_worktree.as_uncommitted": "作为未提交更改",
   "ide_agents_worktree.cancel": "取消",
   "ide_agents_worktree.close_chats_first": "请先关闭在 {branch} 中工作的对话。",
@@ -20,7 +20,7 @@
   "ide_agents_worktree.delete_worktree_message": "其文件夹将被移除；除非已合并，否则其分支会被保留。",
   "ide_agents_worktree.delete_worktree_of": "删除 {branch} 的工作树？",
   "ide_agents_worktree.delete_worktree_too_title": "同时删除其工作树吗？",
-  "ide_agents_worktree.discard_changes_title": "丢弃其未提交的更改？",
+  "ide_agents_worktree.discard_changes_title": "放弃其未提交的更改？",
   "ide_agents_worktree.keep_worktree": "保留工作树",
   "ide_agents_worktree.merge_branch": "合并分支",
   "ide_agents_worktree.merged_into": "已将 {branch} 合并到 {target}。",
@@ -31,7 +31,7 @@
   "ide_agents_worktree.open_as_workspace_folder": "作为工作区文件夹打开",
   "ide_agents_worktree.open_in_new_window": "在新窗口中打开",
   "ide_agents_worktree.pushed": "已推送 {branch}。",
-  "ide_agents_worktree.uncommitted_kept": "{branch} 有尚未提交的更改。你可以保留工作树，稍后在列表菜单的“无对话的工作树”中查看，或者删除它并永久丢弃这些更改。",
+  "ide_agents_worktree.uncommitted_kept": "{branch} 有尚未提交的更改。你可以保留工作树，稍后在列表菜单的“无对话的工作树”中查看，或者删除它并永久放弃这些更改。",
   "ide_agents_worktree.uncommitted_lost": "{branch} 有尚未提交的更改。删除工作树将永久丢失这些更改。",
   "ide_agents_worktree.worktree": "工作树",
   "ide_agents_worktree.worktrees_without_chat": "无对话的工作树"

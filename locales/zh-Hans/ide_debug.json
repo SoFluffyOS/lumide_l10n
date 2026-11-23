@@ -35,7 +35,7 @@
   "ide_debug.session_state": "{state, select, launching {会话正在启动。} running {会话正在运行。} paused {会话已暂停。} terminated {会话已终止。} other {会话状态：{state}。}}",
   "ide_debug.shown": "已显示",
   "ide_debug.stacktrace": "堆栈跟踪",
-  "ide_debug.step_into": "单步跳入",
+  "ide_debug.step_into": "单步进入",
   "ide_debug.step_out": "单步跳出",
   "ide_debug.step_over": "单步跳过",
   "ide_debug.stop": "停止",

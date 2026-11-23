@@ -40,7 +40,7 @@
   "browser_guest.sign_in_message": "请在打开的 GitHub 页面中输入此验证码，用于向主持人证明你的身份；Lumide 仅读取你的公开资料。",
   "browser_guest.sign_in_title": "使用 GitHub 登录",
   "browser_guest.someone": "某人",
-  "browser_guest.someone_else_answered": "应答的并非 {host}。请索要新的邀请链接。",
+  "browser_guest.someone_else_answered": "响应的并非 {host}。请索要新的邀请链接。",
   "browser_guest.stay": "留下",
   "browser_guest.try_again": "重试",
   "browser_guest.waiting": "正在等待 {host} 批准你加入…",

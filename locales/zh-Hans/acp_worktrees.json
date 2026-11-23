@@ -1,14 +1,14 @@
 {
   "acp_worktrees.cancelling_after_step": "将在本步骤后取消…",
-  "acp_worktrees.carry_message": "当前检出目录有未提交的更改。新工作树可以携带它们的副本启动，或从上次提交干净启动。无论如何，当前目录的更改都会保留。",
+  "acp_worktrees.carry_message": "当前工作目录有未提交的更改。新工作树可以携带这些更改的副本启动，或从上次提交干净启动。无论哪种方式，当前目录的更改都会保留。",
   "acp_worktrees.carry_title": "携带未提交的更改？",
   "acp_worktrees.chip_tooltip": "工作树 {branch} · {path}",
   "acp_worktrees.copy_changes": "复制更改",
   "acp_worktrees.dismiss": "关闭",
-  "acp_worktrees.in_checkout": "在当前检出目录中",
+  "acp_worktrees.in_checkout": "在当前工作目录中",
   "acp_worktrees.local": "本地",
   "acp_worktrees.made_on_first_message": "发送第一条消息时将自动创建工作树",
-  "acp_worktrees.on_branch": "位于 {branch}，与当前检出目录隔离",
+  "acp_worktrees.on_branch": "位于 {branch}，与当前工作目录隔离",
   "acp_worktrees.on_branch_setup": "位于 {branch}。初始化脚本在终端“{terminal}”中运行。",
   "acp_worktrees.run": "运行",
   "acp_worktrees.script_lines": "{count, plural, one {# 行} other {# 行（滚动以查看全部）。}}",
@@ -22,7 +22,7 @@
   "acp_worktrees.step_create": "创建工作树",
   "acp_worktrees.step_start_agent": "在其中启动智能体",
   "acp_worktrees.step_submodules": "检出子模块",
-  "acp_worktrees.work_in_checkout": "在当前检出目录中工作",
+  "acp_worktrees.work_in_checkout": "在当前工作目录中工作",
   "acp_worktrees.work_in_worktree": "在新建工作树中工作",
   "acp_worktrees.worktree": "工作树"
 }

@@ -8,7 +8,7 @@
   "acp_permissions.authenticating_with": "正在与 {name} 进行认证",
   "acp_permissions.cancelled": "已取消",
   "acp_permissions.choose_auth_method": "要使用 {name}，请选择一种认证方式：",
-  "acp_permissions.code_copied": "代码已复制",
+  "acp_permissions.code_copied": "验证码已复制",
   "acp_permissions.complete_in_browser": "请在你的网页浏览器中完成登录流程。",
   "acp_permissions.copy_code": "复制验证码",
   "acp_permissions.copy_link": "复制链接",

@@ -29,6 +29,6 @@
   "ide_editor_menu.resolve_in_corgi": "在 C.O.R.G.I. 中解决",
   "ide_editor_menu.send_agent_comments": "发送智能体批注",
   "ide_editor_menu.show_usages": "显示用法",
-  "ide_editor_menu.super_member": "父成员",
+  "ide_editor_menu.super_member": "父类成员",
   "ide_editor_menu.type_definition": "类型定义"
 }
