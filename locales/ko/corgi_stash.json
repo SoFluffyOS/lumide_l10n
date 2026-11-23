@@ -1,0 +1,22 @@
+{
+  "corgi_stash.apply": "적용",
+  "corgi_stash.apply_stash": "스태시 적용",
+  "corgi_stash.apply_tooltip": "선택한 스태시 적용",
+  "corgi_stash.changed_files": "{count, plural, other {변경된 파일 #개}}",
+  "corgi_stash.collapse": "{name} 접기",
+  "corgi_stash.drop": "삭제",
+  "corgi_stash.drop_message": "이 스태시를 영구적으로 삭제하시겠습니까?\n\n{message}",
+  "corgi_stash.drop_title": "스태시 삭제",
+  "corgi_stash.expand": "{name} 펼치기",
+  "corgi_stash.filter_hint": "스태시 필터링…",
+  "corgi_stash.load_files_failed": "스태시 파일을 불러오지 못했습니다: {error}",
+  "corgi_stash.no_file_changes": "이 스태시에 변경된 파일이 없습니다",
+  "corgi_stash.no_match": "일치하는 스태시가 없습니다",
+  "corgi_stash.none": "스태시된 변경 사항이 없습니다",
+  "corgi_stash.pop": "꺼내기(Pop)",
+  "corgi_stash.pop_message": "이 스태시를 적용하고 스태시 목록에서 영구적으로 제거하시겠습니까?",
+  "corgi_stash.pop_title": "스태시 꺼내기(Pop)",
+  "corgi_stash.pop_tooltip": "선택한 스태시 적용 후 제거",
+  "corgi_stash.refresh": "스태시 새로 고침",
+  "corgi_stash.select_to_preview": "파일을 미리 보려면 스태시를 선택하세요"
+}

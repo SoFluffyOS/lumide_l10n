@@ -1,0 +1,19 @@
+{
+  "core_setting_values.ai_completion_eager": "즉시 표시",
+  "core_setting_values.ai_completion_subtle": "간소화 표시",
+  "core_setting_values.git_hosting_custom": "사용자 지정",
+  "core_setting_values.inlay_hints_off": "끔",
+  "core_setting_values.inlay_hints_off_unless_pressed": "키를 누를 때만 켬",
+  "core_setting_values.inlay_hints_on": "켬",
+  "core_setting_values.inlay_hints_on_unless_pressed": "키를 누를 때만 끔",
+  "core_setting_values.structure_sort_kind": "종류",
+  "core_setting_values.structure_sort_name": "이름",
+  "core_setting_values.structure_sort_position": "위치",
+  "core_setting_values.vim_clipboard_internal": "내부 레지스터",
+  "core_setting_values.vim_clipboard_primary": "기본 선택 영역",
+  "core_setting_values.vim_clipboard_system": "시스템 클립보드",
+  "core_setting_values.vim_indicator_capsule_chip": "캡슐 칩",
+  "core_setting_values.vim_indicator_disabled": "비활성화",
+  "core_setting_values.vim_indicator_simple_text": "단순 텍스트",
+  "core_setting_values.vim_indicator_vim_string": "Vim 문자열"
+}

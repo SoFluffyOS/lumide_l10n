@@ -1,0 +1,17 @@
+{
+  "corgi_common.cancel": "취소",
+  "corgi_common.checkout": "체크아웃",
+  "corgi_common.collapse": "{name} 접기",
+  "corgi_common.copy_name": "이름 복사",
+  "corgi_common.copy_names": "이름 모두 복사",
+  "corgi_common.create": "생성",
+  "corgi_common.delete": "삭제",
+  "corgi_common.expand": "{name} 펼치기",
+  "corgi_common.list_view": "목록 보기",
+  "corgi_common.no_files": "파일 없음",
+  "corgi_common.ok": "확인",
+  "corgi_common.refresh": "새로 고침",
+  "corgi_common.remove": "제거",
+  "corgi_common.rename": "이름 바꾸기",
+  "corgi_common.tree_view": "트리 보기"
+}

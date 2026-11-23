@@ -1,0 +1,19 @@
+{
+  "core_ui_agent_comments.add_comment": "에이전트 댓글 추가",
+  "core_ui_agent_comments.comment_count": "{count, plural, other {댓글 #개}}",
+  "core_ui_agent_comments.delete_comment": "댓글 삭제",
+  "core_ui_agent_comments.edit_comment": "댓글 편집",
+  "core_ui_agent_comments.hide_comments": "댓글 숨기기",
+  "core_ui_agent_comments.hint": "에이전트가 여기에서 무엇을 변경할까요?",
+  "core_ui_agent_comments.line": "{line}번 줄",
+  "core_ui_agent_comments.lines": "{start}–{end}번 줄",
+  "core_ui_agent_comments.open_in": "{location}에서 열기",
+  "core_ui_agent_comments.remove_comment": "댓글 제거",
+  "core_ui_agent_comments.save": "저장",
+  "core_ui_agent_comments.save_for_host": "{count, plural, =1 {호스트에 저장} other {#개 호스트에 저장}}",
+  "core_ui_agent_comments.send": "{count, plural, =0 {보내기} =1 {보내기} other {#개 보내기}}",
+  "core_ui_agent_comments.send_to_agent": "{count, plural, =0 {에이전트에게 보내기} =1 {에이전트에게 보내기} other {댓글 #개를 에이전트에게 보내기}}",
+  "core_ui_agent_comments.show_comments": "댓글 표시",
+  "core_ui_agent_comments.waiting_for_agent": "· 에이전트 대기 중",
+  "core_ui_agent_comments.with_shortcut": "{action} ({shortcut})"
+}

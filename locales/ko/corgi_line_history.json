@@ -1,0 +1,9 @@
+{
+  "corgi_line_history.close": "닫기",
+  "corgi_line_history.git_failed": "Git에서 이 줄들의 기록을 읽을 수 없습니다: {reason}",
+  "corgi_line_history.no_commits": "아직 이 줄을 변경한 커밋이 없습니다.",
+  "corgi_line_history.not_committed": "이 줄들은 아직 커밋되지 않아 Git 기록이 없습니다.",
+  "corgi_line_history.not_in_repository": "이 파일은 Git 리포지토리에 속해 있지 않습니다.",
+  "corgi_line_history.open_commit": "커밋 열기",
+  "corgi_line_history.title": "{lines}의 기록"
+}

@@ -1,0 +1,10 @@
+{
+  "acp_problems.dismiss": "닫기",
+  "acp_problems.fix": "수정",
+  "acp_problems.fix_tooltip": "문제를 에이전트에게 보내 수정하기",
+  "acp_problems.gave_up": " · 자동 수정 {count}회 후 남음",
+  "acp_problems.hide_problems": "문제 숨기기",
+  "acp_problems.show_problems": "문제 표시",
+  "acp_problems.title": "{errors, plural, =0 {{warnings, plural, other {새 경고 #개}}} other {{warnings, plural, =0 {새 오류 {errors}개} other {새 오류 {errors}개, 경고 #개}}}}",
+  "acp_problems.tooltip": "마지막 턴에서 에이전트가 수정한 파일에 남은 문제"
+}

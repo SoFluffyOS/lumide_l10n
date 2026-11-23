@@ -1,0 +1,15 @@
+{
+  "ide_agent_comments.ask_agent": "에이전트에 물어보기",
+  "ide_agent_comments.command_category": "에이전트",
+  "ide_agent_comments.new_chat": "새 채팅",
+  "ide_agent_comments.next_command": "다음 에이전트 코멘트",
+  "ide_agent_comments.no_changes": "이 채팅에는 검토할 변경 사항이 없습니다.",
+  "ide_agent_comments.none": "에이전트 코멘트가 없습니다.",
+  "ide_agent_comments.none_add_one": "에이전트 코멘트가 없습니다. '에이전트 코멘트 추가'로 줄에 코멘트를 추가하세요.",
+  "ide_agent_comments.open_chat_to_review": "변경 사항을 검토하려면 에이전트 채팅을 여세요.",
+  "ide_agent_comments.pending_tooltip": "{count, plural, other {아직 전송하지 않은 에이전트 코멘트 #개. 클릭하여 검토하고 전송하세요.}}",
+  "ide_agent_comments.previous_command": "이전 에이전트 코멘트",
+  "ide_agent_comments.show_all_command": "에이전트 코멘트 표시…",
+  "ide_agent_comments.waiting_count": "{count} · 대기 중",
+  "ide_agent_comments.waiting_tooltip": "{count, plural, other {에이전트 채팅에서 에이전트 연결을 기다리는 코멘트 #개. 그전까지 편집하거나 제거할 수 있습니다. 클릭하여 목록을 보세요.}}"
+}

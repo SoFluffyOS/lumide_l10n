@@ -1,0 +1,23 @@
+{
+  "corgi_sync.fetch_complete": "페치 완료",
+  "corgi_sync.fetch_failed": "페치 실패",
+  "corgi_sync.fetching": "페치 중…",
+  "corgi_sync.force_push_complete": "강제 푸시 완료",
+  "corgi_sync.force_push_failed": "강제 푸시 실패",
+  "corgi_sync.force_push_message": "--force-with-lease를 사용하여 원격 브랜치를 로컬 커밋으로 덮어씁니다.\n\n이 브랜치에 혼자 작업하는 경우에만 안전합니다.",
+  "corgi_sync.force_push_title": "강제 푸시",
+  "corgi_sync.force_pushing": "강제 푸시 중…",
+  "corgi_sync.pull_complete": "풀 완료",
+  "corgi_sync.pull_failed": "풀 실패",
+  "corgi_sync.pull_rebase": "리베이스로 풀",
+  "corgi_sync.pull_rebase_complete": "리베이스로 풀 완료",
+  "corgi_sync.pull_rebase_failed": "리베이스로 풀 실패",
+  "corgi_sync.pull_rebase_message": "일반 git pull로 로컬 커밋과 업스트림 변경 사항을 통합할 수 없습니다.\n\ngit pull --rebase를 실행하여 원격 브랜치 위에 로컬 커밋을 다시 적용하시겠습니까?",
+  "corgi_sync.pull_rebase_title": "리베이스로 풀하시겠습니까?",
+  "corgi_sync.pulling": "풀 중…",
+  "corgi_sync.pulling_rebase": "리베이스로 풀 중…",
+  "corgi_sync.push_complete": "푸시 완료",
+  "corgi_sync.push_failed": "푸시 실패",
+  "corgi_sync.pushing": "푸시 중…",
+  "corgi_sync.refreshing": "새로 고치는 중…"
+}

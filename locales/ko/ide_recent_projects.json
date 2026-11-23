@@ -1,0 +1,8 @@
+{
+  "ide_recent_projects.dismiss": "닫기",
+  "ide_recent_projects.empty": "최근 프로젝트가 없습니다.",
+  "ide_recent_projects.new_window_failed": "새 창을 열지 못했습니다: {error}",
+  "ide_recent_projects.new_window_unsupported": "이 플랫폼에서는 새 창을 지원하지 않습니다.",
+  "ide_recent_projects.remove": "최근 목록에서 제거",
+  "ide_recent_projects.search_hint": "최근 프로젝트 검색..."
+}

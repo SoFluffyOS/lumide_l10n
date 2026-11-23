@@ -1,0 +1,12 @@
+{
+  "language.dont_ask_again": "다시 묻지 않기",
+  "language.header": "언어",
+  "language.install": "설치",
+  "language.install_failed": "{name} 언어 팩을 설치하지 못했습니다. {reason}",
+  "language.installed": "이제 Lumide가 {name}로 표시됩니다.",
+  "language.installing": "{name} 언어 팩 설치 중…",
+  "language.offer_message": "Lumide는 {name}을(를) 지원합니다. 언어 팩을 설치하시겠습니까?",
+  "language.offer_title": "{name} 언어 팩",
+  "language.system": "시스템",
+  "language.system_detail": "컴퓨터의 언어 설정 따르기"
+}

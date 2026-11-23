@@ -1,0 +1,13 @@
+{
+  "corgi_dates.days_ago": "{count, plural, other {#일 전}}",
+  "corgi_dates.hours_ago": "{count, plural, other {#시간 전}}",
+  "corgi_dates.just_now": "방금 전",
+  "corgi_dates.minutes_ago": "{count, plural, other {#분 전}}",
+  "corgi_dates.months_ago": "{count, plural, other {#개월 전}}",
+  "corgi_dates.short_days_ago": "{count}일 전",
+  "corgi_dates.short_hours_ago": "{count}시간 전",
+  "corgi_dates.short_minutes_ago": "{count}분 전",
+  "corgi_dates.weeks_ago": "{count, plural, other {#주 전}}",
+  "corgi_dates.years_ago": "{count, plural, other {#년 전}}",
+  "corgi_dates.yesterday": "어제"
+}

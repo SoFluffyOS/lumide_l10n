@@ -1,0 +1,8 @@
+{
+  "web_ide.failed_to_initialize": "초기화 실패: {error}",
+  "web_ide.join_title": "{host} 참여 — Lumide",
+  "web_ide.join_title_no_host": "참여 — Lumide",
+  "web_ide.loading_workspace": "작업 영역 불러오는 중",
+  "web_ide.workspace": "작업 영역",
+  "web_ide.you_left": "{host}에서 나갔습니다. {reason}"
+}

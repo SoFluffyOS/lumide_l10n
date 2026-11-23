@@ -1,0 +1,13 @@
+{
+  "remote_ssh.cannot_download": "{platform} 호스트용 서버를 다운로드할 수 없습니다: {error}",
+  "remote_ssh.cannot_reach": "{host}에 연결할 수 없습니다: {error}",
+  "remote_ssh.damaged": "다운로드한 {platform} 호스트용 서버 파일이 손상되었습니다. 다시 시도해 주세요.",
+  "remote_ssh.download_failed": "{asset} 다운로드 실패: HTTP {status}.",
+  "remote_ssh.forward_stopped": "재연결 후 {forward} 포워딩이 중지되었습니다: {reason}",
+  "remote_ssh.install_failed": "{host}에 서버를 설치하지 못했습니다: {error}",
+  "remote_ssh.no_local_bundle": "이 Lumide 빌드에는 {platform} 호스트용 서버({path})가 포함되어 있지 않습니다. 다른 플랫폼을 사용하려면 LUMIDE_SERVER_BUNDLES를 서버 번들 폴더로 지정하세요.",
+  "remote_ssh.no_release_server": "Lumide {version}에는 {platform} 호스트용 서버가 없습니다.",
+  "remote_ssh.no_release_server_yet": "Lumide {version}에는 아직 {platform} 호스트용 서버가 없습니다({uri}).",
+  "remote_ssh.unsupported_host": "{system} 호스트는 지원되지 않습니다.",
+  "remote_ssh.upload_timeout": "{minutes, plural, other {{host}에 서버를 업로드하는 데 #분 이상 걸렸습니다. 연결을 확인하고 다시 시도해 주세요.}}"
+}

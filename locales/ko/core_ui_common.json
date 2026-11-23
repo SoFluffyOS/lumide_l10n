@@ -1,0 +1,23 @@
+{
+  "core_ui_common.cancel": "취소",
+  "core_ui_common.clear": "지우기",
+  "core_ui_common.click_to_filter": "클릭하여 필터링",
+  "core_ui_common.close": "닫기",
+  "core_ui_common.copy": "복사",
+  "core_ui_common.cut": "잘라내기",
+  "core_ui_common.delete": "삭제",
+  "core_ui_common.dismiss": "닫기",
+  "core_ui_common.live_text": "라이브 텍스트",
+  "core_ui_common.load_failed_try_again": "불러오지 못했습니다. 다시 시도",
+  "core_ui_common.look_up": "찾아보기",
+  "core_ui_common.more": "더 보기",
+  "core_ui_common.notification_error": "오류",
+  "core_ui_common.notification_info": "정보",
+  "core_ui_common.notification_success": "성공",
+  "core_ui_common.notification_warning": "경고",
+  "core_ui_common.paste": "붙여넣기",
+  "core_ui_common.search_web": "웹 검색",
+  "core_ui_common.select_all": "모두 선택",
+  "core_ui_common.select_an_option": "옵션 선택",
+  "core_ui_common.share": "공유"
+}

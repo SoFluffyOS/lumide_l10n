@@ -1,0 +1,8 @@
+{
+  "core_ui_app_pane.custom": "사용자 지정",
+  "core_ui_app_pane.desktop": "데스크톱",
+  "core_ui_app_pane.fit": "맞춤",
+  "core_ui_app_pane.phone": "휴대폰",
+  "core_ui_app_pane.size": "크기: {size}",
+  "core_ui_app_pane.tablet": "태블릿"
+}

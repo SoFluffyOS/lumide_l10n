@@ -1,0 +1,19 @@
+{
+  "ide_analyzer.collapse_all": "모두 접기",
+  "ide_analyzer.collapse_file": "파일 접기",
+  "ide_analyzer.copy": "{scope, select, problem {문제 복사} file {파일 문제 복사} other {모든 문제 복사}}",
+  "ide_analyzer.errors": "오류",
+  "ide_analyzer.errors_only": "오류만",
+  "ide_analyzer.expand_all": "모두 펼치기",
+  "ide_analyzer.expand_file": "파일 펼치기",
+  "ide_analyzer.filter_hint": "문제 필터링...",
+  "ide_analyzer.go_to_line": "{line}번 줄로 이동",
+  "ide_analyzer.hints": "힌트",
+  "ide_analyzer.info": "정보",
+  "ide_analyzer.no_matching_problems": "일치하는 문제가 없습니다",
+  "ide_analyzer.no_problems": "문제 없음",
+  "ide_analyzer.outside_workspace": "작업 영역 외부",
+  "ide_analyzer.refresh": "새로 고침",
+  "ide_analyzer.show_problems": "문제 표시",
+  "ide_analyzer.warnings": "경고"
+}

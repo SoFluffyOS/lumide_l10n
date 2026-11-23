@@ -1,0 +1,22 @@
+{
+  "mobile_start.cancel": "취소",
+  "mobile_start.clone_repository": "리포지토리 복제…",
+  "mobile_start.clone_repository_detail": "HTTPS로 복제(필요 시 토큰 입력)",
+  "mobile_start.connect_ssh": "SSH 호스트에 연결…",
+  "mobile_start.connect_ssh_detail": "SSH로 연결할 수 있는 모든 컴퓨터에서 작업",
+  "mobile_start.copy_ssh_key": "{device, select, phone {이 휴대폰의 SSH 키 복사} other {이 태블릿의 SSH 키 복사}}",
+  "mobile_start.copy_ssh_key_detail": "호스트에서 비밀번호 없이 로그인하기 위해 사용",
+  "mobile_start.create": "생성",
+  "mobile_start.join_session": "세션 참여…",
+  "mobile_start.join_session_detail": "에이전트를 포함한 초대 링크 열기",
+  "mobile_start.name": "이름",
+  "mobile_start.new_project": "새 프로젝트…",
+  "mobile_start.new_project_title": "새 프로젝트",
+  "mobile_start.on_another_computer": "다른 컴퓨터에서",
+  "mobile_start.on_this_device": "{device, select, phone {이 휴대폰에서} other {이 태블릿에서}}",
+  "mobile_start.open_folder": "폴더 열기…",
+  "mobile_start.open_folder_detail": "{device, select, phone {이 휴대폰의 모든 위치} other {이 태블릿의 모든 위치}}",
+  "mobile_start.run_code": "코드 실행",
+  "mobile_start.run_code_in_termux": "Termux에서 코드 실행",
+  "mobile_start.ssh_key_copied": "이 휴대폰의 SSH 키를 복사했습니다. 비밀번호 없이 로그인하려면 호스트의 ~/.ssh/authorized_keys에 추가하세요."
+}

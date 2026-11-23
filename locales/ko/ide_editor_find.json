@@ -1,0 +1,15 @@
+{
+  "ide_editor_find.close": "닫기",
+  "ide_editor_find.find_hint": "찾기",
+  "ide_editor_find.match_case": "대소문자 구분",
+  "ide_editor_find.match_whole_word": "단어 단위로 일치",
+  "ide_editor_find.next_match": "다음 일치 항목",
+  "ide_editor_find.no_results": "결과 없음",
+  "ide_editor_find.previous_match": "이전 일치 항목",
+  "ide_editor_find.replace": "바꾸기",
+  "ide_editor_find.replace_all": "모두 바꾸기",
+  "ide_editor_find.replace_hint": "바꾸기",
+  "ide_editor_find.searching": "검색 중…",
+  "ide_editor_find.toggle_replace": "바꾸기 전환",
+  "ide_editor_find.use_regex": "정규식 사용"
+}

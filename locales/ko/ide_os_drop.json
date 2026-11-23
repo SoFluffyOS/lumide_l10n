@@ -1,0 +1,23 @@
+{
+  "ide_os_drop.add_to_workspace_detail": "파일은 편집기에서 열립니다. 대신 폴더를 열려면 상단 막대에 놓거나 {modifier} 키를 누르세요",
+  "ide_os_drop.add_to_workspace_title": "작업 영역에 추가",
+  "ide_os_drop.copied": "{count, plural, other {파일 #개를 {folder}에 복사했습니다.}}",
+  "ide_os_drop.copy_failed": "{folder}에 파일을 복사하지 못했습니다: {error}",
+  "ide_os_drop.copy_into_detail": "파일은 여기에 복사되며 폴더는 작업 영역으로 열립니다",
+  "ide_os_drop.copy_into_title": "{folder}에 복사",
+  "ide_os_drop.file_outside": "{name}은(는) {workspace, select, shared {공유 작업 영역} other {원격 작업 영역}}에 속하지 않아 여기서 열 수 없습니다.",
+  "ide_os_drop.files_outside": "파일 {count}개가 {workspace, select, shared {공유 작업 영역} other {원격 작업 영역}}에 속하지 않아 여기서 열 수 없습니다.",
+  "ide_os_drop.guest_folders_refused": "공유 작업 영역에는 폴더를 추가할 수 없습니다.",
+  "ide_os_drop.open_detail": "폴더는 작업 영역으로, 파일은 편집기에서 열립니다",
+  "ide_os_drop.open_folder_detail": "폴더는 현재 작업 영역을 대체하고, 파일은 편집기에서 열립니다",
+  "ide_os_drop.open_folder_title": "폴더 열기",
+  "ide_os_drop.open_in_editor_title": "편집기에서 열기",
+  "ide_os_drop.open_title": "열기",
+  "ide_os_drop.open_zone": "폴더를 대신 열려면 여기에 놓으세요",
+  "ide_os_drop.remote_files_only": "원격 폴더 내의 파일만 열 수 있습니다",
+  "ide_os_drop.remote_folders_refused": "이 컴퓨터의 폴더는 원격 작업 영역에 추가할 수 없습니다.",
+  "ide_os_drop.replace": "바꾸기",
+  "ide_os_drop.replace_message": "{folder}에 이미 {names}이(가) 있습니다. 복사하면 기존 파일을 덮어씁니다.",
+  "ide_os_drop.replace_title": "{count, plural, =1 {{name}을(를) 바꾸시겠습니까?} other {파일 #개를 바꾸시겠습니까?}}",
+  "ide_os_drop.shared_files_only": "공유 폴더 내의 파일만 열 수 있습니다"
+}

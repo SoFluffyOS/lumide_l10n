@@ -1,0 +1,19 @@
+{
+  "ide_themes.active": "활성",
+  "ide_themes.apply": "적용",
+  "ide_themes.built_in": "기본 제공",
+  "ide_themes.cancel": "취소",
+  "ide_themes.change_color_theme_command": "색 테마 변경",
+  "ide_themes.change_icon_theme_command": "아이콘 테마 변경",
+  "ide_themes.change_theme_tooltip": "테마 미리 보기 및 변경",
+  "ide_themes.dark_themes": "다크 테마",
+  "ide_themes.default_icons": "기본값 (Lucide 아이콘)",
+  "ide_themes.default_theme": "기본값",
+  "ide_themes.light_themes": "라이트 테마",
+  "ide_themes.picker_subtitle": "구문 강조를 미리 보고 테마를 선택하세요.",
+  "ide_themes.select_color_theme": "색 테마 선택",
+  "ide_themes.select_icon_theme": "아이콘 테마 선택",
+  "ide_themes.type_dark": "다크",
+  "ide_themes.type_high_contrast": "고대비",
+  "ide_themes.type_light": "라이트"
+}

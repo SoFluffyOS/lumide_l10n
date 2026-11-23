@@ -1,0 +1,15 @@
+{
+  "ide_editor_core.close": "닫기",
+  "ide_editor_core.code_actions": "{count, plural, other {코드 작업, 항목 #개}}",
+  "ide_editor_core.copy_diagnostics": "진단 복사",
+  "ide_editor_core.diff_popup": "Diff 팝업",
+  "ide_editor_core.documentation": "문서",
+  "ide_editor_core.function_signature": "함수 시그니처: {signature}",
+  "ide_editor_core.go_to_definition": "정의로 이동",
+  "ide_editor_core.invalid_regular_expression": "올바르지 않은 정규식입니다.",
+  "ide_editor_core.jump_to_line": "{line}번 줄로 이동 {arrow}",
+  "ide_editor_core.revert": "되돌리기",
+  "ide_editor_core.search_failed": "검색에 실패했습니다.",
+  "ide_editor_core.search_timed_out": "검색 시간이 초과되었습니다.",
+  "ide_editor_core.type_hierarchy_entry": "{name}, {fileName}, {total}개 중 {position}번째"
+}

@@ -1,0 +1,12 @@
+{
+  "ide_ai_exclusion.add": "추가",
+  "ide_ai_exclusion.always_kept": "항상 AI에서 제외됨: {patterns}",
+  "ide_ai_exclusion.done": "완료",
+  "ide_ai_exclusion.explanation": "{scope} 설정에서 gitignore 패턴으로 지정합니다. !pattern으로 파일을 허용할 수 있으며, 작업 영역 폴더의 .aiignore 파일도 적용됩니다. 자체 도구로 파일을 읽는 에이전트에는 별도 규칙이 필요합니다.",
+  "ide_ai_exclusion.kept": "AI에서 제외됨",
+  "ide_ai_exclusion.may_read": "AI 읽기 허용됨",
+  "ide_ai_exclusion.no_patterns": "아직 추가된 패턴이 없습니다.",
+  "ide_ai_exclusion.pattern_hint": "config/local.json  또는  !.env.example",
+  "ide_ai_exclusion.test_hint": "경로 테스트: config/prod/.env",
+  "ide_ai_exclusion.title": "AI에서 제외된 파일"
+}

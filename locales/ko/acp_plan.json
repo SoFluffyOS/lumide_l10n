@@ -1,0 +1,13 @@
+{
+  "acp_plan.copy_plan": "계획 복사",
+  "acp_plan.done_count": "{done} / {total} 완료",
+  "acp_plan.high_priority": "높음",
+  "acp_plan.kept_planning": "계속 계획함",
+  "acp_plan.open_plan": "계획 열기",
+  "acp_plan.plan": "계획",
+  "acp_plan.reply_or_comment": "계획을 수정하려면 아래에 답변하거나, 열어서 댓글을 남기세요.",
+  "acp_plan.reply_to_change": "계획을 수정하려면 아래에 답변하세요.",
+  "acp_plan.show_all": "모두 보기",
+  "acp_plan.show_less": "간략히 보기",
+  "acp_plan.work_plan": "작업 계획"
+}

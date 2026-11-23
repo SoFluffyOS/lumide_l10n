@@ -1,0 +1,12 @@
+{
+  "ide_todos.collapse_all": "모두 접기",
+  "ide_todos.filter_hint": "TODO 필터링...",
+  "ide_todos.go_to_line": "{line}번째 줄로 이동",
+  "ide_todos.none_in_workspace": "이 작업 영역에 TODO가 없습니다",
+  "ide_todos.none_match": "일치하는 TODO가 없습니다",
+  "ide_todos.refresh": "새로 고침",
+  "ide_todos.showing_first": "처음 {count}개의 TODO를 표시하고 있습니다",
+  "ide_todos.tags": "태그",
+  "ide_todos.title": "TODO",
+  "ide_todos.title_count": "TODO · {count}"
+}

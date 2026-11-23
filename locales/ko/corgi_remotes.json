@@ -1,0 +1,18 @@
+{
+  "corgi_remotes.add_failed": "원격 추가 실패",
+  "corgi_remotes.add_remote": "원격 추가…",
+  "corgi_remotes.copy_url": "URL 복사",
+  "corgi_remotes.edit": "편집…",
+  "corgi_remotes.edit_failed": "원격 편집 실패",
+  "corgi_remotes.fetch_all": "모두 페치",
+  "corgi_remotes.fetch_failed": "원격 페치 실패",
+  "corgi_remotes.fetch_remote": "''{name}'' 페치",
+  "corgi_remotes.fetch_remote_keys": "''{name}'' 페치 ({keys})",
+  "corgi_remotes.fetched": "{name} 페치 완료",
+  "corgi_remotes.fetching": "{name} 페치 중…",
+  "corgi_remotes.push_all_tags": "''{name}''(으)로 모든 태그 푸시",
+  "corgi_remotes.remove": "제거…",
+  "corgi_remotes.remove_failed": "원격 제거 실패",
+  "corgi_remotes.remove_message": "원격 ''{name}'' 및 해당 원격 추적 브랜치를 제거하시겠습니까?",
+  "corgi_remotes.remove_title": "원격 제거"
+}

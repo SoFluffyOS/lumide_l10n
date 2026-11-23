@@ -1,0 +1,23 @@
+{
+  "ide_quick_search.commands_hint": "명령 입력...",
+  "ide_quick_search.dismiss": "닫기",
+  "ide_quick_search.document_symbols_hint": "문서 기호 검색...",
+  "ide_quick_search.files_hint": "파일 이름으로 검색...",
+  "ide_quick_search.hide_gitignored": "Gitignore된 파일 숨기기",
+  "ide_quick_search.mode_commands": ">명령",
+  "ide_quick_search.mode_files": "파일",
+  "ide_quick_search.mode_symbols": "@기호",
+  "ide_quick_search.mode_workspace": "#작업 영역",
+  "ide_quick_search.navigate_here": "여기로 이동 (검색창 유지)",
+  "ide_quick_search.no_file_language_server": "이 파일 형식에 실행 중인 언어 서버가 없습니다.",
+  "ide_quick_search.no_results": "결과를 찾을 수 없습니다",
+  "ide_quick_search.no_workspace_language_server": "이 작업 영역에 실행 중인 언어 서버가 없습니다.",
+  "ide_quick_search.only_files_in": "{folder} 내 파일만",
+  "ide_quick_search.open_file_first": "문서 기호를 검색하려면 먼저 파일을 여세요.",
+  "ide_quick_search.open_in_editor": "편집기에서 열기 (검색창 유지)",
+  "ide_quick_search.open_without_closing": "닫지 않고 열기",
+  "ide_quick_search.recent_files": "최근 파일",
+  "ide_quick_search.show_gitignored": "Gitignore된 파일 표시",
+  "ide_quick_search.type_prefix": "입력: ",
+  "ide_quick_search.workspace_symbols_hint": "작업 영역 기호 검색..."
+}

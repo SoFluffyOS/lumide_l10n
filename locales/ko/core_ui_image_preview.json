@@ -1,0 +1,10 @@
+{
+  "core_ui_image_preview.copy_file_path": "파일 경로 복사",
+  "core_ui_image_preview.hide_checkerboard": "체크무늬 배경 숨기기",
+  "core_ui_image_preview.load_failed": "이미지를 불러올 수 없습니다",
+  "core_ui_image_preview.open_in_default_viewer": "기본 뷰어에서 열기",
+  "core_ui_image_preview.reset_zoom": "배율 재설정",
+  "core_ui_image_preview.show_checkerboard": "체크무늬 배경 표시",
+  "core_ui_image_preview.zoom_in": "확대",
+  "core_ui_image_preview.zoom_out": "축소"
+}

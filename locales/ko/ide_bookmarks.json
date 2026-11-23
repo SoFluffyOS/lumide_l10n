@@ -1,0 +1,23 @@
+{
+  "ide_bookmarks.add_bookmark": "북마크 추가",
+  "ide_bookmarks.bookmark": "북마크",
+  "ide_bookmarks.cancel": "취소",
+  "ide_bookmarks.empty": "아직 북마크가 없습니다",
+  "ide_bookmarks.filter_hint": "북마크 필터링...",
+  "ide_bookmarks.go_to_line": "{line}번 줄로 이동",
+  "ide_bookmarks.line": "{line}번 줄",
+  "ide_bookmarks.name_bookmark": "북마크 이름 지정…",
+  "ide_bookmarks.name_label": "이름",
+  "ide_bookmarks.name_title": "북마크 이름 지정",
+  "ide_bookmarks.no_match": "일치하는 북마크가 없습니다",
+  "ide_bookmarks.remove": "제거",
+  "ide_bookmarks.remove_all": "모두 제거",
+  "ide_bookmarks.remove_all_message": "{count, plural, other {이 작업 영역의 북마크 #개를 모두 제거합니다.}}",
+  "ide_bookmarks.remove_all_title": "모든 북마크를 제거하시겠습니까?",
+  "ide_bookmarks.remove_bookmark": "북마크 제거",
+  "ide_bookmarks.rename": "이름 바꾸기…",
+  "ide_bookmarks.rename_bookmark": "북마크 이름 바꾸기…",
+  "ide_bookmarks.save": "저장",
+  "ide_bookmarks.title": "북마크",
+  "ide_bookmarks.title_count": "북마크 · {count}"
+}
