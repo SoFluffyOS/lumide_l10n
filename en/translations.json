@@ -1,4 +1,5 @@
 {
+  "translations.add": "Add",
   "translations.add_language": "Add Language…",
   "translations.add_language_exists": "{tag} is already in this project",
   "translations.add_language_invalid": "''{tag}'' isn't a tag like ja, pt-BR or zh-Hans",
@@ -45,14 +46,19 @@
   "translations.command_category": "Translations",
   "translations.conflict_note": "Changed on disk too: save again to keep yours, or press esc to take the file's",
   "translations.conflicts": "{count, plural, one {# string changed on disk too and wasn't saved} other {# strings changed on disk too and weren't saved}}",
-  "translations.copy_english": "Copy the English into the Field",
+  "translations.copy_english": "Copy English to Field",
   "translations.copy_into_field": "Copy into the Field",
   "translations.copy_key": "Copy Key",
+  "translations.copy_keys": "Copy Keys",
+  "translations.copy_path": "Copy Path",
   "translations.delete": "Delete",
   "translations.delete_key": "Delete Key…",
   "translations.delete_key_message": "It goes from the English and every language.",
   "translations.delete_key_title": "Delete {key}?",
   "translations.delete_key_used": "{count, plural, one {Code still uses {key} in # place. Delete it anyway?} other {Code still uses {key} in # places. Delete it anyway?}}",
+  "translations.delete_unused": "Delete Unused Keys…",
+  "translations.delete_unused_message": "No code uses them. They go from the English and every language.",
+  "translations.delete_unused_title": "{count, plural, one {Delete # unused key?} other {Delete # unused keys?}}",
   "translations.details": "Details",
   "translations.download_changes": "Download Changes",
   "translations.drafts_kept": "Your edits stay in this browser until you download them.",
@@ -98,6 +104,7 @@
   "@translations.filter_unused": {
     "description": "Keys no code uses"
   },
+  "translations.find_usages_again": "Find Usages Again",
   "translations.first_hint": "Translate each sentence. Gray boxes are filled in by the app; keep them. Enter saves and goes to the next one.",
   "translations.fix": "Fix",
   "@translations.fix": {
@@ -105,6 +112,7 @@
   },
   "translations.fix_with_agent": "Fix with Agent",
   "translations.for_developers": "For developers",
+  "translations.found_in": "Found in {language}",
   "translations.from": "from",
   "@translations.from": {
     "description": "Between the language translated and the one read while translating: 日本語 from English"
@@ -121,7 +129,6 @@
   "translations.issue_not_in_template": "This key isn't in the template ({template})",
   "translations.issue_placeholder_added": "Not in the template ({template}): {names}",
   "translations.issue_placeholder_missing": "Keep {names} in the sentence",
-  "translations.issue_placeholder_without_metadata": "No @key placeholders entry for {names}",
   "translations.issue_plural_form_missing": "Add the sentence for {forms}",
   "translations.issue_same_as_template": "Same as the template ({template})",
   "translations.issue_space_at_edges": "Spaces at the start or end differ from the English",
@@ -129,6 +136,7 @@
   "translations.issue_too_long": "Much longer than the template ({template}): {length} characters",
   "translations.key_column": "Key",
   "translations.key_exists": "{key} already exists",
+  "translations.key_invalid": "''{key}'' isn't a key this project can use",
   "translations.key_not_found": "No translation key at the cursor",
   "translations.language_percent": "{percent}%",
   "@translations.language_percent": {
@@ -142,6 +150,9 @@
   "translations.mark_same": "Same on Purpose",
   "translations.missing_forms": "{count, plural, one {# form missing} other {# forms missing}}",
   "translations.new_key": "New key",
+  "translations.new_string_in": "New String in {area}…",
+  "translations.new_string_key": "Its key, such as checkoutTitle",
+  "translations.new_string_title": "New String",
   "translations.no_languages": "No languages yet. Add one to start translating.",
   "translations.no_project": "Open a Flutter app with l10n.yaml, or a lumide_l10n checkout.",
   "translations.not_saved_issues": "{count, plural, one {# string has an error and wasn't saved} other {# strings have errors and weren't saved}}",
@@ -149,7 +160,15 @@
   "translations.nothing_found": "No strings match.",
   "translations.nothing_to_do": "{language} is done 🦊",
   "translations.open_command": "Open Translations",
+  "translations.open_file": "Open {file}",
+  "@translations.open_file": {
+    "description": "Opens a translation file in the editor: Open app_vi.arb"
+  },
   "translations.open_folder": "Open Folder…",
+  "translations.open_in_editor": "Open in Editor",
+  "@translations.open_in_editor": {
+    "description": "Opens the translation file in the editor, at the key"
+  },
   "translations.open_zip": "Open Zip…",
   "translations.other_languages": "Other languages",
   "translations.outdated_note": "The English changed since this was translated",
@@ -173,7 +192,16 @@
   "translations.saving": "Saving…",
   "translations.search_hint": "Search…",
   "translations.show_all": "Show All",
+  "translations.show_filter": "Show",
   "translations.show_sidebar": "Show Sidebar",
+  "translations.status_draft": "Draft: needs a review",
+  "translations.status_issue": "Issue",
+  "translations.status_outdated": "Outdated: the English changed since",
+  "translations.status_to_do": "To do",
+  "@translations.status_to_do": {
+    "description": "A status dot's tooltip: not translated yet"
+  },
+  "translations.translate_language": "Translate {language}",
   "translations.translate_with_agent": "Translate with an Agent…",
   "translations.used_in": "Used in"
 }
