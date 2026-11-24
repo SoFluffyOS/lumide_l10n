@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "Theme Mode",
   "setting.theme.mode.description": "Theme mode: \"system\", \"light\", or \"dark\".",
   "setting.theme.reduce_motion.title": "Reduce Motion",
-  "setting.theme.reduce_motion.description": "Whether the IDE replaces movement with gentle fades: \"system\" follows the operating system, \"on\" or \"off\" overrides it."
+  "setting.theme.reduce_motion.description": "Whether the IDE replaces movement with gentle fades: \"system\" follows the operating system, \"on\" or \"off\" overrides it.",
+  "setting.translations.state_in_files.title": "Keep Review State in Translation Files",
+  "setting.translations.state_in_files.description": "On, outdated and draft marks are saved as @key notes (source_text, x-state) in translation files and shared through Git. Off, they stay on this computer."
 }

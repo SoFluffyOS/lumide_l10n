@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "顶部",
   "ide_settings_editor.spelling": "拼写",
   "ide_settings_editor.spelling_description": "注释、字符串和声明名称中的拼写错误。添加的单词将存入你的词典或工作区词典（.sofluffy/lumide/dictionary.txt）。",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": ".vimrc 或 init.vim 的路径…",
   "ide_settings_editor.vim_mappings": "按键映射",
   "ide_settings_editor.vim_search": "搜索"

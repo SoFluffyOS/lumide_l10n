@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "テーマモード",
   "setting.theme.mode.description": "テーマモード: \"system\"、\"light\"、または \"dark\"。",
   "setting.theme.reduce_motion.title": "視差効果を減らす",
-  "setting.theme.reduce_motion.description": "アニメーションを穏やかなフェードに置き換えるかどうか: \"system\" は OS に従い、\"on\" または \"off\" で上書きします。"
+  "setting.theme.reduce_motion.description": "アニメーションを穏やかなフェードに置き換えるかどうか: \"system\" は OS に従い、\"on\" または \"off\" で上書きします。",
+  "setting.translations.state_in_files.title": "",
+  "setting.translations.state_in_files.description": ""
 }

@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "Вверху",
   "ide_settings_editor.spelling": "Правописание",
   "ide_settings_editor.spelling_description": "Опечатки в комментариях, строках и именах объявлений. Добавленные слова сохраняются в ваш словарь или в словарь рабочей области (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": "Путь к .vimrc или init.vim…",
   "ide_settings_editor.vim_mappings": "Назначения клавиш",
   "ide_settings_editor.vim_search": "Поиск"

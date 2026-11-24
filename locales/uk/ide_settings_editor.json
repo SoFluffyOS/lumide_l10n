@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "Зверху",
   "ide_settings_editor.spelling": "Правопис",
   "ide_settings_editor.spelling_description": "Слова з помилками в коментарях, рядках та оголошених іменах. Додані слова зберігаються у вашому словнику або словнику робочої області (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": "Шлях до .vimrc або init.vim…",
   "ide_settings_editor.vim_mappings": "Прив'язки клавіш",
   "ide_settings_editor.vim_search": "Пошук"

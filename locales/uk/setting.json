@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "Режим теми",
   "setting.theme.mode.description": "Режим теми: «system», «light» або «dark».",
   "setting.theme.reduce_motion.title": "Зменшення руху",
-  "setting.theme.reduce_motion.description": "Чи замінювати анімації руху плавним згасанням: «system» відповідає ОС, «on» або «off» перевизначають це."
+  "setting.theme.reduce_motion.description": "Чи замінювати анімації руху плавним згасанням: «system» відповідає ОС, «on» або «off» перевизначають це.",
+  "setting.translations.state_in_files.title": "",
+  "setting.translations.state_in_files.description": ""
 }

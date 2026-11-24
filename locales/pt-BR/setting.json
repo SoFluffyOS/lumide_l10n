@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "Modo do tema",
   "setting.theme.mode.description": "Modo do tema: \"system\", \"light\" ou \"dark\".",
   "setting.theme.reduce_motion.title": "Reduzir movimento",
-  "setting.theme.reduce_motion.description": "Define se a IDE substitui movimentos por transições suaves: \"system\" segue o sistema operacional, \"on\" ou \"off\" substitui."
+  "setting.theme.reduce_motion.description": "Define se a IDE substitui movimentos por transições suaves: \"system\" segue o sistema operacional, \"on\" ou \"off\" substitui.",
+  "setting.translations.state_in_files.title": "",
+  "setting.translations.state_in_files.description": ""
 }

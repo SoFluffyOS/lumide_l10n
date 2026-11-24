@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "上部",
   "ide_settings_editor.spelling": "スペルチェック",
   "ide_settings_editor.spelling_description": "コメント、文字列、宣言名のスペルミスを検出します。追加した単語はユーザー辞書またはワークスペース辞書（.sofluffy/lumide/dictionary.txt）に保存されます。",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": ".vimrc または init.vim のパス…",
   "ide_settings_editor.vim_mappings": "マッピング",
   "ide_settings_editor.vim_search": "検索"

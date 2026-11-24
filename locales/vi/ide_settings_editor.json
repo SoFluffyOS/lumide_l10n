@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "Đầu danh sách",
   "ide_settings_editor.spelling": "Chính tả",
   "ide_settings_editor.spelling_description": "Các từ viết sai chính tả trong chú thích, chuỗi và tên khai báo. Từ mới thêm sẽ lưu vào từ điển cá nhân hoặc của không gian làm việc (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": "Đường dẫn đến .vimrc hoặc init.vim...",
   "ide_settings_editor.vim_mappings": "Ánh xạ phím",
   "ide_settings_editor.vim_search": "Tìm kiếm"

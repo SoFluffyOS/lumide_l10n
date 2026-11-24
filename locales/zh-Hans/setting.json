@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "主题模式",
   "setting.theme.mode.description": "主题模式：\"system\"、\"light\" 或 \"dark\"。",
   "setting.theme.reduce_motion.title": "减弱动态效果",
-  "setting.theme.reduce_motion.description": "IDE 是否以柔和淡入淡出替代位移动画：\"system\" 跟随操作系统，\"on\" 或 \"off\" 手动覆盖。"
+  "setting.theme.reduce_motion.description": "IDE 是否以柔和淡入淡出替代位移动画：\"system\" 跟随操作系统，\"on\" 或 \"off\" 手动覆盖。",
+  "setting.translations.state_in_files.title": "",
+  "setting.translations.state_in_files.description": ""
 }

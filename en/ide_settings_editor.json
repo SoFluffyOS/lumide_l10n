@@ -86,6 +86,10 @@
     "description": "Settings section header"
   },
   "ide_settings_editor.spelling_description": "Words spelt wrong in comments, strings and declared names. Added words go to your dictionary or the workspace's (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.translations": "Translations",
+  "@ide_settings_editor.translations": {
+    "description": "Settings section header"
+  },
   "ide_settings_editor.vim_config_hint": "Path to .vimrc or init.vim...",
   "ide_settings_editor.vim_mappings": "Mappings",
   "@ide_settings_editor.vim_mappings": {

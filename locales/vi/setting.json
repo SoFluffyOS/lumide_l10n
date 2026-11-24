@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "Chế độ chủ đề",
   "setting.theme.mode.description": "Chế độ chủ đề: \"system\", \"light\" hoặc \"dark\".",
   "setting.theme.reduce_motion.title": "Giảm chuyển động",
-  "setting.theme.reduce_motion.description": "Thay thế chuyển động bằng hiệu ứng mờ nhẹ: \"system\" theo hệ điều hành, \"on\" hoặc \"off\" để ghi đè."
+  "setting.theme.reduce_motion.description": "Thay thế chuyển động bằng hiệu ứng mờ nhẹ: \"system\" theo hệ điều hành, \"on\" hoặc \"off\" để ghi đè.",
+  "setting.translations.state_in_files.title": "",
+  "setting.translations.state_in_files.description": ""
 }

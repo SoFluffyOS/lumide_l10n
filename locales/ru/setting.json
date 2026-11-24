@@ -380,5 +380,7 @@
   "setting.theme.mode.title": "Режим темы",
   "setting.theme.mode.description": "Режим темы: \"system\", \"light\" или \"dark\".",
   "setting.theme.reduce_motion.title": "Уменьшение движения",
-  "setting.theme.reduce_motion.description": "Заменять ли анимации движения плавным затуханием: \"system\" следует настройке системы, \"on\" или \"off\" переопределяют её."
+  "setting.theme.reduce_motion.description": "Заменять ли анимации движения плавным затуханием: \"system\" следует настройке системы, \"on\" или \"off\" переопределяют её.",
+  "setting.translations.state_in_files.title": "",
+  "setting.translations.state_in_files.description": ""
 }

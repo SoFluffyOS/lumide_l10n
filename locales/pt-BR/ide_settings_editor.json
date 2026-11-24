@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "Topo",
   "ide_settings_editor.spelling": "Ortografia",
   "ide_settings_editor.spelling_description": "Palavras com erro ortográfico em comentários, strings e nomes declarados. Palavras adicionadas vão para seu dicionário ou para o do workspace (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": "Caminho para .vimrc ou init.vim...",
   "ide_settings_editor.vim_mappings": "Mapeamentos",
   "ide_settings_editor.vim_search": "Pesquisa"

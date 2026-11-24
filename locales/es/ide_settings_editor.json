@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "Arriba",
   "ide_settings_editor.spelling": "Ortografía",
   "ide_settings_editor.spelling_description": "Palabras mal escritas en comentarios, cadenas y nombres declarados. Las palabras añadidas van a tu diccionario o al del espacio de trabajo (.sofluffy/lumide/dictionary.txt).",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": "Ruta a .vimrc o init.vim...",
   "ide_settings_editor.vim_mappings": "Asignaciones",
   "ide_settings_editor.vim_search": "Búsqueda"

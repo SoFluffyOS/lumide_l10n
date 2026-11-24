@@ -26,6 +26,7 @@
   "ide_settings_editor.snippets_top": "위쪽",
   "ide_settings_editor.spelling": "맞춤법",
   "ide_settings_editor.spelling_description": "주석, 문자열 및 선언된 이름의 오타를 검사합니다. 추가한 단어는 사용자 사전 또는 작업 영역 사전(.sofluffy/lumide/dictionary.txt)에 저장됩니다.",
+  "ide_settings_editor.translations": "",
   "ide_settings_editor.vim_config_hint": ".vimrc 또는 init.vim 경로...",
   "ide_settings_editor.vim_mappings": "매핑",
   "ide_settings_editor.vim_search": "검색"
