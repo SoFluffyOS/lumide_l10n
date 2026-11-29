@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "检查更新…",
   "ide_menu.close_branch": "关闭分支窗格",
   "ide_menu.close_tab": "关闭标签页",
+  "ide_menu.close_window": "",
   "ide_menu.code": "代码",
   "ide_menu.comment_with_block_comment": "使用块注释",
   "ide_menu.comment_with_line_comment": "使用行注释",

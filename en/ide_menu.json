@@ -25,6 +25,7 @@
     "description": "O.W.L. menu: closes a branch of frames on the board (not a Git branch)"
   },
   "ide_menu.close_tab": "Close Tab",
+  "ide_menu.close_window": "Close Window",
   "ide_menu.code": "Code",
   "@ide_menu.code": {
     "description": "Menu bar: the Code menu (verb-less noun, source code)"

@@ -1,5 +1,8 @@
 {
   "desktop_app.cancel": "Hủy",
+  "desktop_app.close_pinned_message": "",
+  "desktop_app.close_pinned_title": "",
+  "desktop_app.close_window": "",
   "desktop_app.closing": "Đang đóng…",
   "desktop_app.exit": "Thoát",
   "desktop_app.exit_confirm": "Bạn có chắc muốn thoát không?",
@@ -7,6 +10,7 @@
   "desktop_app.exit_title": "Thoát Lumide?",
   "desktop_app.exiting_title": "Đang thoát Lumide",
   "desktop_app.failed_to_initialize": "Khởi tạo thất bại: {error}",
+  "desktop_app.keep_running": "",
   "desktop_app.loading_workspace": "Đang tải không gian làm việc",
   "desktop_app.prepare_exit_failed": "Không thể chuẩn bị đóng không gian làm việc. Đã hủy thao tác thoát.",
   "desktop_app.quit_now": "Thoát ngay",
@@ -16,5 +20,6 @@
   "desktop_app.save_state_failed": "Không thể lưu trạng thái ứng dụng. Đã hủy thao tác thoát.",
   "desktop_app.skip_and_load_defaults": "Bỏ qua và tải mặc định",
   "desktop_app.startup_slow": "Quá trình khởi động đang mất nhiều thời gian hơn dự kiến.",
-  "desktop_app.waiting_for_plugins": "Đang chờ các plugin hoàn tất…"
+  "desktop_app.waiting_for_plugins": "Đang chờ các plugin hoàn tất…",
+  "desktop_app.window_stays_open": ""
 }

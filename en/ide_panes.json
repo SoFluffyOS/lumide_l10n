@@ -113,6 +113,14 @@
   "ide_panes.move_tabs_left": "Move Tabs Left",
   "ide_panes.move_tabs_right": "Move Tabs Right",
   "ide_panes.move_tabs_top": "Move Tabs Top",
+  "ide_panes.move_to_new_window": "Move to New Window",
+  "@ide_panes.move_to_new_window": {
+    "description": "Tab context menu: pops the tab out into a window of its own (macOS)"
+  },
+  "ide_panes.move_to_workspace": "Move to Workspace",
+  "@ide_panes.move_to_workspace": {
+    "description": "Tab context menu in a pop-out window: puts the tab back in the workspace window"
+  },
   "ide_panes.new_chat": "New Chat",
   "ide_panes.new_chat_with": "New Chat with {agent}",
   "@ide_panes.new_chat_with": {

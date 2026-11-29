@@ -9,6 +9,7 @@
   "core_ui_diff.enable_soft_wrap": "Activar ajuste de línea",
   "core_ui_diff.expand_all": "Expandir todo",
   "core_ui_diff.file_count": "{count, plural, one {# archivo} other {# archivos}}",
+  "core_ui_diff.go_to_file": "",
   "core_ui_diff.hidden_lines": "{count, plural, one {# línea oculta} other {# líneas ocultas}}",
   "core_ui_diff.hide_files": "Ocultar archivos",
   "core_ui_diff.lines": "Líneas {start}–{end}",

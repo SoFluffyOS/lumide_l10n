@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "Mover pestañas a la izquierda",
   "ide_panes.move_tabs_right": "Mover pestañas a la derecha",
   "ide_panes.move_tabs_top": "Mover pestañas arriba",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "Nuevo chat",
   "ide_panes.new_chat_with": "Nuevo chat con {agent}",
   "ide_panes.new_file": "Nuevo archivo",

@@ -9,6 +9,7 @@
   "core_ui_diff.enable_soft_wrap": "Включить перенос строк",
   "core_ui_diff.expand_all": "Развернуть всё",
   "core_ui_diff.file_count": "{count, plural, one {# файл} few {# файла} many {# файлов} other {# файла}}",
+  "core_ui_diff.go_to_file": "",
   "core_ui_diff.hidden_lines": "{count, plural, one {Скрыта # строка} few {Скрыты # строки} many {Скрыто # строк} other {Скрыто # строки}}",
   "core_ui_diff.hide_files": "Скрыть файлы",
   "core_ui_diff.lines": "Строки {start}–{end}",

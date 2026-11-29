@@ -7,6 +7,5 @@
   "language.installing": "{name} 言語パックをインストール中…",
   "language.offer_message": "Lumide は {name} に対応しています。言語パックをインストールしますか？",
   "language.offer_title": "{name} 言語パック",
-  "language.system": "システム",
-  "language.system_detail": "コンピューターの言語設定に従います"
+  "language.system": "システム"
 }

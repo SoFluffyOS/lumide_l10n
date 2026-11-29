@@ -1,5 +1,14 @@
 {
   "desktop_app.cancel": "Cancel",
+  "desktop_app.close_pinned_message": "{count, plural, one {Its pane pinned to the menu bar closes with it.} other {Its # panes pinned to the menu bar close with it.}}",
+  "desktop_app.close_pinned_title": "Close This Window?",
+  "@desktop_app.close_pinned_title": {
+    "description": "Asked as a window with panes pinned to the menu bar closes, another window staying open"
+  },
+  "desktop_app.close_window": "Close Window",
+  "@desktop_app.close_window": {
+    "description": "Button: closes this window and the panes it pinned to the menu bar"
+  },
   "desktop_app.closing": "Closing…",
   "desktop_app.exit": "Exit",
   "@desktop_app.exit": {
@@ -13,6 +22,10 @@
   "desktop_app.exit_title": "Exit Lumide?",
   "desktop_app.exiting_title": "Exiting Lumide",
   "desktop_app.failed_to_initialize": "Failed to initialize: {error}",
+  "desktop_app.keep_running": "Keep Running",
+  "@desktop_app.keep_running": {
+    "description": "Button: instead of exiting, Lumide keeps running in the menu bar"
+  },
   "desktop_app.loading_workspace": "Loading workspace",
   "@desktop_app.loading_workspace": {
     "description": "Screen reader label of the startup progress bar"
@@ -25,5 +38,9 @@
   "desktop_app.save_state_failed": "Failed to save application state. Exit was canceled.",
   "desktop_app.skip_and_load_defaults": "Skip and load defaults",
   "desktop_app.startup_slow": "Startup is taking longer than expected.",
-  "desktop_app.waiting_for_plugins": "Waiting for plugins to finish…"
+  "desktop_app.waiting_for_plugins": "Waiting for plugins to finish…",
+  "desktop_app.window_stays_open": "Another Lumide window stayed open, so the update waits. Close it, then choose Install and Restart again.",
+  "@desktop_app.window_stays_open": {
+    "description": "Shown when updating: another window kept running work and didn't quit"
+  }
 }

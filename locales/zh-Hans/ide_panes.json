@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "将标签页移到左侧",
   "ide_panes.move_tabs_right": "将标签页移到右侧",
   "ide_panes.move_tabs_top": "将标签页移到顶部",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "新建对话",
   "ide_panes.new_chat_with": "与 {agent} 新建对话",
   "ide_panes.new_file": "新建文件",

@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "업데이트 확인...",
   "ide_menu.close_branch": "분기 닫기",
   "ide_menu.close_tab": "탭 닫기",
+  "ide_menu.close_window": "",
   "ide_menu.code": "코드",
   "ide_menu.comment_with_block_comment": "블록 주석으로 주석 처리",
   "ide_menu.comment_with_line_comment": "줄 주석으로 주석 처리",

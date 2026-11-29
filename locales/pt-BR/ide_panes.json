@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "Mover abas para a esquerda",
   "ide_panes.move_tabs_right": "Mover abas para a direita",
   "ide_panes.move_tabs_top": "Mover abas para cima",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "Novo chat",
   "ide_panes.new_chat_with": "Novo chat com {agent}",
   "ide_panes.new_file": "Novo arquivo",

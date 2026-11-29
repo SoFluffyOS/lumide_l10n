@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "アップデートを確認…",
   "ide_menu.close_branch": "ブランチを閉じる",
   "ide_menu.close_tab": "タブを閉じる",
+  "ide_menu.close_window": "",
   "ide_menu.code": "コード",
   "ide_menu.comment_with_block_comment": "ブロックコメントを切り替え",
   "ide_menu.comment_with_line_comment": "行コメントを切り替え",

@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "Kiểm tra bản cập nhật...",
   "ide_menu.close_branch": "Đóng nhánh khung",
   "ide_menu.close_tab": "Đóng tab",
+  "ide_menu.close_window": "",
   "ide_menu.code": "Mã nguồn",
   "ide_menu.comment_with_block_comment": "Chú thích theo khối",
   "ide_menu.comment_with_line_comment": "Chú thích theo dòng",

@@ -19,6 +19,5 @@
   "language.system": "System",
   "@language.system": {
     "description": "Language picker: follow the computer's language"
-  },
-  "language.system_detail": "Follows your computer's language"
+  }
 }

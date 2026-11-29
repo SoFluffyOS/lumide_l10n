@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "Проверить обновления…",
   "ide_menu.close_branch": "Закрыть ветвь",
   "ide_menu.close_tab": "Закрыть вкладку",
+  "ide_menu.close_window": "",
   "ide_menu.code": "Код",
   "ide_menu.comment_with_block_comment": "Закомментировать блоком",
   "ide_menu.comment_with_line_comment": "Закомментировать строками",

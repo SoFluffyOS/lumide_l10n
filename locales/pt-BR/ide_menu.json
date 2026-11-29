@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "Verificar atualizações...",
   "ide_menu.close_branch": "Fechar ramificação",
   "ide_menu.close_tab": "Fechar aba",
+  "ide_menu.close_window": "",
   "ide_menu.code": "Código",
   "ide_menu.comment_with_block_comment": "Comentar com comentário de bloco",
   "ide_menu.comment_with_line_comment": "Comentar com comentário de linha",

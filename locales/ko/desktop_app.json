@@ -1,5 +1,8 @@
 {
   "desktop_app.cancel": "취소",
+  "desktop_app.close_pinned_message": "",
+  "desktop_app.close_pinned_title": "",
+  "desktop_app.close_window": "",
   "desktop_app.closing": "닫는 중…",
   "desktop_app.exit": "종료",
   "desktop_app.exit_confirm": "정말 종료하시겠습니까?",
@@ -7,6 +10,7 @@
   "desktop_app.exit_title": "Lumide를 종료하시겠습니까?",
   "desktop_app.exiting_title": "Lumide 종료 중",
   "desktop_app.failed_to_initialize": "초기화 실패: {error}",
+  "desktop_app.keep_running": "",
   "desktop_app.loading_workspace": "작업 영역 불러오는 중",
   "desktop_app.prepare_exit_failed": "종료를 위해 작업 영역을 준비하지 못했습니다. 종료가 취소되었습니다.",
   "desktop_app.quit_now": "지금 종료",
@@ -16,5 +20,6 @@
   "desktop_app.save_state_failed": "앱 상태를 저장하지 못했습니다. 종료가 취소되었습니다.",
   "desktop_app.skip_and_load_defaults": "건너뛰고 기본값 불러오기",
   "desktop_app.startup_slow": "시작하는 데 예상보다 오래 걸리고 있습니다.",
-  "desktop_app.waiting_for_plugins": "플러그인 종료 대기 중…"
+  "desktop_app.waiting_for_plugins": "플러그인 종료 대기 중…",
+  "desktop_app.window_stays_open": ""
 }
