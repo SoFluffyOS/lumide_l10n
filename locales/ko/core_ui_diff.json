@@ -9,6 +9,7 @@
   "core_ui_diff.enable_soft_wrap": "자동 줄 바꿈 켜기",
   "core_ui_diff.expand_all": "모두 펼치기",
   "core_ui_diff.file_count": "{count, plural, other {파일 #개}}",
+  "core_ui_diff.go_to_file": "",
   "core_ui_diff.hidden_lines": "{count, plural, other {숨긴 줄 #줄}}",
   "core_ui_diff.hide_files": "파일 숨기기",
   "core_ui_diff.lines": "{start}–{end}번 줄",

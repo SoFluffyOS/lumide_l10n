@@ -24,6 +24,10 @@
   "@core_ui_diff.file_count": {
     "description": "Review: how many files changed"
   },
+  "core_ui_diff.go_to_file": "Go to File",
+  "@core_ui_diff.go_to_file": {
+    "description": "Review: lists the changed files to scroll to, when the review is too narrow for the file list"
+  },
   "core_ui_diff.hidden_lines": "{count, plural, one {# hidden line} other {# hidden lines}}",
   "@core_ui_diff.hidden_lines": {
     "description": "On the line above a change in a diff: how many unchanged lines are hidden there"

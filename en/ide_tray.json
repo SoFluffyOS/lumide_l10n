@@ -1,0 +1,115 @@
+{
+  "ide_tray.agent_asks": "{agent} in {workspace} asks a question",
+  "@ide_tray.agent_asks": {
+    "description": "Dock menu item"
+  },
+  "ide_tray.agent_needs_you": "{agent} in {workspace} needs you",
+  "@ide_tray.agent_needs_you": {
+    "description": "Dock menu item; {agent} an agent, {workspace} a folder name"
+  },
+  "ide_tray.agents": "Agents",
+  "ide_tray.agents_working": "Agents working",
+  "@ide_tray.agents_working": {
+    "description": "Menu bar icon tooltip and spoken value while agents work"
+  },
+  "ide_tray.all_caught_up": "All caught up",
+  "ide_tray.allow": "Allow",
+  "ide_tray.asks_to_join": "asks to join",
+  "@ide_tray.asks_to_join": {
+    "description": "Under a guest name, in the Tray"
+  },
+  "ide_tray.caught_up_hint": "Agents, runs and shares show up here.",
+  "ide_tray.chat_failed": "A chat failed",
+  "@ide_tray.chat_failed": {
+    "description": "Menu bar icon tooltip and spoken value: a chat failed since the user last looked"
+  },
+  "ide_tray.chat_finished": "A chat finished",
+  "@ide_tray.chat_finished": {
+    "description": "Menu bar icon tooltip and spoken value: a chat finished since the user last looked"
+  },
+  "ide_tray.close_ask": "Always Ask",
+  "ide_tray.close_keep": "Keep Running in the Menu Bar",
+  "ide_tray.close_quit": "Quit",
+  "ide_tray.copy_link": "Copy Link",
+  "ide_tray.decline": "Decline",
+  "ide_tray.deny": "Deny",
+  "ide_tray.done": "Done",
+  "ide_tray.failed": "Failed",
+  "ide_tray.guests": "{count} guests",
+  "ide_tray.keep": "Keep Running",
+  "ide_tray.keep_running_agents": "Agents are still working.",
+  "ide_tray.keep_running_both": "Agents are still working, and runs are still going.",
+  "ide_tray.keep_running_idle": "The menu bar keeps what needs you and your pinned panes in reach.",
+  "@ide_tray.keep_running_idle": {
+    "description": "Body of the Keep Running question when no agent or run is going"
+  },
+  "ide_tray.keep_running_runs": "Runs are still going.",
+  "ide_tray.keep_running_title": "Keep Lumide Running in the Menu Bar?",
+  "ide_tray.let_in": "Let In",
+  "ide_tray.move_to_workspace": "Move to Workspace",
+  "@ide_tray.move_to_workspace": {
+    "description": "Tab menu item for a pane pinned to the Tray"
+  },
+  "ide_tray.needs_you": "Needs You",
+  "@ide_tray.needs_you": {
+    "description": "Tray section of what waits on the user"
+  },
+  "ide_tray.needs_you_count": "{count} waiting on you",
+  "@ide_tray.needs_you_count": {
+    "description": "Tooltip of the Tray icon; {count} how many items wait"
+  },
+  "ide_tray.one_guest": "1 guest",
+  "ide_tray.open_chat": "Open Chat",
+  "ide_tray.open_lumide": "Open Lumide",
+  "ide_tray.pin_popover": "Keep Open",
+  "ide_tray.pin_to_tray": "Pin to Tray",
+  "@ide_tray.pin_to_tray": {
+    "description": "Tab menu item: moves the pane into the menu bar popover"
+  },
+  "ide_tray.quit": "Quit",
+  "ide_tray.quit_lumide": "Quit Lumide",
+  "ide_tray.recent": "Recent",
+  "@ide_tray.recent": {
+    "description": "Before recent workspace names in the Tray footer"
+  },
+  "ide_tray.remember_choice": "Remember my choice",
+  "ide_tray.reply": "Reply",
+  "ide_tray.reply_hint": "Reply…",
+  "ide_tray.restart": "Restart",
+  "ide_tray.running": "Running",
+  "@ide_tray.running": {
+    "description": "Tray section of the run configurations running now"
+  },
+  "ide_tray.sharing": "Sharing",
+  "@ide_tray.sharing": {
+    "description": "Tray section of the workspaces being shared"
+  },
+  "ide_tray.status": "Status",
+  "@ide_tray.status": {
+    "description": "Tooltip: the popover button that shows what needs you, agents, runs and shares over the tabs"
+  },
+  "ide_tray.still_running_body": "It’s in the menu bar: quit from there, or with ⌘Q.",
+  "@ide_tray.still_running_body": {
+    "description": "Body of the still running notification"
+  },
+  "ide_tray.still_running_title": "Lumide is still running",
+  "@ide_tray.still_running_title": {
+    "description": "System notification, the first time closing the last window leaves Lumide in the menu bar"
+  },
+  "ide_tray.stop": "Stop",
+  "ide_tray.stop_all": "Stop All",
+  "ide_tray.stop_run": "Stop {name}",
+  "@ide_tray.stop_run": {
+    "description": "Dock menu item; {name} a run configuration"
+  },
+  "ide_tray.stop_sharing": "Stop",
+  "ide_tray.unpin_popover": "Close on Click Outside",
+  "ide_tray.wants_to": "wants to",
+  "@ide_tray.wants_to": {
+    "description": "Above the tool call an agent asks permission for, as in: wants to / Run flutter build"
+  },
+  "ide_tray.wants_to_join": "{name} wants to join {workspace}",
+  "@ide_tray.wants_to_join": {
+    "description": "Dock menu item; {name} a guest"
+  }
+}

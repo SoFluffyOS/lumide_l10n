@@ -65,10 +65,6 @@
     "description": "Settings section header"
   },
   "ide_settings.connection_description": "How guests reach this window from outside your network.",
-  "ide_settings.current_version": "Current: v{version}",
-  "@ide_settings.current_version": {
-    "description": "{version} is the installed version, such as 1.4.0"
-  },
   "ide_settings.dark_theme": "Dark Theme",
   "ide_settings.dark_theme_description": "The theme used when the mode is set to dark.",
   "ide_settings.default_editor": "Default Editor",
@@ -133,6 +129,10 @@
   "@ide_settings.install": {
     "description": "Button"
   },
+  "ide_settings.installed_version": "You have Lumide {version}.",
+  "@ide_settings.installed_version": {
+    "description": "{version} is the installed version, such as 1.4.0"
+  },
   "ide_settings.interface_section": "Interface",
   "@ide_settings.interface_section": {
     "description": "Settings section header"
@@ -171,6 +171,10 @@
   "ide_settings.make_default": "Make Default…",
   "@ide_settings.make_default": {
     "description": "Button"
+  },
+  "ide_settings.menu_bar": "Menu Bar",
+  "@ide_settings.menu_bar": {
+    "description": "Settings section header: Lumide's icon in the macOS menu bar"
   },
   "ide_settings.moving_panes": "Moving Panes",
   "@ide_settings.moving_panes": {
@@ -305,13 +309,15 @@
     "description": "Theme behavior: always the same theme"
   },
   "ide_settings.title": "Settings",
-  "ide_settings.update_channel": "Update Channel",
-  "ide_settings.update_channel_description": "Check for the latest version of Lumide manually.",
   "ide_settings.updates": "Updates",
   "@ide_settings.updates": {
     "description": "Settings section header"
   },
   "ide_settings.user_tooltip": "Your settings, for every workspace.",
+  "ide_settings.version": "Version",
+  "@ide_settings.version": {
+    "description": "Settings row with the installed version and Check for Updates"
+  },
   "ide_settings.view_logs_dialog": "View Logs Dialog",
   "ide_settings.where_panes_open": "Where Panes Open",
   "@ide_settings.where_panes_open": {

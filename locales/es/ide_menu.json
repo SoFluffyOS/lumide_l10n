@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "Buscar actualizaciones...",
   "ide_menu.close_branch": "Cerrar rama",
   "ide_menu.close_tab": "Cerrar pestaña",
+  "ide_menu.close_window": "",
   "ide_menu.code": "Código",
   "ide_menu.comment_with_block_comment": "Comentar con comentario de bloque",
   "ide_menu.comment_with_line_comment": "Comentar con comentario de línea",

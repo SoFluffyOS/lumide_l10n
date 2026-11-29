@@ -7,6 +7,5 @@
   "language.installing": "Instalando el paquete de idioma {name}…",
   "language.offer_message": "Lumide está disponible en {name}. ¿Quieres instalar el paquete de idioma?",
   "language.offer_title": "Paquete de idioma {name}",
-  "language.system": "Sistema",
-  "language.system_detail": "Sigue el idioma de tu equipo"
+  "language.system": "Sistema"
 }

@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "Chuyển tab sang trái",
   "ide_panes.move_tabs_right": "Chuyển tab sang phải",
   "ide_panes.move_tabs_top": "Chuyển tab lên trên",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "Cuộc trò chuyện mới",
   "ide_panes.new_chat_with": "Cuộc trò chuyện mới với {agent}",
   "ide_panes.new_file": "Tệp mới",

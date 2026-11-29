@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "タブを左に移動",
   "ide_panes.move_tabs_right": "タブを右に移動",
   "ide_panes.move_tabs_top": "タブを上に移動",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "新規チャット",
   "ide_panes.new_chat_with": "{agent} と新規チャット",
   "ide_panes.new_file": "新規ファイル",

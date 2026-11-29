@@ -1,5 +1,8 @@
 {
   "desktop_app.cancel": "取消",
+  "desktop_app.close_pinned_message": "",
+  "desktop_app.close_pinned_title": "",
+  "desktop_app.close_window": "",
   "desktop_app.closing": "正在关闭…",
   "desktop_app.exit": "退出",
   "desktop_app.exit_confirm": "确定要退出吗？",
@@ -7,6 +10,7 @@
   "desktop_app.exit_title": "退出 Lumide？",
   "desktop_app.exiting_title": "正在退出 Lumide",
   "desktop_app.failed_to_initialize": "初始化失败：{error}",
+  "desktop_app.keep_running": "",
   "desktop_app.loading_workspace": "正在加载工作区",
   "desktop_app.prepare_exit_failed": "退出前准备工作区失败，已取消退出。",
   "desktop_app.quit_now": "立即退出",
@@ -16,5 +20,6 @@
   "desktop_app.save_state_failed": "保存应用状态失败，已取消退出。",
   "desktop_app.skip_and_load_defaults": "跳过并加载默认设置",
   "desktop_app.startup_slow": "启动耗时超出预期。",
-  "desktop_app.waiting_for_plugins": "正在等待插件结束…"
+  "desktop_app.waiting_for_plugins": "正在等待插件结束…",
+  "desktop_app.window_stays_open": ""
 }

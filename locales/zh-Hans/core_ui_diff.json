@@ -9,6 +9,7 @@
   "core_ui_diff.enable_soft_wrap": "启用自动换行",
   "core_ui_diff.expand_all": "全部展开",
   "core_ui_diff.file_count": "{count, plural, other {# 个文件}}",
+  "core_ui_diff.go_to_file": "",
   "core_ui_diff.hidden_lines": "{count, plural, other {已隐藏 # 行}}",
   "core_ui_diff.hide_files": "隐藏文件列表",
   "core_ui_diff.lines": "第 {start}–{end} 行",

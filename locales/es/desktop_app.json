@@ -1,5 +1,8 @@
 {
   "desktop_app.cancel": "Cancelar",
+  "desktop_app.close_pinned_message": "",
+  "desktop_app.close_pinned_title": "",
+  "desktop_app.close_window": "",
   "desktop_app.closing": "Cerrando…",
   "desktop_app.exit": "Salir",
   "desktop_app.exit_confirm": "¿Seguro que quieres salir?",
@@ -7,6 +10,7 @@
   "desktop_app.exit_title": "¿Salir de Lumide?",
   "desktop_app.exiting_title": "Saliendo de Lumide",
   "desktop_app.failed_to_initialize": "Error al inicializar: {error}",
+  "desktop_app.keep_running": "",
   "desktop_app.loading_workspace": "Cargando espacio de trabajo",
   "desktop_app.prepare_exit_failed": "No se pudo preparar el espacio de trabajo para salir. Se canceló la salida.",
   "desktop_app.quit_now": "Salir ahora",
@@ -16,5 +20,6 @@
   "desktop_app.save_state_failed": "No se pudo guardar el estado de la aplicación. Se canceló la salida.",
   "desktop_app.skip_and_load_defaults": "Omitir y cargar valores predeterminados",
   "desktop_app.startup_slow": "El inicio está tardando más de lo esperado.",
-  "desktop_app.waiting_for_plugins": "Esperando a que terminen los plugins…"
+  "desktop_app.waiting_for_plugins": "Esperando a que terminen los plugins…",
+  "desktop_app.window_stays_open": ""
 }

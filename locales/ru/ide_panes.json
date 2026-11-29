@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "Переместить вкладки влево",
   "ide_panes.move_tabs_right": "Переместить вкладки вправо",
   "ide_panes.move_tabs_top": "Переместить вкладки вверх",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "Новый чат",
   "ide_panes.new_chat_with": "Новый чат с {agent}",
   "ide_panes.new_file": "Новый файл",

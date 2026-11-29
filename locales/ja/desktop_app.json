@@ -1,5 +1,8 @@
 {
   "desktop_app.cancel": "キャンセル",
+  "desktop_app.close_pinned_message": "",
+  "desktop_app.close_pinned_title": "",
+  "desktop_app.close_window": "",
   "desktop_app.closing": "終了中…",
   "desktop_app.exit": "終了",
   "desktop_app.exit_confirm": "本当に終了しますか？",
@@ -7,6 +10,7 @@
   "desktop_app.exit_title": "Lumide を終了しますか？",
   "desktop_app.exiting_title": "Lumide を終了中",
   "desktop_app.failed_to_initialize": "初期化に失敗しました: {error}",
+  "desktop_app.keep_running": "",
   "desktop_app.loading_workspace": "ワークスペースを読み込み中",
   "desktop_app.prepare_exit_failed": "終了に向けたワークスペースの準備に失敗しました。終了をキャンセルしました。",
   "desktop_app.quit_now": "今すぐ終了",
@@ -16,5 +20,6 @@
   "desktop_app.save_state_failed": "アプリケーション状態の保存に失敗しました。終了をキャンセルしました。",
   "desktop_app.skip_and_load_defaults": "スキップしてデフォルトを読み込む",
   "desktop_app.startup_slow": "起動に通常より時間がかかっています。",
-  "desktop_app.waiting_for_plugins": "プラグインの終了を待っています…"
+  "desktop_app.waiting_for_plugins": "プラグインの終了を待っています…",
+  "desktop_app.window_stays_open": ""
 }

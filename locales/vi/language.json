@@ -7,6 +7,5 @@
   "language.installing": "Đang cài đặt gói ngôn ngữ {name}…",
   "language.offer_message": "Lumide đã có {name}. Cài đặt gói ngôn ngữ này?",
   "language.offer_title": "Gói ngôn ngữ {name}",
-  "language.system": "Hệ thống",
-  "language.system_detail": "Theo ngôn ngữ của máy tính"
+  "language.system": "Hệ thống"
 }

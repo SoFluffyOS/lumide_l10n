@@ -13,6 +13,7 @@
   "ide_menu.check_for_updates": "Перевірити оновлення…",
   "ide_menu.close_branch": "Закрити гілку фреймів",
   "ide_menu.close_tab": "Закрити вкладку",
+  "ide_menu.close_window": "",
   "ide_menu.code": "Код",
   "ide_menu.comment_with_block_comment": "Закоментувати блоковим коментарем",
   "ide_menu.comment_with_line_comment": "Закоментувати рядковим коментарем",

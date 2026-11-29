@@ -1,5 +1,8 @@
 {
   "desktop_app.cancel": "Отмена",
+  "desktop_app.close_pinned_message": "",
+  "desktop_app.close_pinned_title": "",
+  "desktop_app.close_window": "",
   "desktop_app.closing": "Закрытие…",
   "desktop_app.exit": "Выйти",
   "desktop_app.exit_confirm": "Вы уверены, что хотите выйти?",
@@ -7,6 +10,7 @@
   "desktop_app.exit_title": "Выйти из Lumide?",
   "desktop_app.exiting_title": "Выход из Lumide",
   "desktop_app.failed_to_initialize": "Ошибка инициализации: {error}",
+  "desktop_app.keep_running": "",
   "desktop_app.loading_workspace": "Загрузка рабочей области",
   "desktop_app.prepare_exit_failed": "Не удалось подготовить рабочую область к выходу. Выход отменён.",
   "desktop_app.quit_now": "Выйти сейчас",
@@ -16,5 +20,6 @@
   "desktop_app.save_state_failed": "Не удалось сохранить состояние приложения. Выход отменён.",
   "desktop_app.skip_and_load_defaults": "Пропустить и загрузить значения по умолчанию",
   "desktop_app.startup_slow": "Запуск занимает больше времени, чем обычно.",
-  "desktop_app.waiting_for_plugins": "Ожидание завершения плагинов…"
+  "desktop_app.waiting_for_plugins": "Ожидание завершения плагинов…",
+  "desktop_app.window_stays_open": ""
 }

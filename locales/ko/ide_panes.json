@@ -59,6 +59,8 @@
   "ide_panes.move_tabs_left": "탭을 왼쪽으로 이동",
   "ide_panes.move_tabs_right": "탭을 오른쪽으로 이동",
   "ide_panes.move_tabs_top": "탭을 위로 이동",
+  "ide_panes.move_to_new_window": "",
+  "ide_panes.move_to_workspace": "",
   "ide_panes.new_chat": "새 채팅",
   "ide_panes.new_chat_with": "{agent}와(과) 새 채팅",
   "ide_panes.new_file": "새 파일",

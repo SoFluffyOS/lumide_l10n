@@ -14,6 +14,10 @@
     "description": "Update dialog title"
   },
   "ide_update.check_for_updates": "Check for Updates",
+  "ide_update.checksum_mismatch": "The download doesn't match the file on GitHub, so it wasn't installed. Try again, or download Lumide from lumide.dev.",
+  "@ide_update.checksum_mismatch": {
+    "description": "Update error: the downloaded file's SHA-256 differs from the release's"
+  },
   "ide_update.close": "Close",
   "@ide_update.close": {
     "description": "Button: closes the update dialog (verb)"
@@ -25,6 +29,10 @@
   "ide_update.download_failed": "Download failed: {error}",
   "ide_update.downloading": "Downloading update...",
   "ide_update.failed": "Update failed",
+  "ide_update.folder_not_writable": "Lumide can't write next to {folder}, so it can't update itself there. Download the new version from lumide.dev.",
+  "@ide_update.folder_not_writable": {
+    "description": "Update error: the folder holding Lumide's install folder is read-only, such as /opt or Program Files"
+  },
   "ide_update.install_and_restart": "Install and Restart",
   "ide_update.install_failed": "Installation failed: {error}",
   "ide_update.installing": "Installing update...",
@@ -42,6 +50,10 @@
     "description": "Followed by the current version, an arrow and the new version"
   },
   "ide_update.no_asset": "No compatible asset found for your platform.",
+  "ide_update.not_verified": "GitHub gave no checksum for this update, so it couldn't be checked and wasn't installed. Download Lumide from lumide.dev.",
+  "@ide_update.not_verified": {
+    "description": "Update error: the release gives no SHA-256 to check the download against"
+  },
   "ide_update.progress": "Update progress",
   "@ide_update.progress": {
     "description": "Screen reader label of the update progress"
@@ -53,6 +65,10 @@
   },
   "ide_update.restart_now": "Restart Now",
   "ide_update.retry": "Retry",
+  "ide_update.shared_folder": "{folder} holds files that aren't Lumide's, and updating would delete them. Move Lumide into a folder of its own, or download the new version from lumide.dev.",
+  "@ide_update.shared_folder": {
+    "description": "Update error: Lumide's install folder also holds other files"
+  },
   "ide_update.show_current_notes": "Show Current Version Notes",
   "ide_update.show_update_info": "Show Update Info",
   "ide_update.stop_download": "Stop download",

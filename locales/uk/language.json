@@ -7,6 +7,5 @@
   "language.installing": "Встановлення мовного пакета {name}…",
   "language.offer_message": "Lumide доступний мовою {name}. Встановити мовний пакет?",
   "language.offer_title": "Мовний пакет {name}",
-  "language.system": "Системна",
-  "language.system_detail": "Використовує мову вашого комп'ютера"
+  "language.system": "Системна"
 }
