@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "languages": [
+    {
+      "locale": "es",
+      "name": "Español",
+      "englishName": "Spanish",
+      "file": "es.json",
+      "sha256": "eb03ef49b68cf6bccc879cc23296fe2ce9017d1221cf8ccf61d6232a898771f7",
+      "bytes": 442559,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "ja",
+      "name": "日本語",
+      "englishName": "Japanese",
+      "file": "ja.json",
+      "sha256": "0badfbec2fd7d3abdda441d75caa966b855af2809ba91992b3d6bb2a391a2c5c",
+      "bytes": 503939,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "ko",
+      "name": "한국어",
+      "englishName": "Korean",
+      "file": "ko.json",
+      "sha256": "3ff214d96767b61c85a39d0717489fd7e386053af0654c9e7dc4fa7f4b5571b0",
+      "bytes": 460154,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "pt-BR",
+      "name": "Português (Brasil)",
+      "englishName": "Portuguese (Brazil)",
+      "file": "pt-BR.json",
+      "sha256": "fd4850251672dcc1a3621969c09957e0d36e80644f6a8993a865f690c76afd52",
+      "bytes": 435692,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "ru",
+      "name": "Русский",
+      "englishName": "Russian",
+      "file": "ru.json",
+      "sha256": "1d9eb4d4f37b4b6c07843b384bcf419b056101611c80765e49ccd4879c57bfc3",
+      "bytes": 604254,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "uk",
+      "name": "Українська",
+      "englishName": "Ukrainian",
+      "file": "uk.json",
+      "sha256": "271a6e7b011ca2e5a055add8fafc2ea7b81c969855e11441a3fc546a7571526a",
+      "bytes": 599857,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "vi",
+      "name": "Tiếng Việt",
+      "englishName": "Vietnamese",
+      "file": "vi.json",
+      "sha256": "7027eb417f07ef272ba96a3d29851dfacb84949eb5d7a2ee1a9134bb374f31f7",
+      "bytes": 463317,
+      "translated": 6210,
+      "total": 6428
+    },
+    {
+      "locale": "zh-Hans",
+      "name": "简体中文",
+      "englishName": "Chinese (Simplified)",
+      "file": "zh-Hans.json",
+      "sha256": "c14e548777a7025d4bd9825e4547612986482c6abd1706bc0f75207f8d2dd342",
+      "bytes": 403192,
+      "translated": 6210,
+      "total": 6428
+    }
+  ]
+}
